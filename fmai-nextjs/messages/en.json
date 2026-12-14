@@ -2711,7 +2711,7 @@
       "scanCheck": {
         "eyebrow": "Context",
         "title": "Have you done the AI Agency Scan?",
-        "subtitle": "With scan data we skip 5 questions.",
+        "subtitle": "With your scan, you only need to answer 2 of the 5 questions.",
         "yesLabel": "Yes, use my scan",
         "yesBody": "We load your result.",
         "noLabel": "No, quick questionnaire",
@@ -4455,7 +4455,7 @@
       "applyCta": {
         "eyebrow": "Apply with this scan",
         "title": "Apply based on this scan?",
-        "body": "We skip 5 questions and use your profile directly.",
+        "body": "Use your scan to answer just 2 of the 5 questions.",
         "button": "Request a call"
       },
       "footerHint": "Request the full report for your 4-week roadmap and skill breakdown."

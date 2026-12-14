@@ -33,6 +33,11 @@ async function mockApply(page: Page, mode: 'ok' | 'error') {
 
 async function completeWizard(page: Page, afterLoad?: () => Promise<void>) {
   await page.goto('/nl/apply')
+  // The server HTML is visible before React has attached its input handlers.
+  await page.waitForFunction(() => {
+    const input = document.querySelector('#apply-name')
+    return input && Object.keys(input).some(key => key.startsWith('__reactFiber'))
+  })
   await afterLoad?.()
   await page.fill('#apply-name', 'Jan de Vries')
   await page.fill('#apply-email', 'jan@testbureau.nl')
@@ -50,6 +55,14 @@ async function completeWizard(page: Page, afterLoad?: () => Promise<void>) {
   await page.getByRole('button', { name: /verstuur aanvraag/i }).click()
 }
 
+const transitions = (page: Page) =>
+  page.evaluate(() =>
+    (window.dataLayer ?? [])
+      .map((entry) => Array.from(entry as ArrayLike<unknown>))
+      .filter(([type, name]) => type === 'event' && String(name).startsWith('apply_') && name !== 'apply_submit')
+      .map(([, name, params]) => [name, params]),
+  )
+
 const applySubmits = (page: Page) =>
   page.evaluate(() =>
     (window.dataLayer ?? [])
@@ -66,6 +79,9 @@ test('consent granted: one apply_submit with only the branch', async ({ page }) 
   await completeWizard(page)
   await expect(page.getByText(/bedankt|daley reviewt/i).first()).toBeVisible({ timeout: 15_000 })
   expect(await applySubmits(page)).toEqual([{ branch: 'review' }])
+  expect(await transitions(page)).toEqual([
+    ['apply_start', {}], ['apply_scan_choice', {}], ['apply_qualification', {}], ['apply_problem', {}],
+  ])
 })
 
 test('no consent choice: no apply_submit', async ({ page }) => {
@@ -73,6 +89,7 @@ test('no consent choice: no apply_submit', async ({ page }) => {
   await completeWizard(page)
   await expect(page.getByText(/bedankt|daley reviewt/i).first()).toBeVisible({ timeout: 15_000 })
   expect(await applySubmits(page)).toEqual([])
+  expect(await transitions(page)).toEqual([])
 })
 
 test('consent granted then revoked: no apply_submit', async ({ page }) => {
@@ -89,12 +106,14 @@ test('consent granted then revoked: no apply_submit', async ({ page }) => {
   // gtag still exists after a revocation; the event must be dropped anyway.
   expect(await page.evaluate(() => typeof window.gtag)).toBe('function')
   expect(await applySubmits(page)).toEqual([])
+  expect(await transitions(page)).toEqual([])
 })
 
 test('apply API error: no apply_submit', async ({ page }) => {
   await seedConsent(page)
   await mockApply(page, 'error')
   await completeWizard(page)
+  await expect.poll(() => transitions(page)).toContainEqual(['apply_submit_error', {}])
   await expect(page.locator('#apply-problem')).toBeVisible({ timeout: 15_000 })
   expect(await applySubmits(page)).toEqual([])
 })

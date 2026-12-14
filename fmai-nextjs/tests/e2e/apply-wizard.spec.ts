@@ -11,6 +11,8 @@
  */
 
 import { test, expect, type Page, type BrowserContext } from '@playwright/test'
+import { ASSESSMENT_QUESTIONS } from '../../src/lib/assessment/questions'
+import { scoreAssessment } from '../../src/lib/assessment/scoring'
 import { scoreApplication } from '../../src/lib/apply/scoring'
 import { calHostedUrl } from '../../src/config/calConfig'
 
@@ -49,6 +51,14 @@ async function mockApply(page: Page) {
 
 let applyBodies: ApplyBody[] = []
 test.beforeEach(async ({ page }) => {
+  await page.route('https://app.future-marketing.ai/l/f.js*', route => route.fulfill({ contentType: 'application/javascript', body: '' }))
+  await page.route('https://va.vercel-scripts.com/**', route => route.fulfill({ contentType: 'application/javascript', body: '' }))
+  // Exercise the real embed offline without contacting Cal with synthetic details.
+  await page.route('https://app.cal.com/**', route =>
+    new URL(route.request().url()).pathname === '/embed/embed.js'
+      ? route.fulfill({ path: 'node_modules/@calcom/embed-core/dist/embed/embed.js', contentType: 'application/javascript' })
+      : route.fulfill({ contentType: 'text/html', body: '<!doctype html>' }),
+  )
   applyBodies = await mockApply(page)
 })
 
@@ -124,18 +134,7 @@ async function clickSubmit(page: Page) {
 }
 
 async function waitForResult(page: Page, timeoutMs = 15_000) {
-  await page.waitForSelector('[data-testid="result-qualified"], [data-testid="result-review"]', {
-    timeout: timeoutMs,
-  }).catch(async () => {
-    // Fallback: wait for known result text
-    await page.waitForFunction(
-      () =>
-        document.body.innerText.includes('Geweldig') ||
-        document.body.innerText.includes('Bedankt') ||
-        document.body.innerText.includes('Daley reviewt'),
-      { timeout: timeoutMs },
-    )
-  })
+  await expect(page.getByRole('heading', { name: /^(Geweldig|Bedankt[.] Daley reviewt)/i })).toBeVisible({ timeout: timeoutMs })
 }
 
 // ---------------------------------------------------------------------------
@@ -303,8 +302,7 @@ test.describe('Critical path: cold-start NL qualified (Branch A)', () => {
     // Cal.com embed container should be present (even if iframe doesn't fully load in test)
     const calendlyContainer = page.locator('cal-inline, [data-cal-namespace], iframe[src*="cal.com"]')
     const fallbackLink = page.getByRole('link', { name: /agenda|plan/i })
-    const hasCalendly = await calendlyContainer.count() > 0 || await fallbackLink.count() > 0
-    expect(hasCalendly).toBe(true)
+    await expect.poll(async () => await calendlyContainer.count() + await fallbackLink.count()).toBeGreaterThan(0)
 
     // No JS errors (filter known dev-only noise)
     const criticalErrors = errors.filter(
@@ -457,8 +455,7 @@ test.describe('Critical path: mobile 390px viewport', () => {
     await fillIdentity(page)
 
     // Progress bar should be visible after step 1
-    const progressBar = page.locator('[aria-label*="Stap"]').or(page.locator('[role="progressbar"]'))
-    // We just need the wizard to have moved forward without crashing
+    await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '2')
     await expect(page.getByText(/heb je de AI bureau scan/i)).toBeVisible({ timeout: 5_000 })
 
     // ScanCheck
@@ -548,8 +545,7 @@ test.describe('ResultBranchA Calendly fallback', () => {
     // Either inline embed OR fallback link must be present
     const widgetOrLink = page.locator('cal-inline, [data-cal-namespace], iframe[src*="cal.com"]')
       .or(page.getByRole('link', { name: /agenda/i }))
-    const count = await widgetOrLink.count()
-    expect(count).toBeGreaterThan(0)
+    await expect.poll(() => widgetOrLink.count()).toBeGreaterThan(0)
   })
 })
 
@@ -573,3 +569,59 @@ test.describe('Form validation', () => {
     await expect(page.locator('#apply-name-error, #apply-email-error, #apply-agency-error, #apply-role-error').first()).toBeVisible()
   })
 })
+
+// Storage is seeded locally. The real result and fixed CTA render before navigation.
+for (const step of ['result', 'submitted']) {
+  test(`fixed application link reuses a completed scan at ${step} only after confirmation`, async ({ page }) => {
+    const answers = Object.fromEntries(ASSESSMENT_QUESTIONS.map(q => [q.id, q.type === 'likert' ? 3 as const : 'b' as const]))
+    await page.addInitScript(({ step, answers }) => {
+      sessionStorage.setItem('fmai-assessment-v1', JSON.stringify({ version: 0, state: { step, answers, currentIndex: 15 } }))
+      localStorage.setItem('cookieConsent', JSON.stringify({ functional: true, analytics: false, marketing: false }))
+    }, { step, answers })
+    await page.goto(`${BASE}/nl/assessment`)
+    const link = page.locator('section[aria-labelledby="assessment-final-cta"] a[href="/nl/apply"]')
+    await link.click()
+    await fillIdentity(page)
+    const yes = page.getByRole('button', { name: /ja, gebruik mijn scan/i })
+    await expect(yes).toBeEnabled()
+    await yes.click()
+    await expect(page.getByText(/scan resultaat/i)).toBeVisible()
+    await clickOptionContaining(page, 'Introductieprijs (€1.297')
+    await clickOptionContaining(page, '30 dagen')
+    await clickNext(page)
+    await clickSubmit(page)
+    await waitForResult(page)
+    const { archetype, stage, lowestCategory } = scoreAssessment(answers)
+    expect(applyBodies[0].assessment).toEqual({ archetype, stage, lowestCategory, source: 'session' })
+    expect(applyBodies[0].qualification).toEqual({ q1: 'founding', q5: '30days' })
+  })
+}
+
+test('declining a detected scan keeps the full questionnaire and sends no assessment', async ({ page }) => {
+  await page.goto(`${BASE}/nl/apply?from=assessment&a=data-led&st=scaling&lc=tools`)
+  await fillIdentity(page)
+  await clickOptionContaining(page, 'Nee, korte vragenlijst')
+  await expect(page.getByRole('radio', { name: '5 van 5' })).toBeVisible()
+  await page.reload()
+  await fillQualificationHigh(page)
+  await clickSubmit(page)
+  await waitForResult(page)
+  expect(applyBodies[0]).not.toHaveProperty('assessment')
+  expect(applyBodies[0].qualification).toHaveProperty('q4', 5)
+})
+
+for (const [step, answers] of [
+  ['questions', { q1: 'b' }],
+  ['result', { q1: 'b' }],
+  ['submitted', Object.fromEntries(ASSESSMENT_QUESTIONS.map(q => [q.id, q.type === 'likert' ? 6 : 'a']))],
+] as const) {
+  test(`reject invalid or unfinished scan at ${step}`, async ({ page }) => {
+    await page.addInitScript(state => {
+      sessionStorage.setItem('fmai-assessment-v1', JSON.stringify({ version: 0, state }))
+    }, { step, answers })
+    await page.goto(`${BASE}/nl/apply`)
+    await fillIdentity(page)
+    await expect(page.getByRole('button', { name: /ja, gebruik mijn scan/i })).toBeDisabled()
+    await expect(page.getByRole('button', { name: /nee, korte vragenlijst/i })).toBeEnabled()
+  })
+}

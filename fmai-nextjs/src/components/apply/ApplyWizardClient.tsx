@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { useLocale, useTranslations } from 'next-intl'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
@@ -13,6 +13,9 @@ import type {
 } from '@/lib/apply/types'
 import type { Archetype, Stage, AssessmentCategory } from '@/lib/assessment/types'
 import { ASSESSMENT_ARCHETYPES, ASSESSMENT_STAGES, ASSESSMENT_CATEGORIES } from '@/lib/assessment/types'
+import { ASSESSMENT_QUESTIONS } from '@/lib/assessment/questions'
+import { scoreAssessment } from '@/lib/assessment/scoring'
+import { useAssessment } from '@/lib/assessment/store'
 import { WizardProgress } from './WizardProgress'
 import { IdentityStep } from './IdentityStep'
 import { ScanCheckStep } from './ScanCheckStep'
@@ -22,8 +25,6 @@ import { ProblemStep } from './ProblemStep'
 import { ResultBranchA } from './ResultBranchA'
 import { ResultBranchB } from './ResultBranchB'
 import { trackAnalyticsEvent } from '@/lib/analytics-consent'
-
-const ASSESSMENT_SESSION_KEY = 'fmai-assessment-v1'
 
 function isArchetype(v: string): v is Archetype {
   return (ASSESSMENT_ARCHETYPES as readonly string[]).includes(v)
@@ -61,23 +62,20 @@ function detectAssessmentHandoff(
   if (a && st && lc && isArchetype(a) && isStage(st) && isCategory(lc)) {
     return { archetype: a, stage: st, lowestCategory: lc, source: 'url' }
   }
-  // sessionStorage fallback
-  if (typeof window === 'undefined') return null
-  try {
-    const raw = window.sessionStorage.getItem(ASSESSMENT_SESSION_KEY)
-    if (!raw) return null
-    const parsed = JSON.parse(raw) as {
-      state?: { answers?: Record<string, unknown> }
+  // The tab store persists answers, not the derived score. A report request
+  // changes the step to submitted but the completed scan is still usable.
+  const { step, answers } = useAssessment.getState()
+  if ((step !== 'result' && step !== 'submitted') || !answers) return null
+  for (const question of ASSESSMENT_QUESTIONS) {
+    const answer = answers[question.id]
+    if (question.type === 'single') {
+      if (!question.options.some(option => option.key === answer)) return null
+    } else if (typeof answer !== 'number' || !Number.isInteger(answer) || answer < 1 || answer > 5) {
+      return null
     }
-    if (!parsed?.state?.answers) return null
-    // Recompute via scoring — assessment store stores only answers, not result
-    // To avoid importing scoring here, we rely on the fact that hasRehydrated
-    // would have run already in /assessment. Cheaper: trust URL params primarily.
-    // If no URL params + only session, skip handoff (user must explicitly opt-in).
-    return null
-  } catch {
-    return null
   }
+  const { archetype, stage, lowestCategory } = scoreAssessment(answers)
+  return { archetype, stage, lowestCategory, source: 'session' }
 }
 
 export function ApplyWizardClient() {
@@ -90,8 +88,6 @@ export function ApplyWizardClient() {
   const qualification = useApplyWizard((s) => s.qualification)
   const assessment = useApplyWizard((s) => s.assessment)
   const problem = useApplyWizard((s) => s.problem)
-  const setAssessment = useApplyWizard((s) => s.setAssessment)
-  const setScanCheckChoice = useApplyWizard((s) => s.setScanCheckChoice)
   const next = useApplyWizard((s) => s.next)
   const prev = useApplyWizard((s) => s.prev)
   const goToStep = useApplyWizard((s) => s.goToStep)
@@ -113,15 +109,11 @@ export function ApplyWizardClient() {
   const [submitting, setSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
 
-  // Detect assessment handoff on mount (URL params take precedence)
-  useEffect(() => {
-    if (assessment) return
-    const handoff = detectAssessmentHandoff(searchParams)
-    if (handoff) {
-      setAssessment(handoff)
-      setScanCheckChoice('yes')
-    }
-  }, [searchParams, assessment, setAssessment, setScanCheckChoice])
+  // Count forward transitions only. Never send field values or a scan profile.
+  function advance(event: 'apply_scan_choice' | 'apply_problem') {
+    trackAnalyticsEvent(event, {})
+    next()
+  }
 
   const onSubmit = async () => {
     setSubmitting(true)
@@ -130,7 +122,7 @@ export function ApplyWizardClient() {
     try {
       const payload: ApplyWizardSubmission = {
         identity,
-        qualification: Object.keys(qualification).length > 0 ? qualification : undefined,
+        qualification: assessment ? { q1: qualification.q1, q5: qualification.q5 } : qualification,
         assessment: assessment ?? undefined,
         problem: problem.trim() || undefined,
         locale,
@@ -156,6 +148,7 @@ export function ApplyWizardClient() {
       })
       goToStep(data.branch === 'qualified' ? 'resultQualified' : 'resultReview')
     } catch {
+      trackAnalyticsEvent('apply_submit_error', {})
       setSubmitError(t('errors.submitFailed'))
       goToStep('problem')
     } finally {
@@ -192,13 +185,15 @@ export function ApplyWizardClient() {
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.24, ease: [0.23, 1, 0.32, 1] }}
             >
-              {step === 'identity' && <IdentityStep onNext={next} />}
-              {step === 'scanCheck' && <ScanCheckStep onPrev={prev} onNext={next} />}
+              {step === 'identity' && <IdentityStep onNext={() => advance('apply_scan_choice')} />}
+              {step === 'scanCheck' && (
+                <ScanCheckStep candidate={detectAssessmentHandoff(searchParams) ?? assessment} onPrev={prev} onNext={next} />
+              )}
               {step === 'qualification' && (
-                <QualificationStep onPrev={prev} onNext={next} />
+                <QualificationStep onPrev={prev} onNext={() => advance('apply_problem')} />
               )}
               {step === 'scanSummary' && (
-                <ScanSummaryStep onPrev={prev} onNext={next} />
+                <ScanSummaryStep onPrev={prev} onNext={() => advance('apply_problem')} />
               )}
               {step === 'problem' && (
                 <div className="space-y-4">

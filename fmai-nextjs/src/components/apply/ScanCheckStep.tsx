@@ -4,21 +4,27 @@ import { useTranslations } from 'next-intl'
 import { ClipboardCheck, ListChecks } from 'lucide-react'
 import { motion } from 'motion/react'
 import { useApplyWizard } from '@/lib/apply/store'
+import type { AssessmentHandoff } from '@/lib/apply/types'
+import { trackAnalyticsEvent } from '@/lib/analytics-consent'
 import { EyebrowLabel } from '@/components/sections/EyebrowLabel'
 import { Link } from '@/i18n/navigation'
 
-export function ScanCheckStep({ onPrev, onNext }: { onPrev: () => void; onNext: () => void }) {
+export function ScanCheckStep({ candidate, onPrev, onNext }: {
+  candidate: AssessmentHandoff | null
+  onPrev: () => void
+  onNext: () => void
+}) {
   const t = useTranslations('apply.wizard')
-  const assessment = useApplyWizard((s) => s.assessment)
   const setAssessment = useApplyWizard((s) => s.setAssessment)
   const scanCheckChoice = useApplyWizard((s) => s.scanCheckChoice)
   const setScanCheckChoice = useApplyWizard((s) => s.setScanCheckChoice)
 
-  const hasDetectedScan = assessment !== null
+  const hasDetectedScan = candidate !== null
 
   const choose = (choice: 'yes' | 'no') => {
     setScanCheckChoice(choice)
-    if (choice === 'no') setAssessment(null)
+    setAssessment(choice === 'yes' ? candidate : null)
+    trackAnalyticsEvent(choice === 'yes' ? 'apply_scan_summary' : 'apply_qualification', {})
     onNext()
   }
 

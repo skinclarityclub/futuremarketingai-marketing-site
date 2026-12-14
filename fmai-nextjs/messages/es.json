@@ -2012,7 +2012,7 @@
       "scanCheck": {
         "eyebrow": "Contexto",
         "title": "¿Hiciste el AI Agency Scan?",
-        "subtitle": "Con datos del scan saltamos 5 preguntas.",
+        "subtitle": "Con tu escaneo solo tendrás que responder 2 de las 5 preguntas.",
         "yesLabel": "Sí, usa mi scan",
         "yesBody": "Cargamos tu resultado.",
         "noLabel": "No, cuestionario rápido",
@@ -3756,7 +3756,7 @@
       "applyCta": {
         "eyebrow": "Aplicar con este scan",
         "title": "¿Aplicar basado en este scan?",
-        "body": "Saltamos 5 preguntas y usamos tu perfil directamente.",
+        "body": "Usa tu escaneo para responder solo 2 de las 5 preguntas.",
         "button": "Solicita una llamada"
       },
       "footerHint": "Solicita el informe completo para tu hoja de ruta de 4 semanas y desglose por habilidad."

@@ -2711,7 +2711,7 @@
       "scanCheck": {
         "eyebrow": "Context",
         "title": "Heb je de AI Bureau Scan al gedaan?",
-        "subtitle": "Met scan-data slaan we 5 vragen over.",
+        "subtitle": "Met je scan hoef je nog maar 2 van de 5 vragen te beantwoorden.",
         "yesLabel": "Ja, gebruik mijn scan",
         "yesBody": "We laden je resultaat in.",
         "noLabel": "Nee, korte vragenlijst",
@@ -4455,7 +4455,7 @@
       "applyCta": {
         "eyebrow": "Aanvragen met deze scan",
         "title": "Aanvragen op basis van deze scan?",
-        "body": "We slaan 5 vragen over en gebruiken je profiel direct.",
+        "body": "Gebruik je scan bij je aanvraag. Dan blijven er 2 van de 5 vragen over.",
         "button": "Vraag een gesprek aan"
       },
       "footerHint": "Vraag het volledige rapport aan voor je 4-week roadmap en uitleg per vaardigheid."

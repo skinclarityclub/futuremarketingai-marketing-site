@@ -1,7 +1,8 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import { useState } from 'react'
+import { trackAnalyticsEvent } from '@/lib/analytics-consent'
+import { useRef, useState } from 'react'
 import { useApplyWizard } from '@/lib/apply/store'
 import { EyebrowLabel } from '@/components/sections/EyebrowLabel'
 
@@ -32,6 +33,13 @@ export function IdentityStep({ onNext }: { onNext: () => void }) {
   const setIdentity = useApplyWizard((s) => s.setIdentity)
   const [errors, setErrors] = useState<FieldError>({})
 
+  const started = useRef(false)
+  const onFirstInput = () => {
+    if (started.current) return
+    started.current = true
+    trackAnalyticsEvent('apply_start', {})
+  }
+
   const onContinue = () => {
     const v = validate(identity, t)
     setErrors(v)
@@ -50,7 +58,7 @@ export function IdentityStep({ onNext }: { onNext: () => void }) {
         </p>
       </header>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4" onInput={onFirstInput}>
         <Field
           id="apply-name"
           label={tForm('nameLabel')}
