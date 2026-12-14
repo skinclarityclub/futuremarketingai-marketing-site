@@ -1638,13 +1638,13 @@
   },
   "contact": {
     "meta": {
-      "title": "Contact | FutureMarketingAI",
-      "description": "Neem contact op over Clyde, de AI-collega van je bureau. Een vraag over een partnership of een vaardigheid? We reageren binnen 1 tot 2 werkdagen."
+      "title": "Contact met FutureMarketingAI | AI voor marketingbureaus",
+      "description": "Een vraag over Clyde of de AI-scan voor je marketingbureau? Mail FutureMarketingAI of gebruik het contactformulier. We reageren binnen 1 tot 2 werkdagen."
     },
     "hero": {
       "eyebrow": "Contact",
-      "title": "Algemene vragen of feedback?",
-      "description": "Voor een partnership-aanvraag ga je naar /apply. Voor alle andere vragen (feedback, pers, partnerships, algemene informatie) gebruik je dit formulier. Reactie binnen 1 tot 2 werkdagen."
+      "title": "Een vraag over Clyde of de AI-scan?",
+      "description": "Wil je weten hoe Clyde helpt met de <strategy>contentstrategie voor je klanten</strategy>? Mail ons of gebruik het formulier, ook voor feedback en persvragen. Je krijgt binnen 1 tot 2 werkdagen antwoord."
     },
     "form": {
       "eyebrow": "Bericht versturen",
@@ -3594,14 +3594,14 @@
   },
   "skills-strategy": {
     "meta": {
-      "title": "Contentstrategie per klant met AI | Clyde",
-      "description": "Per klant de doelen, de doelgroep, de platforms en een agenda voor het jaar, met signalen uit onderzoek ernaast. Clyde stelt voor, jij beslist."
+      "title": "Contentstrategie maken met AI voor je klanten | Clyde",
+      "description": "Maak met Clyde een contentstrategie per klant. Bekijk hoe een dagspa van een concreet doel naar een jaarplanning gaat en hoe je de bronnen controleert."
     },
     "demo": "Voorbeeldbureau en voorbeeldmerken uit de demo-omgeving van de app.",
     "hero": {
       "eyebrow": "Strategie en onderzoek",
-      "title": "Contentstrategie per klant, met het onderzoek ernaast.",
-      "definition": "Elke klant krijgt een strategiepagina: waar je voor gaat, voor wie, op welke platforms en met welke doelen. Daaruit volgt de agenda voor het jaar. Clyde zet signalen uit onderzoek ernaast, met de bron, en stelt voor wat je ermee doet. Jij beslist.",
+      "title": "Zo maak je met AI een contentstrategie per klant",
+      "definition": "Dagspa Luwte wil meer aanvragen voor een eerste behandeling. Welke onderwerpen passen daarbij? Bekijk in deze demo hoe je met Clyde van dat klantdoel naar een jaarplanning gaat. Je ziet de bronnen bij het onderzoek en kiest zelf welke voorstellen je overneemt.",
       "factsLabel": "Kort",
       "facts": {
         "client": {
@@ -4198,15 +4198,15 @@
   },
   "assessment": {
     "meta": {
-      "title": "AI Bureau Scan | FutureMarketingAI",
-      "description": "16 vragen, 5 minuten. Ontdek welk type AI-bureau jij bent en welke 3 Clyde-vaardigheden het meeste verschil maken voor jouw profiel."
+      "title": "Gratis AI-scan voor marketingbureaus | FutureMarketingAI",
+      "description": "Hoe ver is je marketingbureau met AI? Beantwoord 16 vragen in 5 minuten en bekijk direct je bureauprofiel en je scores voor strategie, data, tools en team."
     },
     "breadcrumb": "Scan",
     "intro": {
       "eyebrow": "AI Bureau Scan",
       "titleLead": "Hoe klaar is",
-      "titleAccent": "jouw bureau voor AI?",
-      "subtitle": "Zestien vragen, vijf minuten. Eindigt met je bureau-DNA, score per categorie en drie aanbevolen Clyde-vaardigheden.",
+      "titleAccent": "jouw marketingbureau voor AI?",
+      "subtitle": "Waar kan je bureau het beste beginnen? Na 16 vragen zie je hoe je scoort op strategie, data, tools en team. Je kunt daarna gratis je rapport per e-mail aanvragen.",
       "bullets": {
         "persona": "Je bureau-DNA uit vijf profielen",
         "scores": "Score per categorie (Strategie, Data, Tools, Team)",
@@ -4492,7 +4492,7 @@
     "finalCta": {
       "eyebrow": "Introductieprijs · maximaal {total} plekken",
       "title": "Liever direct praten?",
-      "description": "Niet iedereen wil eerst een scan. Sla 'm over en vraag een gesprek van 30 minuten met Daley aan.",
+      "description": "Vraag een gesprek van 30 minuten met Daley aan. Heb je alleen een vraag over de scan? <contact>Neem contact op</contact>.",
       "button": "Vraag een gesprek aan"
     }
   },

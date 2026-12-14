@@ -77,7 +77,17 @@ export const ORG_FOUNDING_DATE = '2024-01-01'
  */
 export const FALLBACK_PAGE_DATE = '2026-03-18'
 
+// A translation can change without changing the other languages.
+export function pageDate(locale: string, path: string) {
+  const shared = PAGE_DATES[path]
+  const translated = PAGE_DATES[`/${locale}${path}`]
+  return translated && (!shared || translated > shared) ? translated : shared
+}
+
 export const PAGE_DATES: Record<string, string> = {
+  '/nl/assessment': '2026-12-14',
+  '/nl/skills/strategy': '2026-12-14',
+  '/nl/contact': '2026-12-14',
   // 2026-11-10 founder-naam (Daley's option D): 'Founding' became 'Clyde with an introductory price' in the visible
   // copy of these paths (pricing, terms, CTA eyebrow, FAQ, glossary). Move them to the merge day if it slips.
   // 2026-11-09 Founding A1.4: price, spots, credits and the old tiers changed on /, /pricing, /apply, /about,

@@ -14,7 +14,7 @@
  */
 import type { WithContext, WebPage } from 'schema-dts'
 import { JsonLd } from './JsonLd'
-import { SITE_URL, SITE_NAME, PAGE_DATES, WEBSITE_ID, pageWebPageId } from '@/lib/seo-config'
+import { SITE_URL, SITE_NAME, PAGE_DATES, pageDate, WEBSITE_ID, pageWebPageId } from '@/lib/seo-config'
 
 interface WebPageJsonLdProps {
   name: string
@@ -47,7 +47,7 @@ export function WebPageJsonLd({
   dateModified: dateModifiedOverride,
 }: WebPageJsonLdProps) {
   const url = `${SITE_URL}/${locale}${path === '/' ? '' : path}`
-  const dateModified = dateModifiedOverride ?? (PAGE_DATES[path] || PAGE_DATES['/'])
+  const dateModified = dateModifiedOverride ?? (pageDate(locale, path) || PAGE_DATES['/'])
 
   const data: WebPageWithExtras = {
     '@context': 'https://schema.org',

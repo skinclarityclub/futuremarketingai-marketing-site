@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { routing, INDEXABLE_LOCALES, isIndexableLocale } from '@/i18n/routing'
-import { SITE_URL, PAGE_DATES, FALLBACK_PAGE_DATE } from '@/lib/seo-config'
+import { SITE_URL, pageDate, FALLBACK_PAGE_DATE } from '@/lib/seo-config'
 import { getAllPostsAllLocales } from '@/lib/blog'
 
 const pages = [
@@ -52,13 +52,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
     languages['x-default'] = `${SITE_URL}/${routing.defaultLocale}${pathSuffix}`
 
-    const lastModified = new Date(PAGE_DATES[path] ?? FALLBACK_PAGE_DATE)
-
     // Indexable locales only — a sitemap is a list of pages we want indexed, so
     // a noindex locale in it asks Google to crawl what we just told it to drop.
     return INDEXABLE_LOCALES.map((locale) => ({
       url: `${SITE_URL}/${locale}${pathSuffix}`,
-      lastModified,
+      lastModified: new Date(pageDate(locale, path) ?? FALLBACK_PAGE_DATE),
       changeFrequency,
       priority,
       alternates: { languages },

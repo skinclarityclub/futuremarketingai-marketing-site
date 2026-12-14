@@ -20,6 +20,7 @@ type Shot = { key: string; src: string; width: number; height: number; priority?
 
 export async function StrategySections({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'skills-strategy' })
+  const nav = await getTranslations({ locale, namespace: 'common.landing.footer.nav' })
   const demo = <span className="g6-demo">{t('demo')}</span>
 
   // every screen here is wider than a phone, so each scrolls inside its window there
@@ -178,6 +179,11 @@ export async function StrategySections({ locale }: { locale: string }) {
             <Link className="g6-lk" href="/skills/seo-geo" prefetch={false}>
               {t('end.links.seo')} <Arrow />
             </Link>
+            {locale === 'nl' && (
+              <Link className="g6-lk" href="/assessment" prefetch={false}>
+                {nav('assessment')} <Arrow />
+              </Link>
+            )}
           </div>
         </div>
       </section>

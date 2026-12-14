@@ -14,7 +14,7 @@
  */
 import type { WithContext, Service } from 'schema-dts'
 import { JsonLd } from './JsonLd'
-import { SITE_URL, PAGE_DATES, ORG_ID, skillServiceId } from '@/lib/seo-config'
+import { SITE_URL, PAGE_DATES, pageDate, ORG_ID, skillServiceId } from '@/lib/seo-config'
 
 interface ServiceOffer {
   priceCurrency: string
@@ -52,7 +52,7 @@ export function ServiceJsonLd({
 }: ServiceJsonLdProps) {
   const path = `/skills/${slug}`
   const url = `${SITE_URL}/${locale}${path}`
-  const dateModified = PAGE_DATES[path] ?? PAGE_DATES['/']
+  const dateModified = pageDate(locale, path) ?? PAGE_DATES['/']
 
   const data: ServiceWithExtras = {
     '@context': 'https://schema.org',

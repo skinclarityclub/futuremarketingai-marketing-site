@@ -15,7 +15,7 @@ const cases = [
 ]
 let failed = 0
 for (const [path, status, location] of cases) {
-  const res = middleware(new NextRequest(`https://future-marketing.ai${path}`))
+  const res = await middleware(new NextRequest(`https://future-marketing.ai${path}`))
   const loc = res.headers.get('location')
   const got = loc ? new URL(loc).pathname : null
   const ok = res.status === status && got === location

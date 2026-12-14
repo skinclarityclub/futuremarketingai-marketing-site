@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { setRequestLocale, getTranslations } from 'next-intl/server'
+import { Link } from '@/i18n/navigation'
 import { routing } from '@/i18n/routing'
 import { generatePageMetadata } from '@/lib/metadata'
 import { PageShell } from '@/components/layout/PageShell'
@@ -68,7 +69,13 @@ export default async function AssessmentPage({
                 {t('finalCta.title')}
               </h2>
               <p className="text-lg text-text-secondary max-w-2xl mx-auto">
-                {t('finalCta.description')}
+                {t.rich('finalCta.description', {
+                  contact: (text) => (
+                    <Link className="underline underline-offset-4" href="/contact" prefetch={false}>
+                      {text}
+                    </Link>
+                  ),
+                })}
               </p>
               <div className="pt-2">
                 <CTAButton href="/apply" size="lg">

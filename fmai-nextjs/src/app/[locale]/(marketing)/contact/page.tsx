@@ -65,7 +65,13 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
             {t('hero.title')}
           </h1>
           <p className="text-xl text-text-secondary leading-relaxed max-w-3xl mx-auto">
-            {t('hero.description')}
+            {t.rich('hero.description', {
+              strategy: (text) => (
+                <Link className="underline underline-offset-4" href="/skills/strategy" prefetch={false}>
+                  {text}
+                </Link>
+              ),
+            })}
           </p>
         </div>
       </section>
