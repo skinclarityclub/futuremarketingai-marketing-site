@@ -2382,10 +2382,6 @@
           "label": "Weekrapport",
           "text": "Een terugblik op de week en een vooruitblik op de volgende, per klant."
         },
-        "month": {
-          "label": "Maandevaluatie",
-          "text": "Eens per maand: wat werkte, wat niet, en de les die je meeneemt naar de volgende maand."
-        },
         "ask": {
           "label": "Vraag Clyde",
           "text": "Welke post deed het het best? Welk kanaal groeit? Je stelt de vraag naast de cijfers van die klant."

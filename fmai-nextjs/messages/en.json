@@ -2382,10 +2382,6 @@
           "label": "Weekly report",
           "text": "A look back at the week and ahead to the next one, per client."
         },
-        "month": {
-          "label": "Monthly evaluation",
-          "text": "Once a month: what worked, what did not, and the lesson you take into the next month."
-        },
         "ask": {
           "label": "Ask Clyde",
           "text": "Which post did best? Which channel is growing? You ask the question next to that client's figures."
