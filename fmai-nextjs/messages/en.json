@@ -118,7 +118,7 @@
         "3": "Clyde writes in the client's voice, from what he remembers about that client: offer, tone and what you never promise. Last night five blogs for Luwte, including the one about your first time, each already checked for findability and trustworthiness.",
         "4": "You decide per day what is ready, with caption, platform check and language check: approve, adjust or skip. The client follows along in the portal on their phone. Nothing goes live without approval.",
         "5": "On Saturday you are off. The post goes live at the scheduled moment, with its own text per channel: Instagram, Facebook, LinkedIn, X, Threads, TikTok and YouTube. Whoever comments RUST gets a DM with the link to book. You can always pause.",
-        "6": "On Sunday Clyde lines up each client's week, such as the bookings against the goal. The weekly report arrives as a PDF in the client's WhatsApp."
+        "6": "On Sunday Clyde lines up each client's week, such as the bookings against the goal. The weekly report is then ready in the app."
       },
       "rail": {
         "0": {
@@ -2341,7 +2341,7 @@
     "hero": {
       "eyebrow": "Reporting",
       "title": "Automated marketing reporting per client.",
-      "definition": "Per client, Clyde puts the figures that matter in one place: the brand's goal, what the posts did and where visitors came from. A weekly report every week and an evaluation every month, explained in plain language. Your client reads the same in their portal.",
+      "definition": "Per client, Clyde puts the figures that matter in one place: the brand's goal, what the posts did and where visitors came from. A weekly report every week, explained in plain language. Your client reads the same in their portal.",
       "factsLabel": "In short",
       "facts": {
         "client": {

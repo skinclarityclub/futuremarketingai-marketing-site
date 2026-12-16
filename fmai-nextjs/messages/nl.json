@@ -118,7 +118,7 @@
         "3": "Clyde schrijft in de stem van de klant, vanuit wat hij over die klant onthoudt: aanbod, toon en wat je nooit belooft. Vannacht vijf blogs voor Luwte, ook die over je eerste keer, elk al gekeurd op vindbaarheid en betrouwbaarheid.",
         "4": "Jij beslist per dag wat klaarstaat, met bijschrift, platformcheck en taalcontrole erbij: goedkeuren, aanpassen of overslaan. De klant kijkt mee in het portaal op de telefoon. Niets gaat live zonder akkoord.",
         "5": "Zaterdag ben jij vrij. De post gaat op het ingeplande moment live, met per kanaal een eigen tekst: Instagram, Facebook, LinkedIn, X, Threads, TikTok en YouTube. Wie reageert met RUST, krijgt een DM met de link om te boeken. Pauzeren kan altijd.",
-        "6": "Zondag zet Clyde de week van elke klant op een rij, zoals de boekingen tegen het doel. Het weekrapport komt als PDF in de WhatsApp van de klant."
+        "6": "Zondag zet Clyde de week van elke klant op een rij, zoals de boekingen tegen het doel. Het weekrapport staat daarna klaar in de app."
       },
       "rail": {
         "0": {
@@ -2341,7 +2341,7 @@
     "hero": {
       "eyebrow": "Rapportage",
       "title": "Automatische marketingrapportage per klant.",
-      "definition": "Per klant zet Clyde de cijfers die ertoe doen op één plek: het doel van het merk, wat de posts deden en waar bezoekers vandaan kwamen. Elke week een weekrapport en elke maand een evaluatie, met uitleg in gewone taal. Je klant leest hetzelfde in zijn portaal.",
+      "definition": "Per klant zet Clyde de cijfers die ertoe doen op één plek: het doel van het merk, wat de posts deden en waar bezoekers vandaan kwamen. Elke week een weekrapport, met uitleg in gewone taal. Je klant leest hetzelfde in zijn portaal.",
       "factsLabel": "Kort",
       "facts": {
         "client": {
