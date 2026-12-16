@@ -1695,7 +1695,7 @@
     },
     "portal": {
       "title": "Your client reads it in their portal.",
-      "sub": "Under Reports your client sees the same figures, in their own words: a figure you enter is labelled as entered by your agency. The weekly reports and the monthly evaluations are there too, to read back.",
+      "sub": "Under Reports your client sees the same figures, in their own words: a figure you enter is labelled as entered by your agency. The weekly reports are there too, to read back.",
       "shot": {
         "bar": "Client portal · Reports",
         "scrollLabel": "The reporting in the client portal, scrollable",
@@ -1710,7 +1710,7 @@
       "items": {
         "client": {
           "q": "Can my client read the report themselves?",
-          "a": "Yes. In their portal, under Reports, they find the overview with their goal, plus the weekly reports and the monthly evaluations. They read along; you make the changes. What else they see is on <link>the client portal page</link>."
+          "a": "Yes. In their portal, under Reports, they find the overview with their goal, plus the weekly reports. They read along; you make the changes. What else they see is on <link>the client portal page</link>."
         },
         "sources": {
           "q": "Which sources does Clyde use?",
@@ -1722,7 +1722,7 @@
         },
         "often": {
           "q": "How often is there a report?",
-          "a": "A weekly report every week and a monthly evaluation every month, per client. You look at the figures themselves whenever you like, per week, per four weeks or per thirteen weeks. The SEO report per client site is on <link>the SEO and GEO page</link>."
+          "a": "A weekly report every week, per client. You look at the figures themselves whenever you like, per week, per four weeks or per thirteen weeks. The SEO report per client site is on <link>the SEO and GEO page</link>."
         }
       }
     },
