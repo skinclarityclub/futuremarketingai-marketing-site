@@ -11,7 +11,7 @@ source: Phase 05 GTM Research
 
 # Demo Call Script: Founding Member Pitch
 
-> **LET OP (17-12-2026):** dit script is bijgewerkt naar de live site (zie [[call-script-AUDIT-2026-12-17]]). [[outreach-templates]] en [[founding-member-agreement]] bevatten nog het OUDE aanbod (EUR 997, 10 plekken, levenslang, 6 maanden minimum, pilot). Gebruik ze pas nadat Daley het aanbod heeft vastgesteld en ze zijn aangepast; neem er geen bedragen of voorwaarden uit over.
+> **LET OP (17-12-2026):** dit script, [[outreach-templates]] en het concept van [[founding-member-agreement]] zijn bijgewerkt naar de live site (zie [[call-script-AUDIT-2026-12-17]], dat het oude aanbod beschrijft zoals het vóór de reparaties was). Het contract is een concept met open juridische punten en gaat pas naar een prospect nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is.
 
 30 minuten demo call script voor founding member conversie. Primair in het Nederlands, met Engelse notities waar nodig.
 
@@ -22,7 +22,7 @@ source: Phase 05 GTM Research
 - [ ] Noteer 2-3 pijnpunten die waarschijnlijk spelen
 - [ ] Selecteer 2-3 vaardigheden die het best aansluiten bij hun situatie
 - [ ] Zorg dat screen share klaarstaat met dashboard of demo video
-- [ ] Open founding-member-agreement.md alleen om te zien wat er nog niet klopt (oud aanbod)
+- [ ] Open founding-member-agreement.md voor referentie (concept; versturen pas als Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is)
 
 ---
 
@@ -178,15 +178,15 @@ Gebruik hun eigen woorden terug:
 >
 > **Wat je krijgt:**
 >
-> - Het hele product voor elk klantmerk: strategie, content, goedkeuring, publicatie en rapportage. Advertenties, AI-video en voice-over zitten er niet in
-> - EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra klantmerk tot 15
+> - Het hele product voor elk klantmerk: strategie, content, goedkeuring, publicatie en, bij klanten met de rapportagevaardigheid, rapportage. Advertenties, AI-video en voice-over zitten er niet in
+> - EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra klantmerk per maand, tot 15
 > - 1.500 credits per klantmerk per maand, in een pot voor je bureau. Zijn ze op, dan doet Clyde tot de volgende maand geen acties die credits kosten, tenzij je bijkoopt (EUR 0,08 per credit)
 > - EUR 0 onboarding: vier weken, ongeveer tien uur van jouw tijd in de eerste maand
 > - Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond EUR 2.400-2.500 per maand voor 5 klantmerken. Jouw prijs staat 12 betaalde maanden vast, daarna betaal je 30% minder dan de reguliere prijs, zolang je klant blijft
 > - Een directe WhatsApp-lijn met mij
 > - Jullie feedback bepaalt wat we daarna bouwen
 >
-> Om het in perspectief te zetten: dat is bij 5 klantmerken ongeveer EUR 259 per klantmerk per maand, met strategie, content, goedkeuring, publicatie en rapportage.
+> Om het in perspectief te zetten: dat is bij 5 klantmerken ongeveer EUR 259 per klantmerk per maand, met strategie, content, goedkeuring, publicatie en, bij klanten met de rapportagevaardigheid, rapportage.
 
 ### Stilte
 
@@ -204,11 +204,11 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ## Fase 6: Objection Handling (25-28 minuten)
 
-**Doel:** Bezwaren adresseren zonder druk. De antwoorden hieronder volgen de live site; [[outreach-templates]] is nog niet bijgewerkt, gebruik die niet voor bedragen of voorwaarden.
+**Doel:** Bezwaren adresseren zonder druk. De antwoorden hieronder volgen de live site; [[outreach-templates]] bevat dezelfde antwoorden in mailvorm.
 
 ### Bezwaar 1: "EUR 1.297 per maand is veel"
 
-> Begrijpelijk. Reken het even per klantmerk: bij 5 klantmerken is dat ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en rapportage. En je prijs staat 12 betaalde maanden vast.
+> Begrijpelijk. Reken het even per klantmerk: bij 5 klantmerken is dat ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en, bij klanten met de rapportagevaardigheid, rapportage. En je prijs staat 12 betaalde maanden vast.
 
 ### Bezwaar 2: "AI kwaliteit is niet goed genoeg"
 
@@ -249,13 +249,13 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ### Scenario A: Positief signaal
 
-> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die is bijgewerkt en door Daley is goedgekeurd? Past het, dan starten we met de onboarding van vier weken.
+> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die klaar is? Dat gebeurt pas na een juridische review. Past het, dan starten we met de onboarding van vier weken.
 
-Referentie: [[founding-member-agreement]] is nog het oude contractsjabloon (EUR 997, levenslang, 6 maanden). Niet versturen voordat Daley het aanbod en het contract heeft vastgesteld.
+Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de site, met open juridische punten). Versturen mag pas als Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is; eerder niet.
 
 ### Scenario B: Twijfelend
 
-> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die is bijgewerkt en Daley hem heeft goedgekeurd. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
+> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die klaar is, na een juridische review. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
 
 ### Scenario C: Nee
 
@@ -263,9 +263,9 @@ Referentie: [[founding-member-agreement]] is nog het oude contractsjabloon (EUR 
 
 ### Notes (EN)
 
-- Always end with a clear next step (agreement once Daley has approved it, schedule follow-up, or close out gracefully)
+- Always end with a clear next step (the agreement only once Daley has read the final text and the legal review is done; or schedule follow-up; or close out gracefully)
 - Never end a call without knowing what happens next
-- If positive: send the agreement only once it is updated and approved by Daley (the template still has the old offer)
+- If positive: send the agreement only after Daley has read the final text and the legal review is done
 - If hesitant: set a specific callback date (not "sometime next week")
 - If no: respect it, maintain the relationship
 
@@ -279,8 +279,8 @@ Onmiddellijk na elke call:
 - [ ] Noteer alle bezwaren en je antwoorden
 - [ ] Noteer welke vaardigheden het meest resoneerden
 - [ ] Stuur follow-up binnen 24 uur:
-  - Positief: overeenkomst via email, pas na akkoord van Daley op de bijgewerkte tekst
-  - Twijfelend: samenvatting; overeenkomst pas na akkoord van Daley op de bijgewerkte tekst
+  - Positief: overeenkomst via email, pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is
+  - Twijfelend: samenvatting; overeenkomst pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is
   - Nee: kort bedankbericht
 - [ ] Plan volgende touch als niet gesloten
 - [ ] Voeg nieuwe bezwaren toe aan dit document als ze niet in de lijst staan
