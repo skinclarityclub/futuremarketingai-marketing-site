@@ -112,7 +112,7 @@ Stap-voor-stap checklist voor de founding member launch. Werk van boven naar ben
   - Hoeveel lost? Waarom?
 - [ ] Start Touch 1 op volgende batches (10 bureaus per batch) tot alle 50 zijn bereikt
 - [ ] Boek en voer demo calls uit met [[call-script]]
-- [ ] Stuur de overeenkomst alleen naar een geinteresseerd bureau pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is ([[founding-member-agreement]])
+- [ ] Stuur de overeenkomst alleen naar een geinteresseerd bureau, pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is ([[founding-member-agreement]])
 - [ ] Follow up op verstuurde agreements binnen 48 uur
 
 ### Progress tracking

@@ -9,7 +9,7 @@ source: kaart 510 (zaak 2ca9d886), Daley koos de live site als leidend
 
 # Opvolglijst bij het gelijktrekken aan de live site
 
-Niets uit deze PR is verstuurd of gepubliceerd. Het contract gaat nooit naar een prospect voordat Daley de nieuwe versie zelf heeft gelezen.
+Niets uit deze PR is verstuurd of gepubliceerd. Het contract gaat nooit naar een prospect voordat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is.
 
 ## 1. Wat de site niet zegt: voorstel per punt (Daley beslist)
 
