@@ -11,7 +11,7 @@ source: Phase 05 GTM Research
 
 # Demo Call Script: Founding Member Pitch
 
-> **LET OP (17-12-2026):** dit script, [[outreach-templates]] en het concept van [[founding-member-agreement]] zijn bijgewerkt naar de live site (zie [[call-script-AUDIT-2026-12-17]], dat het oude aanbod beschrijft zoals het vóór de reparaties was). Het contract is een concept met open juridische punten en gaat pas naar een prospect nadat Daley het zelf heeft gelezen.
+> **LET OP (17-12-2026):** dit script, [[outreach-templates]] en het concept van [[founding-member-agreement]] zijn bijgewerkt naar de live site (zie [[call-script-AUDIT-2026-12-17]], dat het oude aanbod beschrijft zoals het vóór de reparaties was). Het contract is een concept met open juridische punten en gaat pas naar een prospect nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is.
 
 30 minuten demo call script voor founding member conversie. Primair in het Nederlands, met Engelse notities waar nodig.
 
