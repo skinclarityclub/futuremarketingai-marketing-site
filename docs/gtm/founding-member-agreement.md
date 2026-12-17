@@ -114,7 +114,7 @@ Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende
 
 ### 4.5 Credits
 
-Het Bureau krijgt 1.500 credits per actief klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten, EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). In de 12 vaste maanden kan een tarief alleen omlaag. Er komt nooit een automatische overschrijding op de factuur.
+Het Bureau krijgt 1.500 credits per actief klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten van 500 credits voor EUR 40, 2.000 voor EUR 160 en 5.000 voor EUR 400, alle excl. BTW, dus EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). In de 12 vaste maanden kan een tarief alleen omlaag. Er komt nooit een automatische overschrijding op de factuur.
 
 ---
 
