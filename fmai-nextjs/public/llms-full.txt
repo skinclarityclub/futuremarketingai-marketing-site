@@ -1,12 +1,12 @@
 # FutureMarketingAI (FMai)
 
-> FMai builds Clyde, the AI colleague of your agency (Dutch: AI-collega). Clyde works in a loop per client: goals and strategy, research, a content agenda per channel, execution (Clyde creates, the team and the client approve) and reporting that feeds the next goal. Skills for strategy, social media, blogs, ads, Instagram DMs, email, reporting and SEO/GEO, and a memory per client. The offer for new agencies since 2026-11-09 is Clyde at the introductory price: 1297 EUR per month excl. VAT with 5 client brands included, 199 EUR per extra brand up to 15, 1500 credits per brand per month in one agency pool, 0 EUR onboarding, price fixed for 12 paid months, 3 spots. Regular plans follow after the first three agencies, expected around 2400-2500 EUR per month for 5 brands; after the 12 fixed months agencies on the introductory price pay 30% below the regular price while they stay. Servers and database in the EU; the language model runs at Anthropic and OpenAI (US). Application-gated: no self-service signup. Canonical: https://future-marketing.ai. Founder: Daley. Languages: Dutch (source), English. Pricing canon: offer A1.4, 2026-11-09.
+> FMai builds Clyde, the AI colleague of your agency (Dutch: AI-collega). Clyde works in a loop per client: goals and strategy, research, a content agenda per channel, execution (Clyde creates, the team and the client approve) and reporting that feeds the next goal. Skills for strategy, social media, blogs, ads, Instagram DMs, email, reporting and SEO/GEO, and a memory per client. The offer for new agencies since 2026-11-09 is Clyde at the introductory price: 1297 EUR per month excl. VAT with 5 client brands included, 199 EUR per extra brand up to 15, 1500 credits per brand per month in one agency pool, 0 EUR onboarding, price fixed for 12 paid months, 3 spots, until and including 31 December 2026. Regular plans follow once the introductory price ends, expected around 2400-2500 EUR per month for 5 brands; after the 12 fixed months agencies on the introductory price pay 30% below the regular price while they stay. Servers and database in the EU; the language model runs at Anthropic and OpenAI (US). Application-gated: no self-service signup. Canonical: https://future-marketing.ai. Founder: Daley. Languages: Dutch (source), English. Pricing canon: offer A1.4, 2026-11-09.
 
 ## Company
 
 FutureMarketingAI (FMai) is an AI marketing partnership founded by Daley. The product was repositioned in April 2026 from a services agency to a high-touch partnership platform. Based in the Netherlands, serving EU agencies.
 
-Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 48 hours. This is deliberate: quality of partnership is the product.
+Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price, until and including 31 December 2026. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 48 hours. This is deliberate: quality of partnership is the product.
 
 The first client is SkinClarity Club, a Dutch skincare business with 3 Instagram accounts. FutureMarketingAI is the agency for SkinClarity Club, and all of Clyde's live skills are switched on there.
 
@@ -34,7 +34,7 @@ The loop. Everything hangs on the goal of the client:
 
 Control. Per task the agency chooses how independently Clyde works: observe, propose, do and report, or fully on his own. Critical actions such as ad spend are always proposed first. What Clyde did shows in the log on the dashboard.
 
-People. Team members are assigned to clients and see what is ready, what waits for approval and what went live. The agency's client gets their own dashboard where everything is complete and where they approve, their own content library to add photos and video, requests to the agency from that dashboard, and their own Clyde in the dashboard and on WhatsApp.
+People. Team members are assigned to clients and see what is ready, what waits for approval and what went live. The agency's client gets their own dashboard where everything is complete and where they approve, their own content library to add photos and video, requests to the agency from that dashboard, and their own Clyde in the dashboard and, outside white-label, on WhatsApp.
 
 Entrances. The dashboard for the complete picture. WhatsApp on the go: ask Clyde how things stand, he reports himself when something deviates or waits for you, and the SEO report arrives every Friday. Content is approved in the dashboard or in the web app. Clyde installs as a web app on the home screen of your phone, without an app store, for the agency and for its client.
 
@@ -195,11 +195,11 @@ Page: https://future-marketing.ai/nl/skills/clyde (Working with Clyde). What Cly
 
 ## Pricing
 
-All prices in EUR per month excluding VAT unless stated. Pricing canon: offer A1.4, 2026-11-09, mirrored in `src/lib/pricing-data.ts` of this site. New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months, expected around 2,400-2,500 EUR per month for 5 client brands; after the 12 fixed months agencies on the introductory price pay 30% below the regular price while the subscription runs without a break. Growth, Professional and Enterprise are no longer for sale. Existing clients keep their agreement as signed; it is not retroactively adjusted.
+All prices in EUR per month excluding VAT unless stated. Pricing canon: offer A1.4, 2026-11-09, mirrored in `src/lib/pricing-data.ts` of this site. New agencies have one offer: Clyde at the introductory price, until and including 31 December 2026. Regular plans follow once the introductory price ends, built on three measured months, expected around 2,400-2,500 EUR per month for 5 client brands; after the 12 fixed months agencies on the introductory price pay 30% below the regular price while the subscription runs without a break. Growth, Professional and Enterprise are no longer for sale. Existing clients keep their agreement as signed; it is not retroactively adjusted.
 
 ### Introductory price, 1,297 EUR per month excl. VAT, 5 client brands included
 
-- 3 spots; the counter on the site counts signed spots only
+- 3 spots, until and including 31 December 2026; the counter on the site counts signed spots only
 - 199 EUR per extra client brand per month, up to 15 brands (6 brands 1,496 EUR, 10 brands 2,292 EUR, 15 brands 3,287 EUR)
 - 1,500 credits per client brand per month, in one pool for the whole agency; included credits expire at the end of the month, bought credits stay valid for 12 months
 - 0 EUR onboarding
@@ -262,7 +262,7 @@ Not in this case: revenue, reach or lead figures.
 
 ## Client portal
 
-Page: https://future-marketing.ai/nl/client-portal. The agency's client gets their own portal, in the agency's name with white-label on. There they approve, reject or ask for a change, see what goes live when per channel, read back the reports delivered to them, add their own images and send requests through one form (an extra post, a campaign or input for their strategy); every request becomes a ticket. Only a manager on the client's team approves; the others follow along. On a phone the portal has a fixed bar at the bottom. The client's own Clyde, in the portal and on WhatsApp, answers questions about their own marketing and only reads: he plans, changes and publishes nothing. The client cannot approve or request anything through WhatsApp. The page shows real screens of the demo client Dagspa Luwte (the calendar, the calendar on a phone and the request form); the portal with white-label, the approval window and the Ask Clyde card are rebuilt scenes.
+Page: https://future-marketing.ai/nl/client-portal. The agency's client gets their own portal, in the agency's name with white-label on. There they approve, reject or ask for a change, see what goes live when per channel, read back the reports delivered to them, add their own images and send requests through one form (an extra post, a campaign or input for their strategy); every request becomes a ticket. Only a manager on the client's team approves; the others follow along. On a phone the portal has a fixed bar at the bottom. The client's own Clyde, in the portal and, outside white-label, on WhatsApp, answers questions about their own marketing; he plans and publishes nothing, and a request to change something goes to the agency. The client cannot approve or request anything through WhatsApp. The page shows real screens of the demo client Dagspa Luwte (the calendar, the calendar on a phone and the request form); the portal with white-label, the approval window and the Ask Clyde card are rebuilt scenes.
 
 ## Memory per client
 
@@ -377,7 +377,7 @@ Type: FAQPage
 URL: https://future-marketing.ai
 
 Q: Wat kost FutureMarketingAI?
-A: Clyde kost met de introductieprijs 1.297 EUR per maand excl. btw, met 5 klantmerken inbegrepen. Elk extra klantmerk kost 199 EUR per maand, tot 15 merken. Je krijgt 1.500 credits per klantmerk per maand, in één pot voor je bureau. De onboarding kost 0 EUR en de prijs staat 12 betaalde maanden vast. Er zijn 3 plekken tegen de introductieprijs. Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond de 2.400-2.500 EUR per maand voor 5 klantmerken. Na de 12 vaste maanden betaal je 30% minder dan de reguliere prijs, zolang je klant blijft.
+A: Clyde kost met de introductieprijs 1.297 EUR per maand excl. btw, met 5 klantmerken inbegrepen. Elk extra klantmerk kost 199 EUR per maand, tot 15 merken. Je krijgt 1.500 credits per klantmerk per maand, in één pot voor je bureau. De onboarding kost 0 EUR en de prijs staat 12 betaalde maanden vast. Er zijn 3 plekken tegen de introductieprijs, tot en met 31 december 2026. Reguliere pakketten volgen zodra de introductieprijs stopt; we verwachten rond de 2.400-2.500 EUR per maand voor 5 klantmerken. Na de 12 vaste maanden betaal je 30% minder dan de reguliere prijs, zolang je klant blijft.
 
 Q: Kan ik stoppen wanneer ik wil?
 A: Ja. Clyde is maandelijks opzegbaar, vóór de volgende periode. Het is geen eenmalige betaling maar een maandelijks abonnement, met een prijs die 12 betaalde maanden vaststaat.

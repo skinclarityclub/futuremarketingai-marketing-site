@@ -24,9 +24,9 @@ export const SUPPORT_TOPICS: TopicDefinition[] = [
  ],
  content: `## FutureMarketingAI Pricing
 
-New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Until then the pricing page shows only the introductory price. Growth, Professional and Enterprise are not for sale.
+New agencies have one offer: Clyde at the introductory price. Regular plans follow once the introductory price ends, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Until then the pricing page shows only the introductory price. Growth, Professional and Enterprise are not for sale.
 
-**Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots)
+**Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots, until and including 31 December 2026)
 - EUR 199 per extra client brand per month, up to 15 brands. 6 brands EUR 1,496, 10 brands EUR 2,292, 15 brands EUR 3,287
 - 1,500 credits per client brand per month, in one pool for the whole agency. Included credits expire at the end of the month; bought credits stay valid for 12 months
 - EUR 0 onboarding
@@ -141,7 +141,7 @@ What matters to an agency owner is pipeline, margin, revenue per FTE and client 
  content: `## Introductory price
 
 **What Is It?**
-The offer for new agencies is Clyde at the introductory price: EUR 1,297 per month excl. VAT with 5 client brands included, EUR 199 per extra brand up to 15, and 1,500 credits per brand per month in one agency pool. There are 3 spots. After the first three agencies, regular plans follow, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands.
+The offer for new agencies is Clyde at the introductory price: EUR 1,297 per month excl. VAT with 5 client brands included, EUR 199 per extra brand up to 15, and 1,500 credits per brand per month in one agency pool. There are 3 spots, until and including 31 December 2026. When the introductory price ends, regular plans follow, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands.
 
 **Benefits:**
 - Price fixed for 12 paid months, cancel monthly; after that 30% below the regular price while the subscription runs without a break
@@ -160,9 +160,9 @@ The offer for new agencies is Clyde at the introductory price: EUR 1,297 per mon
 Marketing agencies who want to:
 - Serve more clients per team member, with 5 client brands included and room to grow to 15
 - Have direct influence on product development
-- Start early: there are 3 spots
+- Start early: there are 3 spots, until and including 31 December 2026
 
-**Spots:** 3 spots at the introductory price. The counter on the site counts signed spots only; do not state a number taken beyond what the site shows.
+**Spots:** 3 spots at the introductory price, until and including 31 December 2026. The counter on the site counts signed spots only; do not state a number taken beyond what the site shows.
 
 Existing clients keep their agreement exactly as signed. Never call the offer Founding or Founder.`,
  },
