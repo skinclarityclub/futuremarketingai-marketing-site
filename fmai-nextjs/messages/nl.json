@@ -118,7 +118,7 @@
         "3": "Clyde schrijft in de stem van de klant, vanuit wat hij over die klant onthoudt: aanbod, toon en wat je nooit belooft. Vannacht vijf blogs voor Luwte, ook die over je eerste keer, elk al gekeurd op vindbaarheid en betrouwbaarheid.",
         "4": "Jij beslist per dag wat klaarstaat, met bijschrift, platformcheck en taalcontrole erbij: goedkeuren, aanpassen of overslaan. De klant kijkt mee in het portaal op de telefoon. Niets gaat live zonder akkoord.",
         "5": "Zaterdag ben jij vrij. De post gaat op het ingeplande moment live, met per kanaal een eigen tekst: Instagram, Facebook, LinkedIn, X, Threads, TikTok en YouTube. Wie reageert met RUST, krijgt een DM met de link om te boeken. Pauzeren kan altijd.",
-        "6": "Zondag zet Clyde de week van elke klant op een rij, zoals de boekingen tegen het doel. Het weekrapport komt als PDF in de WhatsApp van de klant."
+        "6": "Zondag zet Clyde de week van elke klant op een rij, zoals de boekingen tegen het doel. Het weekrapport staat daarna klaar in de app."
       },
       "rail": {
         "0": {
@@ -2335,13 +2335,13 @@
   "skills-reporting": {
     "meta": {
       "title": "Automatische marketingrapportage voor bureaus | Clyde",
-      "description": "Clyde maakt per klant een weekrapport en een maandrapport uit de echte cijfers, met uitleg in gewone taal. Je klant leest het in zijn portaal."
+      "description": "Clyde maakt per klant een weekrapport uit de echte cijfers, met uitleg in gewone taal. Je klant leest het in zijn portaal."
     },
     "demo": "Voorbeeldbureau en voorbeeldmerken uit de demo-omgeving van de app.",
     "hero": {
       "eyebrow": "Rapportage",
       "title": "Automatische marketingrapportage per klant.",
-      "definition": "Per klant zet Clyde de cijfers die ertoe doen op één plek: het doel van het merk, wat de posts deden en waar bezoekers vandaan kwamen. Elke week een weekrapport en elke maand een evaluatie, met uitleg in gewone taal. Je klant leest hetzelfde in zijn portaal.",
+      "definition": "Per klant zet Clyde de cijfers die ertoe doen op één plek: het doel van het merk, wat de posts deden en waar bezoekers vandaan kwamen. Elke week een weekrapport, met uitleg in gewone taal. Je klant leest hetzelfde in zijn portaal.",
       "factsLabel": "Kort",
       "facts": {
         "client": {
@@ -2382,10 +2382,6 @@
           "label": "Weekrapport",
           "text": "Een terugblik op de week en een vooruitblik op de volgende, per klant."
         },
-        "month": {
-          "label": "Maandevaluatie",
-          "text": "Eens per maand: wat werkte, wat niet, en de les die je meeneemt naar de volgende maand."
-        },
         "ask": {
           "label": "Vraag Clyde",
           "text": "Welke post deed het het best? Welk kanaal groeit? Je stelt de vraag naast de cijfers van die klant."
@@ -2394,7 +2390,7 @@
     },
     "portal": {
       "title": "Je klant leest het in zijn portaal.",
-      "sub": "Onder Rapporten ziet je klant dezelfde cijfers, in zijn eigen woorden: een getal dat jij invoert, heet daar ingevoerd door je bureau. De weekrapporten en de maandevaluaties staan er ook, om terug te lezen.",
+      "sub": "Onder Rapporten ziet je klant dezelfde cijfers, in zijn eigen woorden: een getal dat jij invoert, heet daar ingevoerd door je bureau. De weekrapporten staan er ook, om terug te lezen.",
       "shot": {
         "bar": "Klantportaal · Rapporten",
         "scrollLabel": "De rapportage in het klantportaal, scrollbaar",
@@ -2409,7 +2405,7 @@
       "items": {
         "client": {
           "q": "Kan mijn klant het rapport zelf lezen?",
-          "a": "Ja. In zijn portaal staat onder Rapporten het overzicht met zijn doel, plus de weekrapporten en de maandevaluaties. Hij leest mee; aanpassen doe jij. Wat hij verder ziet, staat op <link>de pagina over het klantportaal</link>."
+          "a": "Ja. In zijn portaal staat onder Rapporten het overzicht met zijn doel, plus de weekrapporten. Hij leest mee; aanpassen doe jij. Wat hij verder ziet, staat op <link>de pagina over het klantportaal</link>."
         },
         "sources": {
           "q": "Welke bronnen gebruikt Clyde?",
@@ -2421,7 +2417,7 @@
         },
         "often": {
           "q": "Hoe vaak komt er een rapport?",
-          "a": "Elke week een weekrapport en elke maand een maandevaluatie, per klant. De cijfers zelf bekijk je wanneer je wilt, per week, per vier weken of per dertien weken. Het SEO-rapport per klantsite staat op <link>de pagina over SEO en GEO</link>."
+          "a": "Elke week een weekrapport, per klant. De cijfers zelf bekijk je wanneer je wilt, per week, per vier weken of per dertien weken. Het SEO-rapport per klantsite staat op <link>de pagina over SEO en GEO</link>."
         }
       }
     },

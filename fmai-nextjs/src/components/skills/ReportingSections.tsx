@@ -11,7 +11,7 @@ import { Arrow } from '@/components/proof/Arrow'
 import '@/components/proof/proof.css'
 
 const FACT_KEYS = ['client', 'source', 'portal'] as const
-const CARD_KEYS = ['week', 'month', 'ask'] as const
+const CARD_KEYS = ['week', 'ask'] as const
 const FAQ_KEYS = ['client', 'sources', 'missing', 'often'] as const
 // --w is half the pixel width of the 2x capture, so a real screen is never shown larger than it is (proof.css)
 const fit = (w: number) => ({ '--w': `${w}px` }) as CSSProperties
@@ -109,7 +109,7 @@ export async function ReportingSections({ locale }: { locale: string }) {
         <div className="g6-in">
           {head('rp-uitleg', 'explain')}
           <div className="g6-body">
-            <div className="g6-cards g6-three">
+            <div className="g6-cards">
               {CARD_KEYS.map((k) => (
                 <div className="g6-card" key={k}>
                   <p className="g6-eb">{t(`explain.cards.${k}.label`)}</p>

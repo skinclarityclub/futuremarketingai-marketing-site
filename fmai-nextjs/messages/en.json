@@ -118,7 +118,7 @@
         "3": "Clyde writes in the client's voice, from what he remembers about that client: offer, tone and what you never promise. Last night five blogs for Luwte, including the one about your first time, each already checked for findability and trustworthiness.",
         "4": "You decide per day what is ready, with caption, platform check and language check: approve, adjust or skip. The client follows along in the portal on their phone. Nothing goes live without approval.",
         "5": "On Saturday you are off. The post goes live at the scheduled moment, with its own text per channel: Instagram, Facebook, LinkedIn, X, Threads, TikTok and YouTube. Whoever comments RUST gets a DM with the link to book. You can always pause.",
-        "6": "On Sunday Clyde lines up each client's week, such as the bookings against the goal. The weekly report arrives as a PDF in the client's WhatsApp."
+        "6": "On Sunday Clyde lines up each client's week, such as the bookings against the goal. The weekly report is then ready in the app."
       },
       "rail": {
         "0": {
@@ -2335,13 +2335,13 @@
   "skills-reporting": {
     "meta": {
       "title": "Automated marketing reporting for agencies | Clyde",
-      "description": "Clyde builds a weekly and a monthly report per client from the real figures, explained in plain language. Your client reads it in their portal."
+      "description": "Clyde builds a weekly report per client from the real figures, explained in plain language. Your client reads it in their portal."
     },
     "demo": "Example agency and example brands from the demo environment of the app.",
     "hero": {
       "eyebrow": "Reporting",
       "title": "Automated marketing reporting per client.",
-      "definition": "Per client, Clyde puts the figures that matter in one place: the brand's goal, what the posts did and where visitors came from. A weekly report every week and an evaluation every month, explained in plain language. Your client reads the same in their portal.",
+      "definition": "Per client, Clyde puts the figures that matter in one place: the brand's goal, what the posts did and where visitors came from. A weekly report every week, explained in plain language. Your client reads the same in their portal.",
       "factsLabel": "In short",
       "facts": {
         "client": {
@@ -2382,10 +2382,6 @@
           "label": "Weekly report",
           "text": "A look back at the week and ahead to the next one, per client."
         },
-        "month": {
-          "label": "Monthly evaluation",
-          "text": "Once a month: what worked, what did not, and the lesson you take into the next month."
-        },
         "ask": {
           "label": "Ask Clyde",
           "text": "Which post did best? Which channel is growing? You ask the question next to that client's figures."
@@ -2394,7 +2390,7 @@
     },
     "portal": {
       "title": "Your client reads it in their portal.",
-      "sub": "Under Reports your client sees the same figures, in their own words: a figure you enter is labelled as entered by your agency. The weekly reports and the monthly evaluations are there too, to read back.",
+      "sub": "Under Reports your client sees the same figures, in their own words: a figure you enter is labelled as entered by your agency. The weekly reports are there too, to read back.",
       "shot": {
         "bar": "Client portal · Reports",
         "scrollLabel": "The reporting in the client portal, scrollable",
@@ -2409,7 +2405,7 @@
       "items": {
         "client": {
           "q": "Can my client read the report themselves?",
-          "a": "Yes. In their portal, under Reports, they find the overview with their goal, plus the weekly reports and the monthly evaluations. They read along; you make the changes. What else they see is on <link>the client portal page</link>."
+          "a": "Yes. In their portal, under Reports, they find the overview with their goal, plus the weekly reports. They read along; you make the changes. What else they see is on <link>the client portal page</link>."
         },
         "sources": {
           "q": "Which sources does Clyde use?",
@@ -2421,7 +2417,7 @@
         },
         "often": {
           "q": "How often is there a report?",
-          "a": "A weekly report every week and a monthly evaluation every month, per client. You look at the figures themselves whenever you like, per week, per four weeks or per thirteen weeks. The SEO report per client site is on <link>the SEO and GEO page</link>."
+          "a": "A weekly report every week, per client. You look at the figures themselves whenever you like, per week, per four weeks or per thirteen weeks. The SEO report per client site is on <link>the SEO and GEO page</link>."
         }
       }
     },
