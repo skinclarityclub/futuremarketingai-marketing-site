@@ -1148,7 +1148,7 @@
     "credits": {
       "eyebrow": "Credits",
       "title": "What is a credit?",
-      "body1": "A credit is the unit for what Clyde does. A static post costs 20 credits, a carousel 30, a short 60 and a variant for another channel 2. A blog costs 20, a research memo 50, a monthly report 100 and an SEO/GEO check 200. A question to Clyde costs 1 to 17 credits, depending on the model.",
+      "body1": "A credit is the unit for what Clyde does. A static post costs 20 credits, a carousel 30, a short 60 and a variant for another channel 2. A blog costs 20, a research memo 50 and an SEO/GEO check 200. A question to Clyde costs 1 to 17 credits, depending on the model.",
       "body2": "You get {creditsPerBrand} credits per client brand per month, in one pool for your whole agency: {credits} credits at {included} client brands. Included credits expire at the end of the month. When they run out, Clyde takes no more actions that cost credits until the next month, unless you top up. There is never an automatic overage on your invoice, and during your {lock} fixed months a rate can only go down.",
       "packsTitle": "Need more in a month? Top up credits.",
       "packCredits": "{credits} credits",
@@ -1253,12 +1253,12 @@
         }
       },
       "extras": {
-        "n1": "Also each month: 4 new images, a blog, a research memo, an SEO/GEO check, a monthly report and about 100 questions to Clyde.",
+        "n1": "Also each month: 4 new images, a blog, a research memo, an SEO/GEO check and about 100 questions to Clyde.",
         "n2": "X and Threads where they fit the brand: each up to 3× a week, as variants. You choose that per brand during onboarding.",
         "n3": "Your agency approves every piece itself and keeps the contact with the client. If you want help with reviewing, guidance is available on request."
       },
       "notIncluded": "Not included: AI video, voice-over, ads and managing them, DM volume and paid media.",
-      "guideline": "This is a guideline, not a fixed list: your agency can spend the credits differently, across your brands. The month above uses about 1,350 of the {creditsPerBrand} credits; the rest leaves room for corrections."
+      "guideline": "This is a guideline, not a fixed list: your agency can spend the credits differently, across your brands. The month above uses about 1,250 of the {creditsPerBrand} credits; the rest leaves room for corrections."
     }
   },
   "alternatives": {

@@ -449,7 +449,7 @@
     "credits": {
       "eyebrow": "Créditos",
       "title": "¿Qué es un crédito?",
-      "body1": "Un crédito es la unidad de cálculo de lo que hace Clyde. Un post estático cuesta 20 créditos, un carrusel 30, un short 60 y una variante para otro canal 2. Un blog cuesta 20, un memo de investigación 50, un informe mensual 100 y un chequeo SEO/GEO 200. Una pregunta a Clyde cuesta de 1 a 17 créditos, según el modelo.",
+      "body1": "Un crédito es la unidad de cálculo de lo que hace Clyde. Un post estático cuesta 20 créditos, un carrusel 30, un short 60 y una variante para otro canal 2. Un blog cuesta 20, un memo de investigación 50 y un chequeo SEO/GEO 200. Una pregunta a Clyde cuesta de 1 a 17 créditos, según el modelo.",
       "body2": "Recibes {creditsPerBrand} créditos por marca cliente al mes, en una bolsa para toda tu agencia: {credits} créditos con {included} marcas cliente. Los créditos incluidos caducan al final del mes. Si se acaban, Clyde no realiza más acciones que cuesten créditos hasta el mes siguiente, salvo que compres más. Nunca hay un exceso automático en tu factura, y durante tus {lock} meses fijos una tarifa solo puede bajar.",
       "packsTitle": "¿Necesitas más en un mes? Compra créditos extra.",
       "packCredits": "{credits} créditos",
@@ -554,12 +554,12 @@
         }
       },
       "extras": {
-        "n1": "Además, cada mes: 4 imágenes nuevas, un blog, un memo de investigación, un chequeo SEO/GEO, un informe mensual y unas 100 preguntas a Clyde.",
+        "n1": "Además, cada mes: 4 imágenes nuevas, un blog, un memo de investigación, un chequeo SEO/GEO y unas 100 preguntas a Clyde.",
         "n2": "X y Threads donde encajen con la marca: cada uno hasta 3 veces por semana, como variantes. Lo eliges por marca durante el onboarding.",
         "n3": "Tu agencia aprueba cada pieza y mantiene el contacto con el cliente. Si quieres ayuda con la revisión, el acompañamiento está disponible bajo petición."
       },
       "notIncluded": "No incluido: vídeo con IA, locución, anuncios y su gestión, volumen de DM y medios pagados.",
-      "guideline": "Es una pauta, no una lista fija: tu agencia puede usar los créditos de otra forma, entre tus marcas. El mes de arriba usa unos 1.350 de los {creditsPerBrand} créditos; el resto deja margen para correcciones."
+      "guideline": "Es una pauta, no una lista fija: tu agencia puede usar los créditos de otra forma, entre tus marcas. El mes de arriba usa unos 1.250 de los {creditsPerBrand} créditos; el resto deja margen para correcciones."
     }
   },
   "alternatives": {
