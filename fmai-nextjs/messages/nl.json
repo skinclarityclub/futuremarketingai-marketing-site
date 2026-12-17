@@ -252,16 +252,16 @@
         },
         "s6": {
           "n1": "Nova Digital / Resultaten / Boekingen",
-          "n10": "PDF",
-          "n11": "Hoi Noor, het weekrapport van Luwte staat klaar. Boekingen: 86, het doel was 80 per vier weken.",
+          "n10": "Klaar in de app",
+          "n11": "Hoi Noor, het weekrapport van Luwte staat klaar in de app. Boekingen: 86, het doel was 80 per vier weken.",
           "n2": "Terug in de strategie",
           "n3": "Clyde leert van wat werkte en wat je team afwees. Een nieuwe koers legt hij eerst voor.",
           "n4": "Routine · Weekrapport Luwte",
-          "n5": "WhatsApp van de klant: weekrapport",
+          "n5": "De app van de klant: weekrapport",
           "n6": "Clyde",
-          "n7": "WhatsApp",
-          "n8": "PDF",
-          "n9": "Weekrapport Luwte.pdf"
+          "n7": "In de app",
+          "n8": "WEEK",
+          "n9": "Weekrapport Luwte"
         }
       },
       "sub": "Zeven dagen, van dagstart tot weekrapport. Clyde draait de marketing voor al je klanten, jij houdt de regie en je klant kijkt mee.",
@@ -3482,7 +3482,7 @@
     },
     "measure": {
       "title": "Meten: rapportage, SEO en GEO.",
-      "sub": "Per klant een weekrapport en een maandrapport uit de echte cijfers, dat je klant in zijn portaal leest. Daarnaast volgt Clyde de posities in Google en hoe vaak ChatGPT, Perplexity en Google AI Overviews je klant noemen.",
+      "sub": "Per klant een weekrapport uit de echte cijfers, dat je klant in zijn portaal leest. Daarnaast volgt Clyde de posities in Google en hoe vaak ChatGPT, Perplexity en Google AI Overviews je klant noemen.",
       "shot": {
         "bar": "Doelen · Boekingen",
         "scrollLabel": "De boekingen per week, scrollbaar",
@@ -3527,7 +3527,7 @@
         "reporting": {
           "what": "Rapportage",
           "tools": "Een eigen overzicht per tool",
-          "clyde": "Week- en maandrapport per klant"
+          "clyde": "Weekrapport per klant"
         },
         "count": {
           "what": "Aantal tools",
