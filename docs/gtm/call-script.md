@@ -249,13 +249,13 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ### Scenario A: Positief signaal
 
-> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die is bijgewerkt en door Daley is goedgekeurd? Past het, dan starten we met de onboarding van vier weken.
+> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die klaar is? Dat gebeurt pas na een juridische review. Past het, dan starten we met de onboarding van vier weken.
 
-Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de site, met open juridische punten). Niet versturen voordat Daley het zelf heeft gelezen.
+Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de site, met open juridische punten). Niet versturen pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is.
 
 ### Scenario B: Twijfelend
 
-> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die is bijgewerkt en Daley hem heeft goedgekeurd. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
+> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die klaar is, na een juridische review. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
 
 ### Scenario C: Nee
 
@@ -263,9 +263,9 @@ Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de sit
 
 ### Notes (EN)
 
-- Always end with a clear next step (agreement once Daley has approved it, schedule follow-up, or close out gracefully)
+- Always end with a clear next step (agreement only after Daley's reading and the legal review, schedule follow-up, or close out gracefully)
 - Never end a call without knowing what happens next
-- If positive: send the agreement only pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is
+- If positive: send the agreement only after Daley has read the final text and the legal review is done
 - If hesitant: set a specific callback date (not "sometime next week")
 - If no: respect it, maintain the relationship
 
