@@ -265,7 +265,7 @@ Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de sit
 
 - Always end with a clear next step (agreement once Daley has approved it, schedule follow-up, or close out gracefully)
 - Never end a call without knowing what happens next
-- If positive: send the agreement only after Daley has read the updated draft
+- If positive: send the agreement only pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is
 - If hesitant: set a specific callback date (not "sometime next week")
 - If no: respect it, maintain the relationship
 
@@ -279,8 +279,8 @@ Onmiddellijk na elke call:
 - [ ] Noteer alle bezwaren en je antwoorden
 - [ ] Noteer welke vaardigheden het meest resoneerden
 - [ ] Stuur follow-up binnen 24 uur:
-  - Positief: overeenkomst via email, pas na akkoord van Daley op de bijgewerkte tekst
-  - Twijfelend: samenvatting; overeenkomst pas na akkoord van Daley op de bijgewerkte tekst
+  - Positief: overeenkomst via email, pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is
+  - Twijfelend: samenvatting; overeenkomst pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is
   - Nee: kort bedankbericht
 - [ ] Plan volgende touch als niet gesloten
 - [ ] Voeg nieuwe bezwaren toe aan dit document als ze niet in de lijst staan

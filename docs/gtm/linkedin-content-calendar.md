@@ -108,7 +108,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Language    | EN (broader reach)                                                                                                                                                                                                |
 | Key message | Educational: show one workflow from brief to approved, scheduled post, and where the agency approves. No claim about replacing tools or fewer subscriptions. |
 | Hook        | "Wat als je content, planning en goedkeuring in een plek doet, met een AI-collega die het voorbereidt?"                                                                                                                                   |
-| CTA         | "Which tools would you replace first? Drop a comment."                                                                                                                                                            |
+| CTA         | "Which step in your content workflow costs you the most time? Drop a comment."                                                                                                                                                            |
 | Notes       | English for broader reach. Educational format -- no hard sell. Position as thought leadership. Create a simple workflow visual in Canva (no claim about how many tools are replaced).                                           |
 
 ---
@@ -149,7 +149,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 
 If a scheduled post does not feel right, swap with one of these:
 
-- "De ROI berekening: AI medewerker vs junior marketeer" (data post) [alleen met een bron voor het salaris; zonder bron niet plaatsen]
+- "Welke voorbereidende stappen Clyde overneemt en welke jij goedkeurt" (data post, alleen met metingen uit de app)
 - "5 signalen dat je bureau klaar is voor AI" (listicle)
 - "Waarom ik geen marketing automation tool bouw" (contrarian)
 - "Het verschil tussen AI-tools en een AI-collega" (educational)

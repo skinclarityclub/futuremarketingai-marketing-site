@@ -9,7 +9,7 @@ created: 2026-03-20
 source: Phase 05 GTM Research
 ---
 
-> **Let op:** Dit is een concept, bijgewerkt op 17-12-2026 naar het live aanbod (pricing-pagina; zie [[call-script-AUDIT-2026-12-17]]). Daley leest de nieuwe versie zelf voordat deze naar een bureau gaat. Laat juridisch reviewen voor gebruik. Teksten tussen [Daley beslist] staan niet op de site.
+> **Let op:** Dit is een concept, bijgewerkt op 17-12-2026 naar het live aanbod (pricing-pagina; zie [[call-script-AUDIT-2026-12-17]]). Dit concept gaat pas naar een bureau nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is. Teksten tussen [Daley beslist] staan niet op de site.
 >
 > **Open juridische punten (Daley en jurist beslissen; de openbare servicevoorwaarden op de site wijken af):**
 > 1. Partij en recht: de site noemt FutureMarketingAI OÜ (Ests registratienummer 17656897), Ests recht en de rechtbank van Harju in Tallinn (nl.json:1712, 1740); dit sjabloon heeft de partij nog open, Nederlands recht en de rechter van de vestigingsplaats (art. 1 en 10).
@@ -66,9 +66,9 @@ Per actief klantmerk van het Bureau (5 inbegrepen, tot maximaal 15):
 - een portaal op naam van het Bureau;
 - 1.500 credits per actief klantmerk per maand, in een pot voor het hele Bureau (zie 4.5).
 
-Niets gaat live zonder goedkeuring van het Bureau. Clyde plant goedgekeurde berichten in op de dag en het uur uit de kalender, voor de socialmedia-accounts die het Bureau per klant koppelt.
+Niets gaat live zonder goedkeuring van het Bureau, of van de eindklant zelf in het klantportaal als het Bureau die goedkeuring zo heeft ingericht. Clyde plant goedgekeurde berichten in op de dag en het uur uit de kalender, voor de socialmedia-accounts die het Bureau per klant koppelt.
 
-Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Builder zijn nog niet beschikbaar en maken geen deel uit van deze overeenkomst. De leadfunctie is beperkt tot DM-automatisering op Instagram (een trefwoord geeft een DM met een link) en omvat geen leadscore.
+Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Builder zijn nog niet beschikbaar en maken geen deel uit van deze overeenkomst. DM-volume, het beheer van advertenties en betaalde media zijn eveneens niet inbegrepen. De leadfunctie is beperkt tot DM-automatisering op Instagram (een trefwoord geeft een DM met een link; het vervolg wordt als concept ter goedkeuring klaargezet) en omvat geen leadscore.
 
 ### 3.2 Onboarding van vier weken
 
