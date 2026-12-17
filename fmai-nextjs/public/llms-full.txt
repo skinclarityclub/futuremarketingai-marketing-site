@@ -6,7 +6,7 @@
 
 FutureMarketingAI (FMai) is an AI marketing partnership founded by Daley. The product was repositioned in April 2026 from a services agency to a high-touch partnership platform. Based in the Netherlands, serving EU agencies.
 
-Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 48 hours. This is deliberate: quality of partnership is the product.
+Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price, until and including 31 December 2026. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 48 hours. This is deliberate: quality of partnership is the product.
 
 The first client is SkinClarity Club, a Dutch skincare business with 3 Instagram accounts. FutureMarketingAI is the agency for SkinClarity Club, and all of Clyde's live skills are switched on there.
 
@@ -195,11 +195,11 @@ Page: https://future-marketing.ai/nl/skills/clyde (Working with Clyde). What Cly
 
 ## Pricing
 
-All prices in EUR per month excluding VAT unless stated. Pricing canon: offer A1.4, 2026-11-09, mirrored in `src/lib/pricing-data.ts` of this site. New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months, expected around 2,400-2,500 EUR per month for 5 client brands; after the 12 fixed months agencies on the introductory price pay 30% below the regular price while the subscription runs without a break. Growth, Professional and Enterprise are no longer for sale. Existing clients keep their agreement as signed; it is not retroactively adjusted.
+All prices in EUR per month excluding VAT unless stated. Pricing canon: offer A1.4, 2026-11-09, mirrored in `src/lib/pricing-data.ts` of this site. New agencies have one offer: Clyde at the introductory price, until and including 31 December 2026. Regular plans follow after the first three agencies, built on three measured months, expected around 2,400-2,500 EUR per month for 5 client brands; after the 12 fixed months agencies on the introductory price pay 30% below the regular price while the subscription runs without a break. Growth, Professional and Enterprise are no longer for sale. Existing clients keep their agreement as signed; it is not retroactively adjusted.
 
 ### Introductory price, 1,297 EUR per month excl. VAT, 5 client brands included
 
-- 3 spots; the counter on the site counts signed spots only
+- 3 spots, until and including 31 December 2026; the counter on the site counts signed spots only
 - 199 EUR per extra client brand per month, up to 15 brands (6 brands 1,496 EUR, 10 brands 2,292 EUR, 15 brands 3,287 EUR)
 - 1,500 credits per client brand per month, in one pool for the whole agency; included credits expire at the end of the month, bought credits stay valid for 12 months
 - 0 EUR onboarding

@@ -621,7 +621,7 @@
         "n5": "Turns the brand DNA into five to seven content pillars and design templates per brand.",
         "n6": "Pillars and templates per brand.",
         "n7": "<b>4 hours</b>: you review the first batch.",
-        "n8": "Adjusts the voice until it fits, up to three rounds per brand.",
+        "n8": "Adjusts the voice until it fits, up to three examples per feedback series.",
         "n9": "The brand voice is set and approvals are running."
       },
       "sub": "Starting with Clyde takes four weeks and about ten hours of your time in the first month: two, two and four hours, then two hours a week. Daley guides every start himself.",
@@ -676,9 +676,9 @@
         "n6": "at 15 client brands"
       },
       "price": "<b>€1,297</b> per month, excl. VAT",
-      "sub": "Clyde costs €1,297 per month excl. VAT, with five client brands included and €199 per extra client brand, up to 15. Per brand you get 1,500 credits per month. That is the introductory price for the first three agencies: onboarding costs €0 and the price is fixed for 12 paid months.",
+      "sub": "Clyde costs €1,297 per month excl. VAT, with five client brands included and €199 per extra client brand, up to 15. Per brand you get 1,500 credits per month. That is the introductory price for the first three agencies, through 31 December 2026: onboarding costs €0 and the price is fixed for 12 paid months.",
       "title": "€1,297 per month for five client brands.",
-      "regular": "Regular plans follow once the three spots are taken."
+      "regular": "The introductory price ends after 31 December 2026, or earlier if the three spots are taken."
     },
     "vragen": {
       "answers": {
@@ -720,7 +720,7 @@
         "n1": "Or take the AI scan of your agency first"
       },
       "sub": "You talk to me, 30 minutes. One call tells you whether it fits.",
-      "title": "Three spots at the introductory price. Then it is gone."
+      "title": "Three spots at the introductory price, through 31 December. Then it is gone."
     }
   },
   "chatbots": {
@@ -1050,7 +1050,7 @@
       "eyebrow": "Capacity",
       "title": "Capacity and transparency",
       "body": "Three spots. This is not a marketing trick, it is the reality of high-touch onboarding. Daley personally sets up every new client in 4 weeks, and there is an upper bound to how many agencies we can welcome at the same time.",
-      "reasoning": "We choose quality over volume. Better {total} agencies where Clyde truly adds value than 200 where we cannot give enough attention. Once the {total} spots are taken, the introductory price ends. Regular plans follow after that."
+      "reasoning": "We choose quality over volume. Better {total} agencies where Clyde truly adds value than 200 where we cannot give enough attention. Once the {total} spots are taken or 31 December 2026 has passed, the introductory price ends. Regular plans follow after that."
     },
     "founder": {
       "eyebrow": "Founder",
@@ -1064,18 +1064,18 @@
   "pricing": {
     "meta": {
       "title": "Clyde pricing: €1,297 per month | FutureMarketingAI",
-      "description": "What does Clyde cost? €1,297 per month excl. VAT for 5 client brands, €199 per extra brand, 1,500 credits per brand, €0 onboarding. Introductory price for three agencies."
+      "description": "What does Clyde cost? €1,297 per month excl. VAT for 5 client brands, €199 per extra brand, 1,500 credits per brand, €0 onboarding. Introductory price for three agencies, through 31 December 2026."
     },
     "hero": {
       "eyebrow": "Pricing",
       "title": "What does Clyde cost?",
-      "lead": "Clyde costs €{price} per month excl. VAT, with {included} client brands included and €{extra} per extra client brand, up to {max}. Each client brand brings {creditsPerBrand} credits per month. That is the introductory price, for the first {spots} agencies.",
+      "lead": "Clyde costs €{price} per month excl. VAT, with {included} client brands included and €{extra} per extra client brand, up to {max}. Each client brand brings {creditsPerBrand} credits per month. That is the introductory price, for the first {spots} agencies, through 31 December 2026.",
       "checked": "Prices checked on {date}."
     },
     "founding": {
       "eyebrow": "Introductory price",
       "title": "The offer today: the introductory price",
-      "sub": "For the first {spots} agencies: one fixed amount per month for {included} client brands, with the credits for a full month per brand.",
+      "sub": "For the first {spots} agencies, through 31 December 2026: one fixed amount per month for {included} client brands, with the credits for a full month per brand.",
       "perMonth": "per month, excl. VAT",
       "list": {
         "n1": "{included} client brands included, €{extra} per extra client brand, up to {max}",
@@ -1087,7 +1087,7 @@
       "definition": "A workspace is one client brand.",
       "whyTitle": "Why only {spots} spots?",
       "why": "Daley personally sets up every start, for four weeks, and so hears first-hand what the first agencies need. That decides what gets built next. It works with {spots} agencies, not with a hundred.",
-      "after": "Once the {spots} spots are taken, the introductory price ends. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as you stay a client.",
+      "after": "The introductory price ends after 31 December 2026, or earlier if the {spots} spots are taken. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as you stay a client.",
       "cta": "Request a call"
     },
     "included": {
@@ -1187,8 +1187,8 @@
           "answer": "Four weeks, and about ten hours of your time in the first month. Daley does the intake, Clyde reads each client brand and sets up pillars and templates, and together you tune the brand voice until it is right. At the introductory price you pay €0 for it."
         },
         "q8": {
-          "question": "What happens when the {spots} spots are full?",
-          "answer": "Then the introductory price ends. Regular plans follow after that, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. If you have the introductory price, you keep €{price} for {included} client brands for {lock} paid months, and after that {loyalty}% off the regular price for as long as you stay a client."
+          "question": "What happens when the {spots} spots are full or 31 December has passed?",
+          "answer": "Then the introductory price ends for new applications. Regular plans follow after that, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. If you have the introductory price, you keep €{price} for {included} client brands for {lock} paid months, and after that {loyalty}% off the regular price for as long as you stay a client."
         },
         "q9": {
           "question": "Can I grow beyond {included} client brands?",
@@ -1550,7 +1550,7 @@
           "label": "Week 3",
           "title": "Tuning the brand voice",
           "delivers": "<b>4 hours</b>: you review the first batch.",
-          "clyde": "Adjusts the voice until it fits, up to three rounds per brand.",
+          "clyde": "Adjusts the voice until it fits, up to three examples per feedback series.",
           "done": "The brand voice is set and approvals are running."
         },
         "w4": {
@@ -1566,7 +1566,7 @@
     },
     "supply": {
       "title": "What you provide per client.",
-      "sub": "Four things per client brand. Clyde reads the rest himself from your client's site and channels.",
+      "sub": "Four things per client brand. Clyde reads the rest from your client's site and channels, and asks where that does not work.",
       "items": {
         "site": {
           "title": "Your client's website",
@@ -2573,7 +2573,7 @@
         },
         "howLong": {
           "q": "How long until Clyde knows a client?",
-          "a": "The basis is in place after the brand scan in week 1. In week 3 you tune the brand voice together, up to three rounds per brand. The nuance comes in the first month, with your corrections."
+          "a": "The basis is in place after the brand scan in week 1. In week 3 you tune the brand voice together, up to three examples per feedback series. The nuance comes in the first month, with your corrections."
         },
         "kept": {
           "q": "How long does Clyde keep the memory?",
@@ -2596,11 +2596,11 @@
   "apply": {
     "meta": {
       "title": "Apply. Request a call with Daley | FutureMarketingAI",
-      "description": "Apply for a conversation about FutureMarketingAI. Partnership with Clyde for marketing agencies. Three spots at the introductory price."
+      "description": "Apply for a conversation about FutureMarketingAI. Partnership with Clyde for marketing agencies. Three spots at the introductory price, through 31 December 2026."
     },
     "hero": {
       "eyebrow": "Application",
-      "counter": "Max {total} spots at the introductory price",
+      "counter": "Max {total} spots at the introductory price, through 31 December",
       "title": "Request a call",
       "subtitle": "No self-service. No generic sign-up. Daley looks at every application himself and you'll hear from us within 3 business days. Even if it isn't a match."
     },
@@ -2652,7 +2652,7 @@
       },
       "tierLabel": "Which offer fits best?",
       "tierOptions": {
-        "founding": "Introductory price (€1,297 per month excl. VAT for 5 client brands, €199 per extra brand): 3 spots",
+        "founding": "Introductory price (€1,297 per month excl. VAT for 5 client brands, €199 per extra brand): 3 spots, through 31 December",
         "unsure": "Not sure yet"
       },
       "workspacesLabel": "How many workspaces do you expect to need?",
@@ -3200,7 +3200,7 @@
     },
     "clyde": {
       "title": "Their own Clyde, who only reads.",
-      "sub": "Your client gets Clyde too, in their portal and on WhatsApp, for questions about their own marketing. That Clyde reads and explains, but plans, changes and publishes nothing.",
+      "sub": "Your client gets Clyde too, in their portal and, outside white-label, on WhatsApp, for questions about their own marketing. That Clyde plans and publishes nothing; a request to change something goes to you.",
       "note": "This card sits on your client's strategy page, when that page is on for them. Otherwise they ask Clyde through the bar at the top of their portal, or on their phone through Clyde in the bar at the bottom. What you do with Clyde, and what he puts to you, is on the page about working with Clyde.",
       "scene": {
         "label": "Rebuilt card Ask Clyde in the portal, with three questions: Where are we with the goals? What are you doing this month? What do I still need to approve?",
@@ -3273,7 +3273,7 @@
         },
         "whatsapp": {
           "q": "Can my client approve or request something through WhatsApp?",
-          "a": "No. They approve in their portal, on their phone too, and requests go through the form. On WhatsApp they can ask Clyde questions about their own marketing."
+          "a": "No. They approve in their portal, on their phone too, and requests go through the form. On WhatsApp they can ask Clyde questions about their own marketing, except with white-label."
         },
         "price": {
           "q": "What does a portal per client cost?",

@@ -49,7 +49,7 @@ export const CREDIT_PACKS = [
 ] as const
 
 /** The day the prices on /pricing were last checked against the plan; shown on the page. */
-export const PRICING_CHECKED_ON = '2026-11-09'
+export const PRICING_CHECKED_ON = '2026-12-17'
 
 /**
  * Monthly Founding price in EUR for a number of active client brands. Fewer than
