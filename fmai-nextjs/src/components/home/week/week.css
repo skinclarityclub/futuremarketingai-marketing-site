@@ -113,12 +113,14 @@
 #een-week-met-clyde .wahead .wal{width:20px;height:20px;border-radius:99px;background:#25d366;color:#06301a;display:inline-flex;align-items:center;justify-content:center}
 #een-week-met-clyde .wahead .wal svg{width:12px;height:12px}
 #een-week-met-clyde .wahead b{color:#e9edf4;font-weight:600}
+#een-week-met-clyde .wa.ap{border-color:rgba(0,212,170,.28)}
+#een-week-met-clyde .wa.ap .wahead .wal{background:var(--teal);color:#05221c}
 #een-week-met-clyde .bub{background:#1d2b27;border-radius:4px 14px 14px 14px;padding:9px 10px;font-size:12.5px;line-height:1.45;color:#e6ece9}
 #een-week-met-clyde .bub-out{background:#0f4f3f;border-radius:14px 4px 14px 14px;align-self:flex-end}
-#een-week-met-clyde .pdf{display:flex;align-items:center;gap:9px;padding:8px;border-radius:10px;background:rgba(0,0,0,.25);margin-bottom:6px}
-#een-week-met-clyde .pdf .pi{width:30px;height:36px;border-radius:5px;background:#f2f4f7;color:#c0392b;font-family:var(--font-jetbrains-mono),monospace;font-size:8px;font-weight:500;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px}
-#een-week-met-clyde .pdf b{display:block;font-size:12px;font-weight:600;color:#f1f5f3}
-#een-week-met-clyde .pdf span{font-size:10.5px;color:#9fb0a9}
+#een-week-met-clyde .apc{display:flex;align-items:center;gap:9px;padding:8px;border-radius:10px;background:rgba(0,0,0,.25);margin-bottom:6px}
+#een-week-met-clyde .apc .pi{width:30px;height:36px;border-radius:5px;background:#f2f4f7;color:#0b6e5c;font-family:var(--font-jetbrains-mono),monospace;font-size:8px;font-weight:500;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px}
+#een-week-met-clyde .apc b{display:block;font-size:12px;font-weight:600;color:#f1f5f3}
+#een-week-met-clyde .apc span{font-size:10.5px;color:#9fb0a9}
 #een-week-met-clyde .watime{display:block;text-align:right;font-size:10px;color:#8ea39b;margin-top:3px}
 #een-week-met-clyde .wabtns{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 #een-week-met-clyde .wabtns button{height:36px;border-radius:10px;border:0;background:#1d2b27;color:#5be7a0;font-family:var(--font-dm-sans),sans-serif;font-size:13px;font-weight:600}

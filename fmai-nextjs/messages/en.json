@@ -252,16 +252,16 @@
         },
         "s6": {
           "n1": "Nova Digital / Results / Bookings",
-          "n10": "PDF",
-          "n11": "Hoi Noor, het weekrapport van Luwte staat klaar. Boekingen: 86, het doel was 80 per vier weken.",
+          "n10": "Klaar in de app",
+          "n11": "Hoi Noor, het weekrapport van Luwte staat klaar in de app. Boekingen: 86, het doel was 80 per vier weken.",
           "n2": "Back into the strategy",
           "n3": "Clyde learns from what worked and from what your team rejected. A new course he puts to you first.",
           "n4": "Routine · Weekly report Luwte",
-          "n5": "Client's WhatsApp: weekly report",
+          "n5": "The client's app: weekly report",
           "n6": "Clyde",
-          "n7": "WhatsApp",
-          "n8": "PDF",
-          "n9": "Weekrapport Luwte.pdf"
+          "n7": "In the app",
+          "n8": "WEEK",
+          "n9": "Weekrapport Luwte"
         }
       },
       "sub": "Seven days, from day start to weekly report. Clyde runs the marketing for all your clients, you stay in charge and your client follows along.",
@@ -3482,7 +3482,7 @@
     },
     "measure": {
       "title": "Measure: reporting, SEO and GEO.",
-      "sub": "Per client a weekly and a monthly report from the real figures, which your client reads in their portal. Clyde also follows the positions in Google and how often ChatGPT, Perplexity and Google AI Overviews mention your client.",
+      "sub": "Per client a weekly report from the real figures, which your client reads in their portal. Clyde also follows the positions in Google and how often ChatGPT, Perplexity and Google AI Overviews mention your client.",
       "shot": {
         "bar": "Goals · Bookings",
         "scrollLabel": "Bookings per week, scrollable",
@@ -3527,7 +3527,7 @@
         "reporting": {
           "what": "Reporting",
           "tools": "A separate overview per tool",
-          "clyde": "Weekly and monthly report per client"
+          "clyde": "Weekly report per client"
         },
         "count": {
           "what": "Number of tools",

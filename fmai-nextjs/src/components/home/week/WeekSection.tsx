@@ -998,12 +998,12 @@ export function WeekView({ t }: { t: WeekT }) {
                 </div>
               </div>
               <div className="cl">
-                <div className="wa" aria-label={t("screens.s6.n5")}>
+                <div className="wa ap" aria-label={t("screens.s6.n5")}>
                   {' '}
                   <div className="wahead">
                     <span className="wal">
                       <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" style={{ fill: "currentColor" } as CSSProperties} />
+                        <use href="#i-nd" />
                       </svg>
                     </span>
                     <b>
@@ -1015,7 +1015,7 @@ export function WeekView({ t }: { t: WeekT }) {
                   </div>
                   {' '}
                   <div className="bub">
-                    <div className="pdf">
+                    <div className="apc">
                       <span className="pi">
                         {t("screens.s6.n8")}
                       </span>

@@ -2783,7 +2783,7 @@
     },
     "measure": {
       "title": "Measure: reporting, SEO and GEO.",
-      "sub": "Per client a weekly and a monthly report from the real figures, which your client reads in their portal. Clyde also follows the positions in Google and how often ChatGPT, Perplexity and Google AI Overviews mention your client.",
+      "sub": "Per client a weekly report from the real figures, which your client reads in their portal. Clyde also follows the positions in Google and how often ChatGPT, Perplexity and Google AI Overviews mention your client.",
       "shot": {
         "bar": "Goals · Bookings",
         "scrollLabel": "Bookings per week, scrollable",
@@ -2828,7 +2828,7 @@
         "reporting": {
           "what": "Reporting",
           "tools": "A separate overview per tool",
-          "clyde": "Weekly and monthly report per client"
+          "clyde": "Weekly report per client"
         },
         "count": {
           "what": "Number of tools",
