@@ -22,7 +22,7 @@ source: Phase 05 GTM Research
 - [ ] Noteer 2-3 pijnpunten die waarschijnlijk spelen
 - [ ] Selecteer 2-3 vaardigheden die het best aansluiten bij hun situatie
 - [ ] Zorg dat screen share klaarstaat met dashboard of demo video
-- [ ] Open founding-member-agreement.md voor referentie (concept; gaat niet naar een prospect zonder Daley)
+- [ ] Open founding-member-agreement.md voor referentie (concept; versturen pas als Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is)
 
 ---
 
