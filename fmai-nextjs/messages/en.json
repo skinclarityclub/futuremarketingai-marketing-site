@@ -940,7 +940,7 @@
     },
     "hero": {
       "eyebrow": "About FutureMarketingAI",
-      "badge": "Introductory price · max {total} spots",
+      "badge": "Introductory price · max {total} spots · through 31 December 2026",
       "title": "About FutureMarketingAI",
       "tagline": "Clyde, your agency's AI colleague. Built by Daley van Diest, who onboards every partner himself."
     },
@@ -1688,7 +1688,7 @@
       "button": "Request a call"
     },
     "finalCta": {
-      "eyebrow": "Introductory price · max {total} spots",
+      "eyebrow": "Introductory price · max {total} spots · through 31 December 2026",
       "title": "Skip the form and apply directly?",
       "description": "No questions, but ready for a partnership conversation? Skip this contact form and go straight to the application.",
       "button": "Request a call"
@@ -3199,7 +3199,7 @@
       }
     },
     "clyde": {
-      "title": "Their own Clyde, who only reads.",
+      "title": "Their own Clyde, who plans and publishes nothing.",
       "sub": "Your client gets Clyde too, in their portal and, outside white-label, on WhatsApp, for questions about their own marketing. That Clyde plans and publishes nothing; a request to change something goes to you.",
       "note": "This card sits on your client's strategy page, when that page is on for them. Otherwise they ask Clyde through the bar at the top of their portal, or on their phone through Clyde in the bar at the bottom. What you do with Clyde, and what he puts to you, is on the page about working with Clyde.",
       "scene": {
@@ -3239,7 +3239,7 @@
           "client": "Adds their own images"
         },
         "r4": {
-          "clyde": "Answers your client's questions, read only",
+          "clyde": "Answers your client's questions, plans and publishes nothing",
           "you": "Decides what happens with a request",
           "client": "Sends requests through the form"
         }
@@ -4100,7 +4100,7 @@
         },
         "client": {
           "title": "Change something at your client's request",
-          "text": "Your client's Clyde only reads."
+          "text": "Your client's Clyde plans and publishes nothing."
         }
       },
       "links": {
@@ -4486,7 +4486,7 @@
       "body": "We've sent you a confirmation email. Click the link in that email and your full action plan lands in your inbox."
     },
     "finalCta": {
-      "eyebrow": "Introductory price · max {total} spots",
+      "eyebrow": "Introductory price · max {total} spots · through 31 December 2026",
       "title": "Rather skip the scan?",
       "description": "Not everyone wants a scan first. Skip it and request a 30-minute call with Daley.",
       "button": "Request a call"
@@ -4594,7 +4594,7 @@
     "promptHero": {
       "intro": "Ask Clyde something like:"
     },
-    "scarcityBadge": "Introductory price · max {total} spots",
+    "scarcityBadge": "Introductory price · max {total} spots · through 31 December 2026",
     "kennisbank": {
       "title": "Further reading in the knowledge base",
       "intro": "Guides that go deeper into the work behind this skill, with their sources."

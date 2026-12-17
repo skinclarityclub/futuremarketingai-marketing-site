@@ -940,7 +940,7 @@
     },
     "hero": {
       "eyebrow": "Over FutureMarketingAI",
-      "badge": "Introductieprijs · maximaal {total} plekken",
+      "badge": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
       "title": "Over FutureMarketingAI",
       "tagline": "Clyde, de AI-collega van je bureau. Gebouwd door Daley van Diest, die elke partner zelf begeleidt."
     },
@@ -1688,7 +1688,7 @@
       "button": "Vraag een gesprek aan"
     },
     "finalCta": {
-      "eyebrow": "Introductieprijs · maximaal {total} plekken",
+      "eyebrow": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
       "title": "Liever direct naar de aanmelding?",
       "description": "Geen vragen, maar wel klaar voor een gesprek over partnership? Sla het bericht over en ga direct naar de aanmelding.",
       "button": "Vraag een gesprek aan"
@@ -3199,7 +3199,7 @@
       }
     },
     "clyde": {
-      "title": "Zijn eigen Clyde, die alleen leest.",
+      "title": "Zijn eigen Clyde, die niets plant of publiceert.",
       "sub": "Ook je klant krijgt Clyde, in zijn portaal en, buiten white-label, ook op WhatsApp, voor vragen over zijn eigen marketing. Die Clyde plant en publiceert niets; een verzoek om iets te veranderen gaat naar jou.",
       "note": "Deze kaart staat op de strategiepagina van je klant, als die pagina voor hem aanstaat. Verder vraagt hij Clyde iets via de balk bovenin zijn portaal, of op zijn telefoon via Clyde in de balk onderin. Wat jij met Clyde doet, en wat hij jou voorlegt, lees je op de pagina over werken met Clyde.",
       "scene": {
@@ -3239,7 +3239,7 @@
           "client": "Voegt zelf beeld toe"
         },
         "r4": {
-          "clyde": "Beantwoordt vragen van je klant, alleen lezend",
+          "clyde": "Beantwoordt vragen van je klant, plant en publiceert niets",
           "you": "Beslist wat er met een aanvraag gebeurt",
           "client": "Stuurt aanvragen via het formulier"
         }
@@ -4100,7 +4100,7 @@
         },
         "client": {
           "title": "Iets veranderen op verzoek van je klant",
-          "text": "De Clyde van je klant leest alleen."
+          "text": "De Clyde van je klant plant en publiceert niets."
         }
       },
       "links": {
@@ -4486,7 +4486,7 @@
       "body": "We hebben je een bevestigingsmail gestuurd. Klik op de link in die mail en je volledige actieplan komt direct binnen."
     },
     "finalCta": {
-      "eyebrow": "Introductieprijs · maximaal {total} plekken",
+      "eyebrow": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
       "title": "Liever direct praten?",
       "description": "Vraag een gesprek van 30 minuten met Daley aan. Heb je alleen een vraag over de scan? <contact>Neem contact op</contact>.",
       "button": "Vraag een gesprek aan"
@@ -4594,7 +4594,7 @@
     "promptHero": {
       "intro": "Vraag Clyde bijvoorbeeld:"
     },
-    "scarcityBadge": "Introductieprijs · maximaal {total} plekken",
+    "scarcityBadge": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
     "kennisbank": {
       "title": "Verder lezen in de kennisbank",
       "intro": "Gidsen die dieper ingaan op het werk achter deze vaardigheid, met bronnen erbij."
