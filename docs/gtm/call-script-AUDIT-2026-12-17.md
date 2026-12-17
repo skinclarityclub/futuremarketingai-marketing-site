@@ -51,7 +51,10 @@ De zinnen uit het oude script staan letterlijk in de tabel; het oude script is `
 
 Gelijk gebleven: gespreksopbouw, vragen, luistersignalen, bezwaarbehandeling als structuur (Fase 1-3, 6-7), de checklists, Call Metrics. De demo-structuur van de vaardigheden is alleen herschreven waar een belofte afweek.
 
-## C. Waar het oude aanbod nog meer staat (alleen gelezen, niet aangeraakt)
+## C. Waar het oude aanbod nog meer staat (momentopname van vóór de reparaties)
+
+Deze inventarisatie beschrijft de situatie op 17-12-2026 vóór het gelijktrekken (PR 139). De genoemde bestanden zijn daarna bijgewerkt of gemarkeerd; zie [[AANBOD-OPVOLGLIJST-2026-12-17]] voor wat nog open staat.
+
 
 Het oude aanbod (997, 10 plekken, levenslang, 6 maanden, "AI Marketing Medewerker", "alle 6 skills") staat niet meer op de pricing-pagina of in de chatbot- en LLM-teksten (concierge-kb, support-kb, llms.txt en llms-full.txt zijn gelijk aan de pricing-pagina). Het staat nog wel in:
 

@@ -264,11 +264,11 @@ The 5 most common objections with responses in Dutch and English. Use these in T
 
 **NL:**
 
-> Begrijpelijk. Reken het per klantmerk: bij 5 klantmerken is het ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en rapportage. En je prijs staat 12 betaalde maanden vast. Daarna betaal je 30% onder de reguliere prijs, zolang je klant blijft.
+> Begrijpelijk. Reken het per klantmerk: bij 5 klantmerken is het ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en, bij klanten met de rapportagevaardigheid, rapportage. En je prijs staat 12 betaalde maanden vast. Daarna betaal je 30% onder de reguliere prijs, zolang je klant blijft.
 
 **EN:**
 
-> Understandable. Per client brand it is about EUR 259 a month at 5 brands, covering strategy, content, approval, publishing and reporting. And your price is fixed for 12 paid months, then 30% below the regular price while you stay.
+> Understandable. Per client brand it is about EUR 259 a month at 5 brands, covering strategy, content, approval, publishing and, for clients with the reporting skill, reporting. And your price is fixed for 12 paid months, then 30% below the regular price while you stay.
 
 **Key angle:** Reken per klantmerk, bij 5 merken. Geen vergelijking met een salaris (niet te bewijzen) en geen levenslange prijs (de site zegt 12 betaalde maanden).
 

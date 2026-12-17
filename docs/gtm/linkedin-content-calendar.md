@@ -29,7 +29,7 @@ Goal: Establish expertise and start conversations before any direct outreach beg
 | Format      | Text post (long-form, 1200-1500 characters)                                                                             |
 | Language    | NL                                                                                                                      |
 | Key message | Founder journey: saw agencies drowning in tools, decided to build a solution. Not another SaaS tool -- an AI colleague. |
-| Hook        | "Ik heb 3 jaar in marketing automation gewerkt. En ik zag hetzelfde patroon bij elk bureau."                            |
+| Hook        | "Ik zie bij bureaus steeds hetzelfde patroon: meer klanten betekent meer losse stappen." [Geen jaren werkervaring noemen zonder bevestiging]                |
 | CTA         | "Herken je dit? Laat het me weten in de comments."                                                                      |
 | Notes       | Personal, vulnerable, no pitch. Goal: engagement and comments. Tag relevant connections who work at agencies.           |
 
@@ -37,11 +37,11 @@ Goal: Establish expertise and start conversations before any direct outreach beg
 
 | Field       | Value                                                                                                                                   |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Title       | De 95% AI adoption gap bij Nederlandse bureaus [95%/5% niet te bewijzen: alleen met bron plaatsen]                                                                                          |
+| Title       | Waarom opschalen bij bureaus vastloopt op losse stappen                                                                                                                                  |
 | Format      | Text post with image (data visualization or stat graphic)                                                                               |
 | Language    | NL                                                                                                                                      |
-| Key message | 95% of agencies have adopted AI tools, but only 5% extract real value. The gap is not technology -- it is integration.                  |
-| Hook        | "95% van de Nederlandse marketingbureaus gebruikt AI. Maar slechts 5% haalt er echte waarde uit. Hoe kan dat?"                          |
+| Key message | Scaling stalls on handovers between steps, not on a lack of tools. Show one concrete workflow (brief, draft, approval, schedule). No adoption statistics.                                |
+| Hook        | "Meer klanten betekent meer overdrachten tussen losse stappen. Waar gaat het bij jou het eerst mis?"                                                                                          |
 | CTA         | "Hoe zit dat bij jullie bureau? Poll in de comments: gebruiken jullie AI tools?"                                                        |
 | Notes       | Data-driven, positions you as informed industry voice. Use research from ICP analysis as source. Create a simple stat graphic in Canva. |
 
@@ -49,13 +49,13 @@ Goal: Establish expertise and start conversations before any direct outreach beg
 
 | Field       | Value                                                                                                                                                       |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Title       | Bureaus hebben geen tools meer nodig -- ze hebben minder medewerkers nodig                                                                                  |
+| Title       | Opschalen zonder meer losse tools: wat een AI-collega wel en niet doet                                                                                  |
 | Format      | Text post (opinion piece, 800-1200 characters)                                                                                                              |
 | Language    | NL                                                                                                                                                          |
-| Key message | The answer to agency scaling is not more tools or more people. It is fewer people doing more with AI colleagues handling the operational work.              |
-| Hook        | "Onpopulaire mening: je bureau heeft geen extra tools nodig. En ook geen extra personeel. Je hebt minder van allebei nodig."                                |
+| Key message | Clyde takes work off the team and replaces nobody (site wording). Show which operational steps Clyde prepares and which the agency still approves.              |
+| Hook        | "Meer klanten betekent meer losse stappen. Wat als een AI-collega ze voorbereidt en jij goedkeurt?"                                |
 | CTA         | "Eens of oneens? Ik ben benieuwd."                                                                                                                          |
-| Notes       | Deliberately provocative to drive comments (comments = 15x algorithmic weight vs likes). Be ready to engage in the comment section with thoughtful replies. |
+| Notes       | Be ready to engage in the comment section with thoughtful replies.                                                                                                                         |
 
 ---
 
@@ -71,9 +71,9 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Format      | Video post (native upload of demo video) + text                                                                                                                                                        |
 | Language    | NL                                                                                                                                                                                                     |
 | Key message | Introduction of Clyde. 3 spots at the introductory price: EUR 1.297 per month excl. VAT for 5 client brands, price fixed 12 paid months, cancel monthly. Ads, AI video and voice-over not included.            |
-| Hook        | "Vandaag lanceer ik iets waar ik 12 maanden aan heb gebouwd."                                                                                                                                          |
+| Hook        | "Vandaag stel ik Clyde voor, onze AI-collega voor bureaus."                                                                                                                                  |
 | CTA         | "3 plekken. EUR 1.297/maand excl. btw voor 5 klantmerken. Alle details: future-marketing.ai/nl/pricing"                                                                                                           |
-| Notes       | This is THE launch post. Pin to profile. Attach demo video as native upload. Ask 5-10 connections to comment early for algorithmic boost. Post between 8:00-9:00 AM CET (peak LinkedIn NL engagement). |
+| Notes       | This is THE launch post. Pin to profile. Attach demo video as native upload. Ask a few connections to comment early. Post on a weekday morning.                                          |
 
 ### Day 10 (Wednesday): Social Proof
 
@@ -106,7 +106,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Title       | Hoe Clyde 3 losse stappen samenbrengt                                                                                                                                                                             |
 | Format      | Text post with image (before/after diagram)                                                                                                                                                                       |
 | Language    | EN (broader reach)                                                                                                                                                                                                |
-| Key message | Educational: show how Content Creator + Social Media + Reporting replaces the need for separate content, scheduling, and analytics tools. Net result: fewer subscriptions, less context switching, better output. |
+| Key message | Educational: show one workflow from brief to approved, scheduled post, and where the agency approves. No claim about replacing tools or fewer subscriptions. |
 | Hook        | "Wat als je content, planning en goedkeuring in een plek doet, met een AI-collega die het voorbereidt?"                                                                                                                                   |
 | CTA         | "Which tools would you replace first? Drop a comment."                                                                                                                                                            |
 | Notes       | English for broader reach. Educational format -- no hard sell. Position as thought leadership. Create a simple workflow visual in Canva (no claim about how many tools are replaced).                                           |
@@ -117,7 +117,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 
 ### Timing
 
-- **Best times NL:** Tuesday-Thursday 8:00-9:00 AM CET, or 12:00-1:00 PM CET
+- **Best times NL:** [niet gemeten; eigen metingen na de eerste posts]
 - **Weekend posts:** Sunday evening (7:00-8:00 PM) for Monday morning feed
 - **Avoid:** Friday afternoon, Saturday
 
@@ -153,4 +153,4 @@ If a scheduled post does not feel right, swap with one of these:
 - "5 signalen dat je bureau klaar is voor AI" (listicle)
 - "Waarom ik geen marketing automation tool bouw" (contrarian)
 - "Het verschil tussen AI-tools en een AI-collega" (educational)
-- "Wat ik leerde van 50 gesprekken met bureau-eigenaren" (personal story)
+- "Wat ik leerde van gesprekken met bureau-eigenaren" (personal story) [alleen met het werkelijke aantal gesprekken]

@@ -59,7 +59,7 @@ FutureMarketingAI levert de volgende diensten aan het Bureau:
 
 ### 3.1 Clyde per klantmerk
 
-Per klantmerk van het Bureau (5 inbegrepen, tot maximaal 15):
+Per actief klantmerk van het Bureau (5 inbegrepen, tot maximaal 15):
 
 - strategie, content, goedkeuring en publicatie;
 - een weekrapport per klant, voor klanten met de rapportagevaardigheid, uit de echte cijfers;
@@ -80,6 +80,7 @@ Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Build
 ### 3.3 Voordelen van de introductieprijs
 
 - Een directe WhatsApp-lijn met de oprichter van FutureMarketingAI
+- De ochtendbriefing met wat jouw aandacht nodig heeft, ook in WhatsApp, en een optioneel stopmoment: na goedkeuring pauzeer je een post nog tot vier uur voor hij live gaat
 - Inspraak op wat er daarna gebouwd wordt
 - Prijsbescherming volgens 4.2
 
@@ -91,8 +92,8 @@ Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Build
 
 | Onderdeel                         | Bedrag                                                    |
 | --------------------------------- | --------------------------------------------------------- |
-| Maandelijks tarief                | EUR 1.297 per maand (excl. BTW) voor 5 klantmerken        |
-| Per extra klantmerk (tot 15)      | EUR 199 per maand (excl. BTW)                             |
+| Maandelijks tarief                | EUR 1.297 per maand (excl. BTW) voor maximaal 5 actieve klantmerken |
+| Per extra actief klantmerk (tot 15) | EUR 199 per maand (excl. BTW)                           |
 | Regulier tarief                   | Nog niet vastgesteld; verwacht rond EUR 2.400-2.500 per maand voor 5 klantmerken, geen toezegging |
 
 ### 4.2 Prijsbescherming
