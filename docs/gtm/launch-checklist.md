@@ -11,6 +11,8 @@ source: Phase 05 GTM Research
 
 # GTM Launch Checklist
 
+> **Buiten het aanbod (17-12-2026):** de algemene cijfers en ervaringsclaims in dit document (bereik, respons, aantallen bureaus, werkervaring, algoritme-aannames) zijn niet gecontroleerd en horen niet bij het aanbod dat de site noemt. Zie `docs/gtm/AANBOD-OPVOLGLIJST-2026-12-17.md`. Controleer ze voor je iets publiceert.
+
 Stap-voor-stap checklist voor de founding member launch. Werk van boven naar beneden -- elke sectie bouwt voort op de vorige.
 
 ## Referentie documenten

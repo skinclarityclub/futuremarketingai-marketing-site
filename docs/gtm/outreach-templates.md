@@ -11,6 +11,8 @@ source: Phase 05 GTM Research
 
 # 5-Touch LinkedIn Outreach Sequence
 
+> **Buiten het aanbod (17-12-2026):** de algemene cijfers en ervaringsclaims in dit document (bereik, respons, aantallen bureaus, werkervaring, algoritme-aannames) zijn niet gecontroleerd en horen niet bij het aanbod dat de site noemt. Zie `docs/gtm/AANBOD-OPVOLGLIJST-2026-12-17.md`. Controleer ze voor je iets publiceert.
+
 Complete outreach templates for the founding member campaign. All templates in Dutch (primary) and English (secondary). Use [placeholders] for personalization.
 
 ## Before You Start: The 3-Touch Rule
@@ -148,7 +150,7 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 > [Naam], naar aanleiding van ons gesprek over [onderwerp] -- ik denk dat dit relevant voor jullie is.
 
-> Ik heb 3 plekken voor de introductieprijs, voor bureaus die als eerste met Clyde willen werken. Clyde doet per klantmerk de strategie, content, planning en, bij klanten met de rapportagevaardigheid, het weekrapport; jij keurt alles goed voordat het live gaat. EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk. De prijs staat 12 betaalde maanden vast, en je zegt per maand op.
+> Ik heb 3 plekken voor de introductieprijs, voor bureaus die als eerste met Clyde willen werken. Clyde doet per klantmerk de strategie, content, planning en, bij klanten met de rapportagevaardigheid, het weekrapport; jij keurt alles goed voordat het live gaat. EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk per maand, tot 15 klantmerken. De prijs staat 12 betaalde maanden vast, en je zegt per maand op.
 
 > Je krijgt een directe WhatsApp-lijn met mij. Advertenties, AI-video en voice-over zitten er niet in.
 
@@ -158,7 +160,7 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 > [Name], following up on our conversation about [topic] -- I think this might be relevant for you.
 
-> I have 3 spots at the introductory price for agencies that want to work with Clyde first. Clyde handles strategy, content, scheduling and, for clients with the reporting skill, the weekly report per client brand; you approve everything before it goes live. EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand. The price is fixed for 12 paid months, and you cancel month by month.
+> I have 3 spots at the introductory price for agencies that want to work with Clyde first. Clyde handles strategy, content, scheduling and, for clients with the reporting skill, the weekly report per client brand; you approve everything before it goes live. EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand per month, up to 15 client brands. The price is fixed for 12 paid months, and you cancel month by month.
 
 > You get a direct WhatsApp line with me. Ads, AI video and voice-over are not included.
 
@@ -226,7 +228,7 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 - [ ] Adapted template based on response status (A, B, or C)
 - [ ] Used honest scarcity numbers
-- [ ] Set a specific date for deadline (not vague)
+- [ ] Do not set a deadline or hold a spot (the site has no reservation); only state the real number of spots left
 - [ ] Respected their decision if they declined
 - [ ] Named their agency
 

@@ -11,6 +11,8 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 # LinkedIn Profile Copy
 
+> **Buiten het aanbod (17-12-2026):** de algemene cijfers en ervaringsclaims in dit document (bereik, respons, aantallen bureaus, werkervaring, algoritme-aannames) zijn niet gecontroleerd en horen niet bij het aanbod dat de site noemt. Zie `docs/gtm/AANBOD-OPVOLGLIJST-2026-12-17.md`. Controleer ze voor je iets publiceert.
+
 Ready-to-paste LinkedIn profile copy for Daley van Diest, Founder of FutureMarketingAI. Structured for both human readers and AI search discoverability.
 
 ---
@@ -45,7 +47,7 @@ SkinClarity Club is onze eerste klant; wat daarvan openbaar is, staat in de case
 
 **Interesse?**
 
-Ik heb 3 plekken voor de introductieprijs: EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk. De prijs staat 12 betaalde maanden vast, en je zegt per maand op. Een directe WhatsApp-lijn met mij als oprichter. Advertenties, AI-video en voice-over zitten er niet in.
+Ik heb 3 plekken voor de introductieprijs: EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk per maand, tot 15 klantmerken. De prijs staat 12 betaalde maanden vast, en je zegt per maand op. Een directe WhatsApp-lijn met mij als oprichter. Advertenties, AI-video en voice-over zitten er niet in.
 
 Meer info: future-marketing.ai/nl/pricing
 
@@ -67,7 +69,7 @@ SkinClarity Club is our first client; what is public is in the case on our site.
 
 **Interested?**
 
-I have 3 spots at the introductory price: EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand. The price is fixed for 12 paid months, and you cancel month by month. A direct WhatsApp line with me as founder. Ads, AI video and voice-over are not included.
+I have 3 spots at the introductory price: EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand per month, up to 15 client brands. The price is fixed for 12 paid months, and you cancel month by month. A direct WhatsApp line with me as founder. Ads, AI video and voice-over are not included.
 
 Learn more: future-marketing.ai/nl/pricing
 
@@ -86,14 +88,14 @@ Learn more: future-marketing.ai/nl/pricing
 
 - **Type:** Video (native LinkedIn upload)
 - **Title:** Zie Clyde in actie (3 min)
-- **Description:** Content, planning na akkoord en het weekrapport per klant -- live walkthrough.
+- **Description:** Content, planning na akkoord en het weekrapport voor klanten met de rapportagevaardigheid -- live walkthrough.
 - **Status:** Placeholder -- add after recording with Loom
 
 ### Item 3: Case -- SkinClarity Club (onze eerste klant)
 
 - **Type:** Post or document
 - **Title:** SkinClarity Club: onze eerste klant -- wat Clyde er doet [alleen de cijfers die op de case-pagina staan]
-- **Description:** Hoe Clyde voor een live klant strategie, content en planning doet; het bureau keurt alles goed.
+- **Description:** Hoe Clyde voor een live klant content plant en voorbereidt; alleen wat op de case-pagina staat. Het bureau keurt alles goed.
 
 ---
 

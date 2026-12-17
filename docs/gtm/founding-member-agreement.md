@@ -15,8 +15,8 @@ source: Phase 05 GTM Research
 > 1. Partij en recht: de site noemt FutureMarketingAI OÜ (Ests registratienummer 17656897), Ests recht en de rechtbank van Harju in Tallinn (nl.json:1712, 1740); dit sjabloon heeft de partij nog open, Nederlands recht en de rechter van de vestigingsplaats (art. 1 en 10).
 > 2. Opzeggen: de prijspagina zegt per maand, vóór de volgende periode (nl.json:1179); de openbare voorwaarden zeggen 30 dagen schriftelijke opzegtermijn voor beide partijen (nl.json:1736). De site zelf is hier niet eenduidig; art. 5 volgt nu de prijspagina.
 > 3. Aansprakelijkheid: de openbare voorwaarden begrenzen op de betaalde vergoedingen van de voorgaande twaalf maanden (nl.json:1728); art. 7.2 hanteert één maand.
-> 4. Export en verwijdering: de site zegt export binnen 30 dagen na opzegging en daarna verwijdering (nl.json:1183, 1736); art. 8.3 vraagt nog een ontvangstbevestiging.
-> 5. Facturering (eerste werkdag, 14 dagen, SEPA) en de wijze van opzeggen zijn niet op de site vastgelegd.
+> 4. Export en verwijdering: de prijspagina rekent de 30 dagen vanaf opzegging (nl.json:1183), de servicevoorwaarden vanaf beëindiging (nl.json:1736); art. 8.3 volgt de prijspagina en laat de verwijdertermijn open.
+> 5. Facturering (eerste werkdag, 14 dagen, SEPA), de wijze van opzeggen en de toepassing en het tarief van btw (art. 4.4) zijn niet op de site vastgelegd; de site noemt alleen prijzen exclusief btw.
 > **Note:** This is a draft. Have it legally reviewed before use.
 
 ---
@@ -107,11 +107,11 @@ Het introductietarief staat 12 betaalde maanden vast. Daarna betaalt het Bureau 
 
 ### 4.4 BTW
 
-Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende Nederlandse wetgeving (21%).
+Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende wetgeving. [Open punt 5: toepassing en tarief]
 
 ### 4.5 Credits
 
-Het Bureau krijgt 1.500 credits per klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten, EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). Er komt nooit een automatische overschrijding op de factuur.
+Het Bureau krijgt 1.500 credits per actief klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten, EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). Er komt nooit een automatische overschrijding op de factuur.
 
 ---
 

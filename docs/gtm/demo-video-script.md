@@ -11,6 +11,8 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 # Demo Video Script
 
+> **Buiten het aanbod (17-12-2026):** de algemene cijfers en ervaringsclaims in dit document (bereik, respons, aantallen bureaus, werkervaring, algoritme-aannames) zijn niet gecontroleerd en horen niet bij het aanbod dat de site noemt. Zie `docs/gtm/AANBOD-OPVOLGLIJST-2026-12-17.md`. Controleer ze voor je iets publiceert.
+
 **Target duration:** 2:30 - 3:00
 **Recording tool:** Loom (screen + voiceover, no face cam needed)
 **Tone:** Direct, practical, Dutch cultural directness -- no hype, no superlatives
@@ -121,7 +123,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 **On screen:** Founding member page with:
 
 - "Introductieprijs: maximaal 3 plekken" badge
-- "EUR 1.297/maand excl. btw voor 5 klantmerken, EUR 199 per extra merk"
+- "EUR 1.297/maand excl. btw voor 5 klantmerken, EUR 199 per extra merk per maand, tot 15 merken"
 - URL: future-marketing.ai/nl/pricing
 
 > "Ga naar future-marketing.ai/nl/pricing. Of stuur me een bericht."

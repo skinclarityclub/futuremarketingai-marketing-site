@@ -11,7 +11,9 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 # LinkedIn Content Calendar: 2-Week Launch
 
-Pre-outreach authority building (Week 1) followed by founding member launch push (Week 2). All posts support the positioning: AI Marketing Employee for agencies.
+> **Buiten het aanbod (17-12-2026):** de algemene cijfers en ervaringsclaims in dit document (bereik, respons, aantallen bureaus, werkervaring, algoritme-aannames) zijn niet gecontroleerd en horen niet bij het aanbod dat de site noemt. Zie `docs/gtm/AANBOD-OPVOLGLIJST-2026-12-17.md`. Controleer ze voor je iets publiceert.
+
+Pre-outreach authority building (Week 1) followed by founding member launch push (Week 2). All posts support the positioning: Clyde, the AI colleague for agencies.
 
 ---
 
@@ -23,7 +25,7 @@ Goal: Establish expertise and start conversations before any direct outreach beg
 
 | Field       | Value                                                                                                                   |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Title       | Waarom ik een AI Marketing Medewerker bouw                                                                              |
+| Title       | Waarom ik Clyde bouw, een AI-collega voor bureaus                                                                              |
 | Format      | Text post (long-form, 1200-1500 characters)                                                                             |
 | Language    | NL                                                                                                                      |
 | Key message | Founder journey: saw agencies drowning in tools, decided to build a solution. Not another SaaS tool -- an AI colleague. |
@@ -83,7 +85,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Key message | What Clyde does for SkinClarity Club, our first client; only figures that are public on the case page or traceable to the app (the earlier "38 hours saved" and "6 skills active" are not provable and are removed).    |
 | Hook        | "Dit doet Clyde voor onze eerste klant. Alleen wat we kunnen aantonen."                                                                                                                                              |
 | CTA         | "Wil je zien hoe dit er voor jouw bureau uitziet? Stuur me een DM."                                                                                                                                                   |
-| Notes       | Carousel slides: (1) Title slide, (2) Before/after metrics, (3) Content Creator results, (4) Social Media results, (5) Reporting results, (6) CTA slide with founding member link. Create in Canva with brand colors. |
+| Notes       | Carousel slides: (1) Title slide, (2) Only metrics that are public on the case page or traceable to the app, (3) content workflow, (4) planning and approval, (5) report only if reporting is on for that client, (6) CTA slide with founding member link. Create in Canva with brand colors. |
 
 ### Day 12 (Friday): Urgency Update
 
@@ -105,9 +107,9 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Format      | Text post with image (before/after diagram)                                                                                                                                                                       |
 | Language    | EN (broader reach)                                                                                                                                                                                                |
 | Key message | Educational: show how Content Creator + Social Media + Reporting replaces the need for separate content, scheduling, and analytics tools. Net result: fewer subscriptions, less context switching, better output. |
-| Hook        | "Most agencies pay for 3 separate tools that do what 1 AI employee can handle."                                                                                                                                   |
+| Hook        | "Wat als je content, planning en goedkeuring in een plek doet, met een AI-collega die het voorbereidt?"                                                                                                                                   |
 | CTA         | "Which tools would you replace first? Drop a comment."                                                                                                                                                            |
-| Notes       | English for broader reach. Educational format -- no hard sell. Position as thought leadership. Create a simple "Before: 3 tools, After: 1 AI employee" visual in Canva.                                           |
+| Notes       | English for broader reach. Educational format -- no hard sell. Position as thought leadership. Create a simple workflow visual in Canva (no claim about how many tools are replaced).                                           |
 
 ---
 
@@ -150,5 +152,5 @@ If a scheduled post does not feel right, swap with one of these:
 - "De ROI berekening: AI medewerker vs junior marketeer" (data post) [alleen met een bron voor het salaris; zonder bron niet plaatsen]
 - "5 signalen dat je bureau klaar is voor AI" (listicle)
 - "Waarom ik geen marketing automation tool bouw" (contrarian)
-- "Het verschil tussen AI tools en een AI medewerker" (educational)
+- "Het verschil tussen AI-tools en een AI-collega" (educational)
 - "Wat ik leerde van 50 gesprekken met bureau-eigenaren" (personal story)
