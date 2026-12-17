@@ -36,6 +36,8 @@ for (const locale of ['nl', 'en']) {
 
 // Price copy: the monthly report (100 credits) is not delivered to any client, so it is not priced either.
 // The SEO page keeps its monthly report on purpose: that one is real (skills-seo-geo.*).
+const MONTHLY = /maandrapport|maandelijks\w*\s+(rapport|rapportage)|monthly\s+(\w+\s+)?report|informe\s+mensual|reporte\s+mensual/i
+const OLD_AMOUNT = /(?<![\d.,])1[.,\s]?350(?![\d])|\b150\s+(credits|créditos)\s+(over|left|de margen)/i
 const strings = (o, out = []) => {
   for (const v of Object.values(o)) {
     if (typeof v === 'string') out.push(v)
@@ -48,10 +50,10 @@ for (const locale of ['nl', 'en', 'es']) {
   test(`${locale}: price page does not price a monthly report and shows the corrected example month`, () => {
     const m = load(locale)
     for (const text of strings(m.pricing)) {
-      assert.doesNotMatch(text, /maandrapport|monthly report|informe mensual/i, `${locale} pricing: ${text}`)
-      assert.doesNotMatch(text, /1[.,]350\b/, `${locale} pricing still has the old 1,350: ${text}`)
+      assert.doesNotMatch(text, MONTHLY, `${locale} pricing: ${text}`)
+      assert.doesNotMatch(text, OLD_AMOUNT, `${locale} pricing still has the old amount: ${text}`)
     }
-    assert.match(m.pricing.month.guideline, locale === 'en' ? /1,250/ : /1\.250/, `${locale} guideline should say about 1,250`)
+    assert.match(m.pricing.month.guideline, locale === 'en' ? /(?<![\d.,])1,250(?!\d)/ : /(?<![\d.,])1\.250(?!\d)/, `${locale} guideline should say about 1,250`)
   })
 }
 
@@ -61,8 +63,9 @@ for (const file of [
   'public/llms.txt',
   'public/llms-full.txt',
 ]) {
-  test(`${file}: no monthly report in the price answers`, () => {
+  test(`${file}: no monthly report and no old example-month amount in the price answers`, () => {
     const text = readFileSync(new URL(`../../${file}`, import.meta.url), 'utf8')
-    assert.doesNotMatch(text, /maandrapport|monthly report|informe mensual/i)
+    assert.doesNotMatch(text, MONTHLY)
+    assert.doesNotMatch(text, OLD_AMOUNT)
   })
 }
