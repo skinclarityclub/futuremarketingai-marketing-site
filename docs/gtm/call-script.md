@@ -11,7 +11,9 @@ source: Phase 05 GTM Research
 
 # Demo Call Script: Founding Member Pitch
 
-15-30 minuten demo call script voor founding member conversie. Primair in het Nederlands, met Engelse notities waar nodig.
+> **LET OP (17-12-2026):** dit script is bijgewerkt naar de live site (zie [[call-script-AUDIT-2026-12-17]]). [[outreach-templates]] en [[founding-member-agreement]] bevatten nog het OUDE aanbod (EUR 997, 10 plekken, levenslang, 6 maanden minimum, pilot). Gebruik ze pas nadat Daley het aanbod heeft vastgesteld en ze zijn aangepast; neem er geen bedragen of voorwaarden uit over.
+
+30 minuten demo call script voor founding member conversie. Primair in het Nederlands, met Engelse notities waar nodig.
 
 ## Voorbereiding (voor de call)
 
@@ -69,7 +71,7 @@ Noteer welke pijnpunten ze noemen. Dit bepaalt welke vaardigheden je in de demo 
 | "Te weinig content" / "content kost te veel tijd" | Content Creator         |
 | "Social media bijhouden is een ramp"              | Social Media Manager    |
 | "Reporting kost ons halve dagen"                  | Reporting               |
-| "Leads kwalificeren gaat niet snel genoeg"        | Van post naar aanvraag  |
+| "Reacties en DM's blijven liggen"                 | Van post naar aanvraag (Instagram, geen leadscore) |
 | "We willen meer kanalen maar geen mensen"         | Social Media Manager    |
 | "Klanten bellen op elk moment"                    | Niet aanbieden: Voice Agent staat op binnenkort |
 
@@ -100,7 +102,7 @@ Noteer welke pijnpunten ze noemen. Dit bepaalt welke vaardigheden je in de demo 
 
 Gebruik hun eigen woorden terug:
 
-> Je zei net dat [hun exacte woorden]. Dat hoor ik bij veel bureaus. Het gekke is: de meeste bureaus gebruiken wel AI-tools. Het verschil is dat een tool je helpt werken, terwijl Clyde het werk per klant doet en jij goedkeurt.
+> Je zei net dat [hun exacte woorden]. Dat hoor ik bij veel bureaus. Het verschil met een AI-tool: een tool helpt je werken, Clyde doet het werk per klant en jij keurt goed.
 
 ### Notes (EN)
 
@@ -130,7 +132,7 @@ Gebruik hun eigen woorden terug:
 
 ### Vaardigheid 2: Social Media Manager (als relevant)
 
-> Wat jij goedkeurt, plant Clyde in op het juiste moment, op de kanalen van de klant. Niets gaat live zonder jouw akkoord.
+> Wat jij goedkeurt, plant Clyde in op de dag en het uur uit de kalender, voor de social accounts die je per klant koppelt. Niets gaat live zonder jouw akkoord.
 >
 > [Laat screen share zien]
 >
@@ -140,17 +142,17 @@ Gebruik hun eigen woorden terug:
 
 ### Vaardigheid 3: Reporting (als relevant)
 
-> Per klant maakt Clyde automatisch een weekrapport in de app, uit de echte cijfers, met de metrics die er toe doen.
+> Voor klanten met de rapportagevaardigheid maakt Clyde automatisch een weekrapport in de app, uit de echte cijfers.
 >
 > [Laat screen share zien]
 >
 > Clyde zet de week van elke klant op een rij, en je klant leest het in zijn portaal. Geen data meer bij elkaar zoeken.
 
-**Pauze:** "Jullie noemden dat reporting [X uur per week] kost. Dit werk neemt Clyde over; hoeveel tijd dat scheelt, meten we samen in de onboarding."
+**Pauze:** "Jullie noemden dat reporting [X uur per week] kost. Het bij elkaar zoeken van die cijfers neemt Clyde over."
 
 ### Andere vaardigheden (indien nodig)
 
-- **Van post naar aanvraag:** "Zet iemand een trefwoord onder een post of in een DM, dan stuurt Clyde meteen een DM met de link die erbij hoort. Het vervolg keur jij goed."
+- **Van post naar aanvraag (Instagram):** "Zet iemand een trefwoord onder een post of in een DM, dan stuurt Clyde meteen een DM met de link die erbij hoort. Het vervolg keur jij goed." Geen leadscore en geen kwalificatie.
 - **Advertenties:** zitten niet in het aanbod. Vraagt iemand ernaar, bespreek het dan in het gesprek en beloof niets.
 - **Voice Agent:** staat op binnenkort. Niet als beschikbaar noemen.
 
@@ -178,13 +180,13 @@ Gebruik hun eigen woorden terug:
 >
 > - Het hele product voor elk klantmerk: strategie, content, goedkeuring, publicatie en rapportage. Advertenties, AI-video en voice-over zitten er niet in
 > - EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra klantmerk tot 15
-> - 1.500 credits per klantmerk per maand, in een pot voor je bureau
+> - 1.500 credits per klantmerk per maand, in een pot voor je bureau. Zijn ze op, dan doet Clyde tot de volgende maand geen acties die credits kosten, tenzij je bijkoopt (EUR 0,08 per credit)
 > - EUR 0 onboarding: vier weken, ongeveer tien uur van jouw tijd in de eerste maand
 > - Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond EUR 2.400-2.500 per maand voor 5 klantmerken. Jouw prijs staat 12 betaalde maanden vast, daarna betaal je 30% minder dan de reguliere prijs, zolang je klant blijft
 > - Een directe WhatsApp-lijn met mij
 > - Jullie feedback bepaalt wat we daarna bouwen
 >
-> Om het in perspectief te zetten: dat is ongeveer EUR 259 per klantmerk per maand, met strategie, content, goedkeuring, publicatie en rapportage.
+> Om het in perspectief te zetten: dat is bij 5 klantmerken ongeveer EUR 259 per klantmerk per maand, met strategie, content, goedkeuring, publicatie en rapportage.
 
 ### Stilte
 
@@ -202,19 +204,19 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ## Fase 6: Objection Handling (25-28 minuten)
 
-**Doel:** Bezwaren adresseren zonder druk. Refereer aan [[outreach-templates]] voor volledige bezwaar-antwoorden.
+**Doel:** Bezwaren adresseren zonder druk. De antwoorden hieronder volgen de live site; [[outreach-templates]] is nog niet bijgewerkt, gebruik die niet voor bedragen of voorwaarden.
 
 ### Bezwaar 1: "EUR 1.297 per maand is veel"
 
-> Begrijpelijk. Reken het even per klantmerk: dat is ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en rapportage. En je prijs staat 12 betaalde maanden vast.
+> Begrijpelijk. Reken het even per klantmerk: bij 5 klantmerken is dat ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en rapportage. En je prijs staat 12 betaalde maanden vast.
 
 ### Bezwaar 2: "AI kwaliteit is niet goed genoeg"
 
-> Terecht dat je dat vraagt. Niets gaat live zonder jouw akkoord, dus je beoordeelt elk stuk zelf. In de onboarding leest Clyde per klant het merk en stemmen we de merkstem samen af tot hij klopt.
+> Terecht dat je dat vraagt. Niets gaat live zonder jouw akkoord, dus je beoordeelt elk stuk zelf. In de onboarding leest Clyde per klant het merk en stemmen we de merkstem samen af tot hij klopt, maximaal drie rondes per merk.
 
 ### Bezwaar 3: "Ik heb geen tijd om iets nieuws te leren"
 
-> Dat snap ik -- en dat is precies het probleem dat we oplossen. Ik zet de start van vier weken met je op en er zijn geen kosten voor de onboarding. Het vraagt ongeveer tien uur van jouw tijd in de eerste maand; Clyde leest per klant het merk en zet pijlers en templates op.
+> Dat snap ik -- en dat is precies het probleem dat we oplossen. Ik zet de start van vier weken met je op en er zijn geen kosten voor de onboarding. Het vraagt ongeveer tien uur van jouw tijd in de eerste maand (twee uur in week 1 en 2, vier in week 3, plus de kickoff in week 4), en daarna ongeveer twee uur per week. Clyde leest per klant het merk en zet pijlers en templates op.
 
 ### Bezwaar 4: "Wat als ik stop?"
 
@@ -222,7 +224,7 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ### Bezwaar 5: "Ik wil eerst resultaten zien"
 
-> Helemaal fair. SkinClarity Club is onze eerste klant; wat daarvan openbaar is, staat in de case op de site, en alleen dat noem je. Eerlijk: daarom zijn er maar 3 plekken voor de introductieprijs. Je zegt per maand op.
+> Helemaal fair. SkinClarity Club is onze eerste klant; wat daarvan openbaar is, staat in de case op de site, en alleen dat noem je. Eerlijk: ik zet elk bureau zelf op in vier weken, en daar zit een grens aan; daarom zijn er maar 3 plekken voor de introductieprijs. Je zegt per maand op.
 
 ### Bezwaar 6: "Kan ik het intern bespreken?"
 
@@ -249,11 +251,11 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 > Fijn om te horen, [naam]. Zal ik de overeenkomst opsturen? Ik stuur hem vandaag nog; past het, dan starten we met de onboarding van vier weken.
 
-Referentie: Stuur [[founding-member-agreement]] via email.
+Referentie: [[founding-member-agreement]] is nog het oude contractsjabloon (EUR 997, levenslang, 6 maanden). Niet versturen voordat Daley het aanbod en het contract heeft vastgesteld.
 
 ### Scenario B: Twijfelend
 
-> Geen druk, [naam]. Ik stuur je de details en de overeenkomst zodat je het rustig kunt bekijken. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen, maar ik hou er graag eentje voor jullie vast tot [specifieke datum].
+> Geen druk, [naam]. Ik stuur je de details en de overeenkomst zodat je het rustig kunt bekijken. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
 
 ### Scenario C: Nee
 
