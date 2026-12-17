@@ -1007,7 +1007,7 @@
     "cta": {
       "eyebrow": "Next step",
       "title": "Be one of the first three agencies",
-      "description": "We are setting up the first three agencies at the introductory price, through 31 December 2026: €1,297 per month excl. VAT for five client brands, fixed for 12 paid months. Help shape the product.",
+      "description": "We are setting up the first three agencies at the introductory price: €1,297 per month excl. VAT for five client brands, fixed for 12 paid months. You can apply through 31 December 2026. Help shape the product.",
       "demo_button": "Request a call"
     },
     "icp": {
@@ -1566,7 +1566,7 @@
     },
     "supply": {
       "title": "What you provide per client.",
-      "sub": "Four things per client brand. Clyde reads the rest from your client's site and channels, and asks where that does not work.",
+      "sub": "Four things per client brand. Clyde reads the rest from your client's site and channels, and asks for any information he cannot find.",
       "items": {
         "site": {
           "title": "Your client's website",
