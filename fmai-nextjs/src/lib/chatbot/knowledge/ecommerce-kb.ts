@@ -26,7 +26,7 @@ Goals, audience and content pillars per client, backed by research. That sets th
 Per task you choose what Clyde proposes first and what he may do himself and report. Critical actions such as ad spend are always proposed first.
 
 **Step 7: The client's own dashboard**
-Your client gets their own dashboard to see and review their content, add photos and videos to the content library and send requests to the agency, plus Clyde on WhatsApp.`,
+Your client gets their own dashboard to see and review their content, add photos and videos to the content library and send requests to the agency, plus, outside white-label, Clyde on WhatsApp.`,
  keywords: [
  'onboarding',
  'setup',
@@ -92,7 +92,7 @@ All clients in one dashboard: content status, upcoming posts, the latest report 
 Assign team members to specific clients. Per task you choose what Clyde proposes first and what he may do himself and report.
 
 **The Client's Own Dashboard**
-The agency's client sees and reviews their own content, adds photos and videos to the content library, sends requests to the agency, and has Clyde on WhatsApp.
+The agency's client sees and reviews their own content, adds photos and videos to the content library, sends requests to the agency, and, outside white-label, has Clyde on WhatsApp.
 
 **Adding a Client**
 Part of the onboarding of that client: workspace, brand voice, channels and the strategy session.

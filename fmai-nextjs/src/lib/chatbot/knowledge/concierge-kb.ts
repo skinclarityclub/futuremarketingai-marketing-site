@@ -28,7 +28,7 @@ Memory: Clyde keeps a memory per client (conversations, feedback, strategy and r
 
 Control: per task the agency chooses what Clyde proposes first and what he may do himself and report. Critical actions such as ad spend are always proposed first.
 
-Entrances: the dashboard, WhatsApp and the web app on your home screen (no App Store app, no push). Content is approved in the dashboard or the app. On WhatsApp Clyde answers questions, reports what deviates and sends the reports. The agency's client gets their own dashboard, a content library and Clyde on WhatsApp, and sends requests to the agency through a form in that dashboard. In that client portal only a manager on the client's team approves; the client's Clyde only reads. Page: https://future-marketing.ai/nl/client-portal.`,
+Entrances: the dashboard, WhatsApp and the web app on your home screen (no App Store app, no push). Content is approved in the dashboard or the app. On WhatsApp Clyde answers questions, reports what deviates and sends the reports. The agency's client gets their own dashboard, a content library and, outside white-label, Clyde on WhatsApp, and sends requests to the agency through a form in that dashboard. In that client portal only a manager on the client's team approves; the client's Clyde plans and publishes nothing, and a request to change something goes to the agency. Page: https://future-marketing.ai/nl/client-portal.`,
  keywords: [
  'services',
  'skills',
@@ -55,7 +55,7 @@ Entrances: the dashboard, WhatsApp and the web app on your home screen (no App S
  key: 'pricing',
  content: `## FutureMarketingAI Pricing
 
-New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Growth, Professional and Enterprise are not for sale.
+New agencies have one offer: Clyde at the introductory price. Regular plans follow once the introductory price ends, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Growth, Professional and Enterprise are not for sale.
 
 **Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots, until and including 31 December 2026)
 - EUR 199 per extra client brand per month, up to 15 brands (6 brands EUR 1,496, 10 EUR 2,292, 15 EUR 3,287)
