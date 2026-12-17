@@ -249,13 +249,13 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ### Scenario A: Positief signaal
 
-> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die klaar is? Past het, dan starten we met de onboarding van vier weken.
+> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die is bijgewerkt en door Daley is goedgekeurd? Past het, dan starten we met de onboarding van vier weken.
 
 Referentie: [[founding-member-agreement]] is nog het oude contractsjabloon (EUR 997, levenslang, 6 maanden). Niet versturen voordat Daley het aanbod en het contract heeft vastgesteld.
 
 ### Scenario B: Twijfelend
 
-> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die klaar is. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
+> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die is bijgewerkt en Daley hem heeft goedgekeurd. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
 
 ### Scenario C: Nee
 
@@ -280,7 +280,7 @@ Onmiddellijk na elke call:
 - [ ] Noteer welke vaardigheden het meest resoneerden
 - [ ] Stuur follow-up binnen 24 uur:
   - Positief: overeenkomst via email, pas na akkoord van Daley op de bijgewerkte tekst
-  - Twijfelend: samenvatting; overeenkomst volgt zodra die klaar is
+  - Twijfelend: samenvatting; overeenkomst pas na akkoord van Daley op de bijgewerkte tekst
   - Nee: kort bedankbericht
 - [ ] Plan volgende touch als niet gesloten
 - [ ] Voeg nieuwe bezwaren toe aan dit document als ze niet in de lijst staan

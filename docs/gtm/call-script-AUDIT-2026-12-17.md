@@ -55,7 +55,7 @@ Het oude aanbod (997, 10 plekken, levenslang, 6 maanden, "AI Marketing Medewerke
 
 | Plek | Wat | Risico |
 |---|---|---|
-| `docs/gtm/founding-member-agreement.md` (r.45, 78, 88-94, 112, 162) | Het contractsjabloon: EUR 997, regulier 1.997, levenslang vast, minimale looptijd 6 maanden, 10 oprichtersleden, aansprakelijkheidslimiet van 1 maand vergoeding (op 997 gebaseerd) | Hoog: het wordt na de call opgestuurd (script Fase 7) en spreekt de site direct tegen. Niet in deze PR aangepast, het is een contract: Daley beslist |
+| `docs/gtm/founding-member-agreement.md` (r.45, 78, 88-94, 112, 162) | Het contractsjabloon: EUR 997, regulier 1.997, levenslang vast, minimale looptijd 6 maanden, 10 oprichtersleden, aansprakelijkheidslimiet van 1 maand vergoeding (op 997 gebaseerd) | Hoog: de oude script-versie liet het na de call opsturen (Fase 7); het script wacht nu op een bijgewerkt, door Daley goedgekeurd contract, maar het sjabloon zelf spreekt de site nog direct tegen. Niet in deze PR aangepast, het is een contract: Daley beslist |
 | `docs/gtm/outreach-templates.md` (r.151-155, 161, 165, 171-173, 191, 197, 261-301) | Mailsjablonen met 10 plekken, 997/1.997, maandelijkse strategie-call, levenslang, 6 maanden, 15-minutenaanbod, junior-vergelijking | Hoog: klaarliggende mails |
 | `docs/gtm/linkedin-profile-copy.md` (r.40-48, 62-70, 82-83, 108-138) | Profieltekst: "6 inplugbare skills", EUR 997 (normaal 1.997), 10 plekken, "voor altijd vergrendeld" | Hoog als dit zo op LinkedIn staat (niet te zien vanuit de repo; Daley of regisseur controleert het profiel) |
 | `docs/gtm/linkedin-content-calendar.md` (r.71, 73) | Lanceringspost: 10 plekken, EUR 997, alle 6 skills, link futuremarketingai.nl | Middel |
