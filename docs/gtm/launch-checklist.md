@@ -32,7 +32,7 @@ Stap-voor-stap checklist voor de founding member launch. Werk van boven naar ben
 ### LinkedIn Profiel
 
 - [ ] Update LinkedIn headline met goedgekeurde tekst uit [[linkedin-profile-copy]]
-  - NL: "Ik help marketingbureaus opschalen zonder personeel | Clyde, AI-collega voor bureaus | Oprichter FutureMarketingAI"
+  - NL: "Ik help marketingbureaus met een AI-collega | Clyde, AI-collega voor bureaus | Oprichter FutureMarketingAI"
 - [ ] Update LinkedIn about-sectie (Nederlandse versie uit [[linkedin-profile-copy]])
 - [ ] Update LinkedIn featured-sectie met founding member page link
 - [ ] Update LinkedIn experience-sectie (FutureMarketingAI als huidige rol)
@@ -62,7 +62,7 @@ Stap-voor-stap checklist voor de founding member launch. Werk van boven naar ben
 
 ### Booking Setup
 
-- [ ] Stel Cal.com of Calendly in met 15-minuten demo slots
+- [ ] Stel Cal.com of Calendly in met 30-minuten gespreksslots
 - [ ] Voeg booking link toe aan LinkedIn featured-sectie
 - [ ] Test booking link (maak een test-afspraak)
 
@@ -110,7 +110,7 @@ Stap-voor-stap checklist voor de founding member launch. Werk van boven naar ben
   - Hoeveel lost? Waarom?
 - [ ] Start Touch 1 op volgende batches (10 bureaus per batch) tot alle 50 zijn bereikt
 - [ ] Boek en voer demo calls uit met [[call-script]]
-- [ ] Stuur founding member agreements naar geinteresseerde bureaus ([[founding-member-agreement]])
+- [ ] Stuur de overeenkomst alleen naar een geinteresseerd bureau nadat Daley de bijgewerkte versie zelf heeft gelezen ([[founding-member-agreement]])
 - [ ] Follow up op verstuurde agreements binnen 48 uur
 
 ### Progress tracking
@@ -125,19 +125,19 @@ Houd bij in [[target-agencies]]:
 | DM conversations gestart      | 15 (43%) |               |
 | Demo calls geboekt            | 8 (53%)  |               |
 | Pitched                       | 5+       |               |
-| Signed                        | 3-5      |               |
+| Signed                        | max. 3   |               |
 
 ---
 
 ## Milestone: Founding Members Signed
 
-**Doel: 3-5 founding members ondertekend**
+**Doel: de 3 plekken voor de introductieprijs vullen**
 
 - [ ] Minimaal 3 bureaus in stage "signed" in [[target-agencies]]
 - [ ] Alle ondertekende agreements opgeslagen
 - [ ] Onboarding gepland voor elke founding member
 - [ ] Directe WhatsApp-lijn met de introductieprijs-bureaus (Slack staat niet in het aanbod) aangemaakt
-- [ ] Eerste maandelijkse strategie-call ingepland
+- [ ] Onboarding van vier weken ingepland (kickoff in week 4)
 
 ### Als je onder 3 signed zit na 50 targets:
 
@@ -162,7 +162,7 @@ Houd bij in [[target-agencies]]:
 | Sales Navigator setup + 50 targets vinden | 2-3 uur            |
 | Cal.com/Calendly setup                    | 15 min             |
 | Touch 1 op 10 bureaus                     | 1 uur              |
-| Demo call uitvoeren                       | 15-30 min per call |
+| Demo call uitvoeren                       | 30 min per call |
 | Agreement versturen en follow-up          | 15 min per agency  |
 
 **Totale pre-launch investering:** ~5-6 uur

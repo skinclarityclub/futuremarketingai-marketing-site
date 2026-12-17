@@ -21,7 +21,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 **Voiceover:**
 
-> "Je bureau gebruikt 15 tools maar je kunt alsnog niet opschalen. Wat als je een AI-collega had die het werk per klant doet, en jij keurt goed?" [15 tools: niet te bewijzen, noem alleen wat de prospect zelf zegt]
+> "Veel bureaus kunnen niet opschalen. Wat als je een AI-collega had die het werk per klant doet, en jij keurt goed?"
 
 **On screen:** Quick montage of tool logos (HubSpot, Hootsuite, Canva, Google Analytics, Mailchimp, etc.) scattered across a cluttered desktop. Then: a clean transition to the FutureMarketingAI logo on dark background.
 
@@ -31,7 +31,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 **Voiceover:**
 
-> "Als bureau-eigenaar herken je dit. Je team jongleert met 15 verschillende tools. Content planning in het ene systeem, social media scheduling in het andere, rapportages handmatig in Excel."
+> "Als bureau-eigenaar herken je dit. Je team jongleert met losse tools. Content planning in het ene systeem, social media scheduling in het andere, rapportages handmatig in Excel."
 
 **On screen:** Split screen showing multiple tool windows open simultaneously, cursor jumping between tabs.
 
@@ -49,7 +49,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 **Voiceover:**
 
-> "Dit is Clyde. Een AI-collega die per klantmerk de strategie, content, planning en het weekrapport doet. Jij keurt alles goed voordat het live gaat."
+> "Dit is Clyde. Een AI-collega die per klantmerk de strategie, content, planning en, bij klanten met de rapportagevaardigheid, het weekrapport doet. Jij keurt alles goed voordat het live gaat."
 
 **On screen:** FutureMarketingAI dashboard showing the real surfaces: strategy, content, calendar, approval, report. Brief pause to let viewer absorb.
 
@@ -104,7 +104,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 - "SkinClarity Club: onze eerste klant" (fade in)
 - "Alles pas live na jouw akkoord" (fade in)
-- "EUR 1.297 per maand voor 5 klantmerken" (fade in)
+- "EUR 1.297 per maand excl. btw voor 5 klantmerken" (fade in)
 
 > "Geen theorie. Een werkend systeem; jij keurt alles goed."
 
@@ -121,7 +121,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 **On screen:** Founding member page with:
 
 - "Introductieprijs: maximaal 3 plekken" badge
-- "EUR 1.297/maand voor 5 klantmerken, EUR 199 per extra merk"
+- "EUR 1.297/maand excl. btw voor 5 klantmerken, EUR 199 per extra merk"
 - URL: future-marketing.ai/nl/pricing
 
 > "Ga naar future-marketing.ai/nl/pricing. Of stuur me een bericht."
@@ -150,7 +150,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 ### Screen content preparation
 
 - Before recording, prepare the dashboard/n8n with realistic data
-- Use SKC pilot data where possible (real results are more convincing)
+- Use only SKC data that is public on the case page or traceable to the app (the earlier pilot figures are not provable)
 - If actual dashboard is not ready, use the website demo pages as fallback
 - Clear all browser bookmarks and notifications before recording
 

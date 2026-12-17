@@ -10,6 +10,13 @@ source: Phase 05 GTM Research
 ---
 
 > **Let op:** Dit is een concept, bijgewerkt op 17-12-2026 naar het live aanbod (pricing-pagina; zie [[call-script-AUDIT-2026-12-17]]). Daley leest de nieuwe versie zelf voordat deze naar een bureau gaat. Laat juridisch reviewen voor gebruik. Teksten tussen [Daley beslist] staan niet op de site.
+>
+> **Open juridische punten (Daley en jurist beslissen; de openbare servicevoorwaarden op de site wijken af):**
+> 1. Partij en recht: de site noemt FutureMarketingAI OÜ (Ests registratienummer 17656897), Ests recht en de rechtbank van Harju in Tallinn (nl.json:1712, 1740); dit sjabloon heeft de partij nog open, Nederlands recht en de rechter van de vestigingsplaats (art. 1 en 10).
+> 2. Opzeggen: de prijspagina zegt per maand, vóór de volgende periode (nl.json:1179); de openbare voorwaarden zeggen 30 dagen schriftelijke opzegtermijn voor beide partijen (nl.json:1736). De site zelf is hier niet eenduidig; art. 5 volgt nu de prijspagina.
+> 3. Aansprakelijkheid: de openbare voorwaarden begrenzen op de betaalde vergoedingen van de voorgaande twaalf maanden (nl.json:1728); art. 7.2 hanteert één maand.
+> 4. Export en verwijdering: de site zegt export binnen 30 dagen na opzegging en daarna verwijdering (nl.json:1183, 1736); art. 8.3 vraagt nog een ontvangstbevestiging.
+> 5. Facturering (eerste werkdag, 14 dagen, SEPA) en de wijze van opzeggen zijn niet op de site vastgelegd.
 > **Note:** This is a draft. Have it legally reviewed before use.
 
 ---
@@ -23,7 +30,7 @@ Deze overeenkomst ("Overeenkomst") is aangegaan tussen:
 **Dienstverlener:**
 FutureMarketingAI
 Vertegenwoordigd door: [Naam oprichter]
-KvK-nummer: [in te vullen]
+KvK-nummer: [in te vullen; de site noemt FutureMarketingAI OÜ, open punt 1]
 Adres: [in te vullen]
 Hierna te noemen: "FutureMarketingAI"
 
@@ -57,7 +64,7 @@ Per klantmerk van het Bureau (5 inbegrepen, tot maximaal 15):
 - strategie, content, goedkeuring en publicatie;
 - een weekrapport per klant, voor klanten met de rapportagevaardigheid, uit de echte cijfers;
 - een portaal op naam van het Bureau;
-- 1.500 credits per klantmerk per maand, in een pot voor het hele Bureau (zie 4.5).
+- 1.500 credits per actief klantmerk per maand, in een pot voor het hele Bureau (zie 4.5).
 
 Niets gaat live zonder goedkeuring van het Bureau. Clyde plant goedgekeurde berichten in op de dag en het uur uit de kalender, voor de socialmedia-accounts die het Bureau per klant koppelt.
 
@@ -90,7 +97,7 @@ Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Build
 
 ### 4.2 Prijsbescherming
 
-Het introductietarief staat 12 betaalde maanden vast. Daarna betaalt het Bureau 30% onder het dan geldende reguliere tarief, zolang het abonnement ononderbroken actief is. Bij stoppen of pauzeren vervalt de prijsbescherming; bij herinschrijving geldt het dan geldende reguliere tarief.
+Het introductietarief staat 12 betaalde maanden vast. Daarna betaalt het Bureau 30% onder het dan geldende reguliere tarief, zolang het abonnement ononderbroken actief is. Bij stoppen of pauzeren vervalt de prijsbescherming; bij herinschrijving geldt het dan geldende reguliere tarief. Is er na 12 betaalde maanden nog geen regulier tarief vastgesteld, dan loopt het introductietarief door (zo de openbare voorwaarden, nl.json:1720).
 
 ### 4.3 Facturering
 
@@ -104,7 +111,7 @@ Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende
 
 ### 4.5 Credits
 
-Het Bureau krijgt 1.500 credits per klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (EUR 0,08 per credit).
+Het Bureau krijgt 1.500 credits per klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten, EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). Er komt nooit een automatische overschrijding op de factuur.
 
 ---
 
@@ -177,9 +184,9 @@ Alle klantdata, content, en resultaten die door het Bureau worden aangeleverd of
 
 Bij beeindiging van de Overeenkomst:
 
-- FutureMarketingAI stelt alle data van het Bureau beschikbaar voor export binnen 30 (dertig) dagen na beeindiging
+- FutureMarketingAI stuurt het Bureau een export van alle data binnen 30 (dertig) dagen na opzegging
 - Het Bureau ontvangt de data in een gangbaar, machine-leesbaar formaat
-- Na export en bevestiging van ontvangst door het Bureau, verwijdert FutureMarketingAI alle data van het Bureau binnen 14 dagen
+- Daarna verwijdert FutureMarketingAI de werkruimtes en alle data van het Bureau [termijn: Daley beslist]
 
 ### 8.4 AVG Compliance
 
@@ -197,11 +204,11 @@ Beide Partijen verplichten zich tot geheimhouding van alle vertrouwelijke inform
 
 ### 10.1 Toepasselijk Recht
 
-Op deze Overeenkomst is Nederlands recht van toepassing.
+Op deze Overeenkomst is Nederlands recht van toepassing. [Open punt 1: de site noemt Ests recht; jurist beslist]
 
 ### 10.2 Geschillenbeslechting
 
-Geschillen worden in eerste instantie in goed overleg opgelost. Indien Partijen er niet uitkomen, worden geschillen voorgelegd aan de bevoegde rechter in het arrondissement waar FutureMarketingAI gevestigd is.
+Geschillen worden in eerste instantie in goed overleg opgelost. Indien Partijen er niet uitkomen, worden geschillen voorgelegd aan de bevoegde rechter in het arrondissement waar FutureMarketingAI gevestigd is. [Open punt 1: de site noemt de rechtbank van Harju in Tallinn; jurist beslist]
 
 ---
 

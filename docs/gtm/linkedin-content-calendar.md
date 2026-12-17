@@ -35,7 +35,7 @@ Goal: Establish expertise and start conversations before any direct outreach beg
 
 | Field       | Value                                                                                                                                   |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Title       | De 95% AI adoption gap bij Nederlandse bureaus                                                                                          |
+| Title       | De 95% AI adoption gap bij Nederlandse bureaus [95%/5% niet te bewijzen: alleen met bron plaatsen]                                                                                          |
 | Format      | Text post with image (data visualization or stat graphic)                                                                               |
 | Language    | NL                                                                                                                                      |
 | Key message | 95% of agencies have adopted AI tools, but only 5% extract real value. The gap is not technology -- it is integration.                  |
@@ -68,9 +68,9 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Title       | Lancering: introductieprijs voor 3 bureaus                                                                                                                                                             |
 | Format      | Video post (native upload of demo video) + text                                                                                                                                                        |
 | Language    | NL                                                                                                                                                                                                     |
-| Key message | Introduction of Clyde. 3 spots at the introductory price: EUR 1.297 per month excl. VAT for 5 client brands, price fixed 12 paid months, cancel monthly. Ads, video and voice-over not included.            |
+| Key message | Introduction of Clyde. 3 spots at the introductory price: EUR 1.297 per month excl. VAT for 5 client brands, price fixed 12 paid months, cancel monthly. Ads, AI video and voice-over not included.            |
 | Hook        | "Vandaag lanceer ik iets waar ik 12 maanden aan heb gebouwd."                                                                                                                                          |
-| CTA         | "3 plekken. EUR 1.297/maand voor 5 klantmerken. Alle details: future-marketing.ai/nl/pricing"                                                                                                           |
+| CTA         | "3 plekken. EUR 1.297/maand excl. btw voor 5 klantmerken. Alle details: future-marketing.ai/nl/pricing"                                                                                                           |
 | Notes       | This is THE launch post. Pin to profile. Attach demo video as native upload. Ask 5-10 connections to comment early for algorithmic boost. Post between 8:00-9:00 AM CET (peak LinkedIn NL engagement). |
 
 ### Day 10 (Wednesday): Social Proof
@@ -92,10 +92,10 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 | Title       | Update: X van de 3 plekken beschikbaar                                                                                                                                                                                     |
 | Format      | Text post (short, 400-600 characters)                                                                                                                                                                                      |
 | Language    | NL                                                                                                                                                                                                                         |
-| Key message | Scarcity update -- show that spots are filling. Reference specific interest received (DMs, calls booked) without naming names.                                                                                             |
+| Key message | Update on the 3 spots at the introductory price. Only the signed agencies count (see `FOUNDING_SPOTS_TAKEN`); do not suggest spots are filling from DMs or booked calls.                                                                                             |
 | Hook        | "Korte update over de introductieprijs."                                                                                                                                                                                  |
 | CTA         | "Nog X plekken. Link in de comments."                                                                                                                                                                                      |
-| Notes       | Only post if there is genuine interest to reference. Do not fabricate scarcity -- Dutch buyers detect insincerity immediately. If no spots have filled, reframe as "Eerste gesprekken gevoerd, X plekken nog beschikbaar." |
+| Notes       | Only post if there is genuine interest to reference. Do not fabricate scarcity -- Dutch buyers detect insincerity immediately. If none are signed, say plainly "3 plekken beschikbaar". |
 
 ### Day 14 (Sunday): Value Content
 

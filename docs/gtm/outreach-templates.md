@@ -148,9 +148,9 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 > [Naam], naar aanleiding van ons gesprek over [onderwerp] -- ik denk dat dit relevant voor jullie is.
 
-> Ik heb 3 plekken voor de introductieprijs, voor bureaus die als eerste met Clyde willen werken. Clyde doet per klantmerk de strategie, content, planning en het weekrapport; jij keurt alles goed voordat het live gaat. EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk. De prijs staat 12 betaalde maanden vast, en je zegt per maand op.
+> Ik heb 3 plekken voor de introductieprijs, voor bureaus die als eerste met Clyde willen werken. Clyde doet per klantmerk de strategie, content, planning en, bij klanten met de rapportagevaardigheid, het weekrapport; jij keurt alles goed voordat het live gaat. EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk. De prijs staat 12 betaalde maanden vast, en je zegt per maand op.
 
-> Je krijgt een directe WhatsApp-lijn met mij. Advertenties, video en voice-over zitten er niet in.
+> Je krijgt een directe WhatsApp-lijn met mij. Advertenties, AI-video en voice-over zitten er niet in.
 
 > Zullen we 30 minuten bellen? Dan zie je wat Clyde voor je klanten doet. [Link naar demo video of Calendly]
 
@@ -158,16 +158,16 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 > [Name], following up on our conversation about [topic] -- I think this might be relevant for you.
 
-> I have 3 spots at the introductory price for agencies that want to work with Clyde first. Clyde handles strategy, content, scheduling and the weekly report per client brand; you approve everything before it goes live. EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand. The price is fixed for 12 paid months, and you cancel month by month.
+> I have 3 spots at the introductory price for agencies that want to work with Clyde first. Clyde handles strategy, content, scheduling and, for clients with the reporting skill, the weekly report per client brand; you approve everything before it goes live. EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand. The price is fixed for 12 paid months, and you cancel month by month.
 
-> You get a direct WhatsApp line with me. Ads, video and voice-over are not included.
+> You get a direct WhatsApp line with me. Ads, AI video and voice-over are not included.
 
 > Shall we talk for 30 minutes? You'll see what Clyde does for your clients. [Link to demo video or Calendly]
 
 **Personalization checklist:**
 
 - [ ] Referenced previous conversation point
-- [ ] Named what is in (strategy, content, approval, weekly report) and what is not (ads, video, voice-over)
+- [ ] Named what is in (strategy, content, approval, weekly report where reporting is on) and what is not (ads, AI video, voice-over)
 - [ ] Included EUR 1.297 for 5 brands; the regular price only as an expectation (about EUR 2.400-2.500), never as a fixed price
 - [ ] Mentioned 3 spots (true while 0 of 3 are taken; check `FOUNDING_SPOTS_TAKEN`)
 - [ ] Offered 30-min call, no obligation
@@ -327,6 +327,6 @@ The 5 most common objections with responses in Dutch and English. Use these in T
 3. **Use urgency honestly.** Only state remaining spots if the number is accurate. Dutch buyers detect fake scarcity instantly.
 4. **Match their language.** If their LinkedIn is in Dutch, write in Dutch. If English, write in English.
 5. **Track everything.** Update `target-agencies.csv` after every touch. Record objections and notes.
-6. **DMs are for booking calls, not closing.** Complex B2B sales at EUR 997/mo require a conversation. Push to a 15-minute video call.
+6. **DMs are for booking calls, not closing.** Complex B2B sales at EUR 1.297/mo require a conversation. Push to a 30-minute video call.
 7. **Respect a "no."** One graceful close-out message (Template C), then move on. Reputation matters in a small market like NL.
 8. **Volume over perfection.** Send 10-15 quality outreach sequences per day. Consistency beats optimization.
