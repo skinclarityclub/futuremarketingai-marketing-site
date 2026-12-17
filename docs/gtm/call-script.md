@@ -22,7 +22,7 @@ source: Phase 05 GTM Research
 - [ ] Noteer 2-3 pijnpunten die waarschijnlijk spelen
 - [ ] Selecteer 2-3 vaardigheden die het best aansluiten bij hun situatie
 - [ ] Zorg dat screen share klaarstaat met dashboard of demo video
-- [ ] Open founding-member-agreement.md voor referentie
+- [ ] Open founding-member-agreement.md alleen om te zien wat er nog niet klopt (oud aanbod)
 
 ---
 
@@ -146,7 +146,7 @@ Gebruik hun eigen woorden terug:
 >
 > [Laat screen share zien]
 >
-> Clyde zet de week van elke klant op een rij, en je klant leest het in zijn portaal. Geen data meer bij elkaar zoeken.
+> Voor klanten met de rapportagevaardigheid zet Clyde de week op een rij, en je klant leest het in zijn portaal. Geen data meer bij elkaar zoeken.
 
 **Pauze:** "Jullie noemden dat reporting [X uur per week] kost. Het bij elkaar zoeken van die cijfers neemt Clyde over."
 
@@ -196,7 +196,7 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 - State the price once, clearly, then stop
 - Say the regular price as an expectation (about EUR 2,400-2,500 for 5 brands), never as a fixed price
-- The per-brand frame (about EUR 259) is the one the site uses; do not compare with a junior salary, we cannot prove that number
+- The per-brand frame (about EUR 259, only at 5 brands; below that the base price stays 1.297) is the one the site uses; do not compare with a junior salary, we cannot prove that number
 - Do not apologize for the price or offer discounts
 - Wait for their reaction before continuing
 
@@ -249,13 +249,13 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ### Scenario A: Positief signaal
 
-> Fijn om te horen, [naam]. Zal ik de overeenkomst opsturen? Ik stuur hem vandaag nog; past het, dan starten we met de onboarding van vier weken.
+> Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die klaar is? Past het, dan starten we met de onboarding van vier weken.
 
 Referentie: [[founding-member-agreement]] is nog het oude contractsjabloon (EUR 997, levenslang, 6 maanden). Niet versturen voordat Daley het aanbod en het contract heeft vastgesteld.
 
 ### Scenario B: Twijfelend
 
-> Geen druk, [naam]. Ik stuur je de details en de overeenkomst zodat je het rustig kunt bekijken. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
+> Geen druk, [naam]. Ik stuur je de details zodat je het rustig kunt bekijken; de overeenkomst volgt zodra die klaar is. Wanneer past het om even terug te bellen? Ik wil eerlijk zijn: hoeveel plekken er dan nog zijn kan ik niet garanderen. Zal ik je op [specifieke datum] terugbellen?
 
 ### Scenario C: Nee
 
@@ -263,9 +263,9 @@ Referentie: [[founding-member-agreement]] is nog het oude contractsjabloon (EUR 
 
 ### Notes (EN)
 
-- Always end with a clear next step (send agreement, schedule follow-up, or close out gracefully)
+- Always end with a clear next step (agreement once Daley has approved it, schedule follow-up, or close out gracefully)
 - Never end a call without knowing what happens next
-- If positive: send agreement within 1 hour of the call
+- If positive: send the agreement only once it is updated and approved by Daley (the template still has the old offer)
 - If hesitant: set a specific callback date (not "sometime next week")
 - If no: respect it, maintain the relationship
 
@@ -279,8 +279,8 @@ Onmiddellijk na elke call:
 - [ ] Noteer alle bezwaren en je antwoorden
 - [ ] Noteer welke vaardigheden het meest resoneerden
 - [ ] Stuur follow-up binnen 24 uur:
-  - Positief: founding member agreement via email
-  - Twijfelend: samenvatting + overeenkomst als bijlage
+  - Positief: overeenkomst via email, pas na akkoord van Daley op de bijgewerkte tekst
+  - Twijfelend: samenvatting; overeenkomst volgt zodra die klaar is
   - Nee: kort bedankbericht
 - [ ] Plan volgende touch als niet gesloten
 - [ ] Voeg nieuwe bezwaren toe aan dit document als ze niet in de lijst staan
