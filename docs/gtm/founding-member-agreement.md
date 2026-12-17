@@ -1,5 +1,5 @@
 ---
-title: Oprichterslidmaatschap Overeenkomst
+title: Overeenkomst introductieprijs
 tags:
   - '#gtm'
   - '#founding-member'
@@ -9,12 +9,12 @@ created: 2026-03-20
 source: Phase 05 GTM Research
 ---
 
-> **Let op:** Dit is een concept. Laat juridisch reviewen voor gebruik.
+> **Let op:** Dit is een concept, bijgewerkt op 17-12-2026 naar het live aanbod (pricing-pagina; zie [[call-script-AUDIT-2026-12-17]]). Daley leest de nieuwe versie zelf voordat deze naar een bureau gaat. Laat juridisch reviewen voor gebruik. Teksten tussen [Daley beslist] staan niet op de site.
 > **Note:** This is a draft. Have it legally reviewed before use.
 
 ---
 
-# Oprichterslidmaatschap Overeenkomst -- FutureMarketingAI
+# Overeenkomst introductieprijs -- FutureMarketingAI
 
 ## 1. Partijen
 
@@ -42,7 +42,7 @@ Gezamenlijk aangeduid als "Partijen".
 
 ## 2. Achtergrond en Doel
 
-FutureMarketingAI ontwikkelt een AI Marketing Medewerker voor marketingbureaus. Het Bureau is geselecteerd als een van de 10 oprichtersleden die als eerste toegang krijgen tot de volledige dienstverlening, tegen een gereduceerd tarief en met directe invloed op de productontwikkeling.
+FutureMarketingAI ontwikkelt Clyde, een AI-collega voor marketingbureaus. Het Bureau is een van de 3 bureaus die als eerste met Clyde werken tegen de introductieprijs, met directe invloed op wat er daarna gebouwd wordt.
 
 ---
 
@@ -50,48 +50,47 @@ FutureMarketingAI ontwikkelt een AI Marketing Medewerker voor marketingbureaus. 
 
 FutureMarketingAI levert de volgende diensten aan het Bureau:
 
-### 3.1 AI Marketing Medewerker
+### 3.1 Clyde per klantmerk
 
-Toegang tot alle 6 vaardigheden:
+Per klantmerk van het Bureau (5 inbegrepen, tot maximaal 15):
 
-| Vaardigheid           | Omschrijving                                                              |
-| --------------------- | ------------------------------------------------------------------------- |
-| Content Creator       | Geautomatiseerde contentcreatie op basis van merkrichtlijnen en klantdata |
-| Voice Agent           | AI-gestuurde telefonische en spraakinteracties                            |
-| Lead Qualifier        | Automatische leadkwalificatie en -scoring                                 |
-| Social Media Manager  | Geautomatiseerd socialmediabeheer en -planning                            |
-| Ad Creator            | AI-gestuurde advertentiecreatie en -optimalisatie                         |
-| Reporting & Analytics | Geautomatiseerde rapportage en data-analyse                               |
+- strategie, content, goedkeuring en publicatie;
+- een weekrapport per klant, voor klanten met de rapportagevaardigheid, uit de echte cijfers;
+- een portaal op naam van het Bureau;
+- 1.500 credits per klantmerk per maand, in een pot voor het hele Bureau (zie 4.5).
 
-### 3.2 White-glove Onboarding
+Niets gaat live zonder goedkeuring van het Bureau. Clyde plant goedgekeurde berichten in op de dag en het uur uit de kalender, voor de socialmedia-accounts die het Bureau per klant koppelt.
 
-- Volledige configuratie en setup door FutureMarketingAI
-- Integratie met bestaande tools en systemen van het Bureau
-- Training en uitleg van alle functionaliteiten
-- Het Bureau hoeft zelf niets te configureren
+Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Builder zijn nog niet beschikbaar en maken geen deel uit van deze overeenkomst. De leadfunctie is beperkt tot DM-automatisering op Instagram (een trefwoord geeft een DM met een link) en omvat geen leadscore.
 
-### 3.3 Oprichterslid Voordelen
+### 3.2 Onboarding van vier weken
 
-- Maandelijkse strategie-call met de oprichter van FutureMarketingAI
-- Directe communicatielijn via WhatsApp of Slack
-- Prioriteit bij feature requests en productontwikkeling
-- Levenslang vastgelegde prijs (zolang het abonnement actief is)
+- Zonder kosten (EUR 0).
+- FutureMarketingAI zet de start van vier weken met het Bureau op; Clyde leest per klant het merk en zet pijlers en templates op.
+- Het Bureau besteedt ongeveer tien uur in de eerste maand (twee uur in week 1 en 2, vier uur in week 3, plus de kickoff in week 4) en daarna ongeveer twee uur per week.
+- De merkstem wordt per merk in maximaal drie rondes afgestemd.
+
+### 3.3 Voordelen van de introductieprijs
+
+- Een directe WhatsApp-lijn met de oprichter van FutureMarketingAI
+- Inspraak op wat er daarna gebouwd wordt
+- Prijsbescherming volgens 4.2
 
 ---
 
 ## 4. Prijzen en Betaling
 
-### 4.1 Oprichterstarief
+### 4.1 Introductietarief
 
-| Onderdeel                          | Bedrag                          |
-| ---------------------------------- | ------------------------------- |
-| Maandelijks tarief (oprichterslid) | EUR 997 per maand (excl. BTW)   |
-| Regulier tarief (Growth tier)      | EUR 1.997 per maand (excl. BTW) |
-| Korting                            | EUR 1.000 per maand (50%)       |
+| Onderdeel                         | Bedrag                                                    |
+| --------------------------------- | --------------------------------------------------------- |
+| Maandelijks tarief                | EUR 1.297 per maand (excl. BTW) voor 5 klantmerken        |
+| Per extra klantmerk (tot 15)      | EUR 199 per maand (excl. BTW)                             |
+| Regulier tarief                   | Nog niet vastgesteld; verwacht rond EUR 2.400-2.500 per maand voor 5 klantmerken, geen toezegging |
 
-### 4.2 Prijsgarantie
+### 4.2 Prijsbescherming
 
-Het oprichterstarief van EUR 997 per maand blijft levenslang vastgelegd zolang het abonnement van het Bureau ononderbroken actief is. Bij opzegging en herinschrijving geldt het dan geldende reguliere tarief.
+Het introductietarief staat 12 betaalde maanden vast. Daarna betaalt het Bureau 30% onder het dan geldende reguliere tarief, zolang het abonnement ononderbroken actief is. Bij stoppen of pauzeren vervalt de prijsbescherming; bij herinschrijving geldt het dan geldende reguliere tarief.
 
 ### 4.3 Facturering
 
@@ -103,51 +102,39 @@ Het oprichterstarief van EUR 997 per maand blijft levenslang vastgelegd zolang h
 
 Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende Nederlandse wetgeving (21%).
 
+### 4.5 Credits
+
+Het Bureau krijgt 1.500 credits per klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (EUR 0,08 per credit).
+
 ---
 
 ## 5. Looptijd en Opzegging
 
-### 5.1 Initiële Looptijd
+### 5.1 Looptijd
 
-De minimale looptijd van deze Overeenkomst bedraagt 6 (zes) maanden, ingaande op de Ingangsdatum.
+Deze Overeenkomst heeft geen minimale looptijd en loopt per maand door.
 
-### 5.2 Verlenging
+### 5.2 Opzegging
 
-Na de initiële looptijd wordt de Overeenkomst automatisch verlengd voor onbepaalde tijd, opzegbaar met inachtneming van de opzegtermijn.
+Het Bureau kan per maand opzeggen, vóór de volgende periode, zonder boete. Opzegging gebeurt schriftelijk of per e-mail.
 
-### 5.3 Opzegtermijn
+### 5.3 Wezenlijk tekortschieten
 
-Na de initiële looptijd kan de Overeenkomst door beide Partijen worden opgezegd met een opzegtermijn van 30 (dertig) dagen, schriftelijk of per e-mail.
-
-### 5.4 Tussentijdse Opzegging
-
-Tussentijdse opzegging tijdens de initiële looptijd is niet mogelijk, behalve in geval van:
-
-- Wezenlijk tekortschieten door een der Partijen, na schriftelijke ingebrekestelling met een hersteltermijn van 14 dagen
-- Faillissement of surseance van betaling van een der Partijen
-- Overmacht die langer dan 60 dagen voortduurt
+Een Partij kan de Overeenkomst met onmiddellijke ingang beëindigen bij wezenlijk tekortschieten van de andere Partij, na schriftelijke ingebrekestelling met een hersteltermijn van 14 dagen, bij faillissement of surseance van betaling, of bij overmacht die langer dan 60 dagen voortduurt. [Daley beslist; jurist bevestigt]
 
 ---
 
-## 6. Verwachtingen Oprichterslid
+## 6. Verwachtingen van het Bureau [Daley beslist, staat niet op de site]
 
-Het Bureau verklaart zich bereid tot:
+Voorstel: alleen als wens, niet als verplichting.
 
 ### 6.1 Feedback
 
-- Deelname aan een maandelijkse feedback-sessie (maximaal 15 minuten)
-- Het delen van bruikbare feedback over de werking en output van de AI Marketing Medewerker
+- Het Bureau wordt uitgenodigd om feedback te delen over de werking en output van Clyde; dit bepaalt mee wat er daarna gebouwd wordt.
 
-### 6.2 Testimonial en Case Study
+### 6.2 Case study en testimonial
 
-- Toestemming voor het gebruik van een anonieme case study op basis van de samenwerking
-- Bereidheid tot het verstrekken van een testimonial (naam en functie) na minimaal 3 maanden gebruik
-- Het Bureau behoudt het recht om de inhoud van de testimonial goed te keuren voor publicatie
-
-### 6.3 Beschikbaarheid
-
-- Beschikbaarheid voor 1 (een) maandelijkse check-in call met de oprichter van FutureMarketingAI
-- Redelijke reactietijd (binnen 5 werkdagen) op vragen over productverbetering
+- Een case study of testimonial gebeurt alleen met voorafgaande schriftelijke goedkeuring van het Bureau over de inhoud.
 
 ---
 
@@ -159,7 +146,7 @@ FutureMarketingAI verplicht zich tot het leveren van een kwalitatief hoogwaardig
 
 ### 7.2 Beperking Aansprakelijkheid
 
-De totale aansprakelijkheid van FutureMarketingAI onder deze Overeenkomst is beperkt tot het bedrag gelijk aan 1 (een) maand vergoeding (EUR 997 excl. BTW).
+De totale aansprakelijkheid van FutureMarketingAI onder deze Overeenkomst is beperkt tot het bedrag gelijk aan 1 (een) maand vergoeding (EUR 1.297 excl. BTW bij 5 klantmerken). [jurist bevestigt]
 
 ### 7.3 Uitsluiting
 
@@ -184,7 +171,7 @@ Op de verwerking van persoonsgegevens is een separate verwerkersovereenkomst (Da
 
 ### 8.2 Data Eigendom
 
-Alle klantdata, content, en resultaten die door het Bureau worden aangeleverd of via de AI Marketing Medewerker worden gegenereerd op basis van input van het Bureau, blijven eigendom van het Bureau.
+Alle klantdata, content, en resultaten die door het Bureau worden aangeleverd of via Clyde worden gegenereerd op basis van input van het Bureau, blijven eigendom van het Bureau.
 
 ### 8.3 Data bij Beeindiging
 

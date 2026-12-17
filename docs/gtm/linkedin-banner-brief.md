@@ -20,9 +20,9 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 ## Primary Text
 
-**Main copy (Dutch):** AI Marketing Medewerker voor Bureaus
+**Main copy (Dutch):** Clyde, AI-collega voor Bureaus
 
-**Supporting copy:** 6 Skills | 1 Medewerker | 0 Personeel
+**Supporting copy:** Per klantmerk | Jij keurt goed | Geen extra personeel
 
 ## Visual Direction
 
@@ -39,7 +39,7 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 ### Layout (left to right)
 
 1. **Left third:** FutureMarketingAI wordmark/logo in white
-2. **Center:** Main text "AI Marketing Medewerker voor Bureaus" in white, supporting text below in cyan
+2. **Center:** Main text "Clyde, AI-collega voor Bureaus" in white, supporting text below in cyan
 3. **Right third:** Product screenshot (dashboard or skill cards from website) or 6 skill icons arranged in a compact grid
 
 ### Typography
@@ -75,6 +75,6 @@ source: 05-01-PLAN (Phase 5 Go-to-Market)
 
 ## Reference
 
-- Website theme: futuremarketingai.nl (dark theme with cyan accents)
+- Website theme: future-marketing.ai (dark theme with cyan accents)
 - Skill icons from website can be screenshot and placed as visual elements
 - Dashboard screenshots from fma-app if available

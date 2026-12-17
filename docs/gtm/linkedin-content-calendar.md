@@ -65,23 +65,23 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 
 | Field       | Value                                                                                                                                                                                                  |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Title       | Lancering: FutureMarketingAI Founding Member Programma                                                                                                                                                 |
+| Title       | Lancering: introductieprijs voor 3 bureaus                                                                                                                                                             |
 | Format      | Video post (native upload of demo video) + text                                                                                                                                                        |
 | Language    | NL                                                                                                                                                                                                     |
-| Key message | Official launch of the AI Marketing Employee. 10 founding member spots at EUR 997/month. All 6 skills included.                                                                                        |
+| Key message | Introduction of Clyde. 3 spots at the introductory price: EUR 1.297 per month excl. VAT for 5 client brands, price fixed 12 paid months, cancel monthly. Ads, video and voice-over not included.            |
 | Hook        | "Vandaag lanceer ik iets waar ik 12 maanden aan heb gebouwd."                                                                                                                                          |
-| CTA         | "10 plekken. EUR 997/maand. Alle details: futuremarketingai.nl/founding-member"                                                                                                                        |
+| CTA         | "3 plekken. EUR 1.297/maand voor 5 klantmerken. Alle details: future-marketing.ai/nl/pricing"                                                                                                           |
 | Notes       | This is THE launch post. Pin to profile. Attach demo video as native upload. Ask 5-10 connections to comment early for algorithmic boost. Post between 8:00-9:00 AM CET (peak LinkedIn NL engagement). |
 
 ### Day 10 (Wednesday): Social Proof
 
 | Field       | Value                                                                                                                                                                                                                 |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Title       | Wat we leerden van 3 maanden AI skills draaien                                                                                                                                                                        |
+| Title       | Wat Clyde voor onze eerste klant doet [alleen cijfers van de case-pagina]                                                                                                                                              |
 | Format      | Document carousel (4-6 slides)                                                                                                                                                                                        |
 | Language    | NL                                                                                                                                                                                                                    |
-| Key message | Real results from the SKC pilot: 38 hours saved per week, 6 skills active, specific examples of what each skill delivered. Not theory -- working system.                                                              |
-| Hook        | "3 maanden geleden startten we een pilot met 6 AI skills. Dit zijn de resultaten."                                                                                                                                    |
+| Key message | What Clyde does for SkinClarity Club, our first client; only figures that are public on the case page or traceable to the app (the earlier "38 hours saved" and "6 skills active" are not provable and are removed).    |
+| Hook        | "Dit doet Clyde voor onze eerste klant. Alleen wat we kunnen aantonen."                                                                                                                                              |
 | CTA         | "Wil je zien hoe dit er voor jouw bureau uitziet? Stuur me een DM."                                                                                                                                                   |
 | Notes       | Carousel slides: (1) Title slide, (2) Before/after metrics, (3) Content Creator results, (4) Social Media results, (5) Reporting results, (6) CTA slide with founding member link. Create in Canva with brand colors. |
 
@@ -89,11 +89,11 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 
 | Field       | Value                                                                                                                                                                                                                      |
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Title       | Update: X founding member plekken beschikbaar                                                                                                                                                                              |
+| Title       | Update: X van de 3 plekken beschikbaar                                                                                                                                                                                     |
 | Format      | Text post (short, 400-600 characters)                                                                                                                                                                                      |
 | Language    | NL                                                                                                                                                                                                                         |
 | Key message | Scarcity update -- show that spots are filling. Reference specific interest received (DMs, calls booked) without naming names.                                                                                             |
-| Hook        | "Korte update over het founding member programma."                                                                                                                                                                         |
+| Hook        | "Korte update over de introductieprijs."                                                                                                                                                                                  |
 | CTA         | "Nog X plekken. Link in de comments."                                                                                                                                                                                      |
 | Notes       | Only post if there is genuine interest to reference. Do not fabricate scarcity -- Dutch buyers detect insincerity immediately. If no spots have filled, reframe as "Eerste gesprekken gevoerd, X plekken nog beschikbaar." |
 
@@ -101,7 +101,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 
 | Field       | Value                                                                                                                                                                                                             |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Title       | Hoe een AI medewerker 3 tools vervangt                                                                                                                                                                            |
+| Title       | Hoe Clyde 3 losse stappen samenbrengt                                                                                                                                                                             |
 | Format      | Text post with image (before/after diagram)                                                                                                                                                                       |
 | Language    | EN (broader reach)                                                                                                                                                                                                |
 | Key message | Educational: show how Content Creator + Social Media + Reporting replaces the need for separate content, scheduling, and analytics tools. Net result: fewer subscriptions, less context switching, better output. |
@@ -147,7 +147,7 @@ Goal: Announce the founding member program and create urgency. Demo video goes l
 
 If a scheduled post does not feel right, swap with one of these:
 
-- "De ROI berekening: AI medewerker vs junior marketeer" (data post)
+- "De ROI berekening: AI medewerker vs junior marketeer" (data post) [alleen met een bron voor het salaris; zonder bron niet plaatsen]
 - "5 signalen dat je bureau klaar is voor AI" (listicle)
 - "Waarom ik geen marketing automation tool bouw" (contrarian)
 - "Het verschil tussen AI tools en een AI medewerker" (educational)

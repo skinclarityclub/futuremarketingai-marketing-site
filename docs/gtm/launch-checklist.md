@@ -32,7 +32,7 @@ Stap-voor-stap checklist voor de founding member launch. Werk van boven naar ben
 ### LinkedIn Profiel
 
 - [ ] Update LinkedIn headline met goedgekeurde tekst uit [[linkedin-profile-copy]]
-  - NL: "Ik help marketingbureaus opschalen zonder personeel | AI Marketing Medewerker | Oprichter FutureMarketingAI"
+  - NL: "Ik help marketingbureaus opschalen zonder personeel | Clyde, AI-collega voor bureaus | Oprichter FutureMarketingAI"
 - [ ] Update LinkedIn about-sectie (Nederlandse versie uit [[linkedin-profile-copy]])
 - [ ] Update LinkedIn featured-sectie met founding member page link
 - [ ] Update LinkedIn experience-sectie (FutureMarketingAI als huidige rol)
@@ -136,7 +136,7 @@ Houd bij in [[target-agencies]]:
 - [ ] Minimaal 3 bureaus in stage "signed" in [[target-agencies]]
 - [ ] Alle ondertekende agreements opgeslagen
 - [ ] Onboarding gepland voor elke founding member
-- [ ] Founding member Slack/WhatsApp kanaal aangemaakt
+- [ ] Directe WhatsApp-lijn met de introductieprijs-bureaus (Slack staat niet in het aanbod) aangemaakt
 - [ ] Eerste maandelijkse strategie-call ingepland
 
 ### Als je onder 3 signed zit na 50 targets:

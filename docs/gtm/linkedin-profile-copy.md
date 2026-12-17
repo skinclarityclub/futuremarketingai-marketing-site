@@ -19,11 +19,11 @@ Ready-to-paste LinkedIn profile copy for Daley Muurling, Founder of FutureMarket
 
 ### Dutch (primary)
 
-> Ik help marketingbureaus opschalen zonder personeel | AI Marketing Medewerker | Oprichter FutureMarketingAI
+> Ik help marketingbureaus opschalen zonder personeel | Clyde, AI-collega voor bureaus | Oprichter FutureMarketingAI
 
 ### English
 
-> I help marketing agencies scale without hiring | AI Marketing Employee | Founder FutureMarketingAI
+> I help marketing agencies scale without hiring | Clyde, AI colleague for agencies | Founder FutureMarketingAI
 
 ---
 
@@ -33,21 +33,21 @@ Ready-to-paste LinkedIn profile copy for Daley Muurling, Founder of FutureMarket
 
 **Het probleem dat ik elke dag zie:**
 
-Marketingbureaus gebruiken 15+ tools maar kunnen alsnog niet opschalen. Je team jongleert met content planning, social media scheduling, rapportages en lead kwalificatie -- allemaal handmatig. Je wilt groeien van 10 naar 50 klanten, maar je kunt niet genoeg mensen vinden of betalen. Ondertussen besteed je 38 uur per week aan werk dat een AI beter en sneller kan doen.
+Marketingbureaus gebruiken 15+ tools maar kunnen alsnog niet opschalen. Je team jongleert met content planning, social media scheduling, rapportages en lead kwalificatie -- allemaal handmatig. Je wilt groeien van 10 naar 50 klanten, maar je kunt niet genoeg mensen vinden of betalen. Ondertussen kost het handwerk je team veel uren. [Geen getal noemen: "38 uur per week" is niet te bewijzen.]
 
 **Wat ik heb gebouwd:**
 
-Een AI Marketing Medewerker met 6 inplugbare skills: Content Creator, Voice Agent, Lead Qualifier, Social Media Manager, Ad Creator en Reporting. Geen nieuw dashboard om te leren. Geen extra tool in je stack. Een digitale collega die 24/7 werkt, niet ziek wordt, en minder kost dan een derde van een junior marketeer.
+Clyde, een AI-collega voor marketingbureaus. Per klantmerk doet Clyde de strategie, content, planning en het weekrapport; jij keurt alles goed voordat het live gaat. Geen nieuw dashboard om te leren: een portaal op naam van je bureau.
 
 **Wat het oplevert:**
 
-In 3 maanden pilot met een live klant: 38 uur per week bespaard, 6 actieve AI skills draaiend, en de capaciteit om te schalen zonder extra personeel. Geen theorie -- werkende systemen met meetbare resultaten.
+SkinClarity Club is onze eerste klant; wat daarvan openbaar is, staat in de case op de site. [Cijfers pas noemen als ze uit de app te herleiden zijn: de eerdere claims "38 uur per week bespaard" en "3 maanden pilot" zijn niet te bewijzen en eruit gehaald.]
 
 **Interesse?**
 
-Ik zoek 10 marketingbureaus als founding member. Alle 6 skills inbegrepen voor EUR 997/maand (normaal EUR 1.997). Prijs voor altijd vergrendeld zolang je lid bent. Directe lijn met mij als oprichter.
+Ik heb 3 plekken voor de introductieprijs: EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk. De prijs staat 12 betaalde maanden vast, en je zegt per maand op. Een directe WhatsApp-lijn met mij als oprichter. Advertenties, video en voice-over zitten er niet in.
 
-Meer info: futuremarketingai.nl/founding-member
+Meer info: future-marketing.ai/nl/pricing
 
 ---
 
@@ -55,45 +55,45 @@ Meer info: futuremarketingai.nl/founding-member
 
 **The problem I see every day:**
 
-Marketing agencies use 15+ tools but still cannot scale. Your team juggles content planning, social media scheduling, reporting, and lead qualification -- all manually. You want to grow from 10 to 50 clients, but you cannot find or afford enough people. Meanwhile, you spend 38 hours per week on work that AI can do better and faster.
+Marketing agencies use 15+ tools but still cannot scale. Your team juggles content planning, social media scheduling, reporting, and lead qualification -- all manually. You want to grow from 10 to 50 clients, but you cannot find or afford enough people. Meanwhile, manual work eats your team's hours. [No figure: "38 hours per week" cannot be proven.]
 
 **What I built:**
 
-An AI Marketing Employee with 6 pluggable skills: Content Creator, Voice Agent, Lead Qualifier, Social Media Manager, Ad Creator, and Reporting. No new dashboard to learn. No extra tool in your stack. A digital colleague that works 24/7, never calls in sick, and costs less than a third of a junior marketer.
+Clyde, an AI colleague for marketing agencies. Per client brand Clyde handles strategy, content, scheduling and the weekly report; you approve everything before it goes live. No new dashboard to learn: a portal in your agency's name.
 
 **Proof:**
 
-In a 3-month live pilot: 38 hours saved per week, 6 active AI skills running, and the capacity to scale without additional hires. Not theory -- working systems with measurable results.
+SkinClarity Club is our first client; what is public is in the case on our site. [Only name figures that can be traced to the app: the earlier claims "38 hours saved per week" and "3-month pilot" cannot be proven and are removed.]
 
 **Interested?**
 
-I am looking for 10 marketing agencies as founding members. All 6 skills included for EUR 997/month (normally EUR 1,997). Price locked for life while your subscription is active. Direct line to me as founder.
+I have 3 spots at the introductory price: EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand. The price is fixed for 12 paid months, and you cancel month by month. A direct WhatsApp line with me as founder. Ads, video and voice-over are not included.
 
-Learn more: futuremarketingai.nl/founding-member
+Learn more: future-marketing.ai/nl/pricing
 
 ---
 
 ## Featured Section
 
-### Item 1: Founding Member Program
+### Item 1: Introductory offer (3 spots)
 
 - **Type:** Link
-- **URL:** futuremarketingai.nl/founding-member
-- **Title:** AI Marketing Medewerker -- Founding Member (10 plekken)
-- **Description:** Alle 6 AI skills voor EUR 997/maand. Prijs voor altijd vergrendeld. Directe founder-toegang.
+- **URL:** future-marketing.ai/nl/pricing
+- **Title:** Clyde, AI-collega voor marketingbureaus -- introductieprijs (3 plekken)
+- **Description:** EUR 1.297 per maand excl. btw voor 5 klantmerken. Prijs 12 betaalde maanden vast, per maand opzegbaar. Directe WhatsApp-lijn met de oprichter.
 
 ### Item 2: Demo Video
 
 - **Type:** Video (native LinkedIn upload)
-- **Title:** Zie de AI Marketing Medewerker in actie (3 min)
-- **Description:** Content creatie, social media planning, en geautomatiseerde rapportages -- live walkthrough.
+- **Title:** Zie Clyde in actie (3 min)
+- **Description:** Content, planning na akkoord en het weekrapport per klant -- live walkthrough.
 - **Status:** Placeholder -- add after recording with Loom
 
-### Item 3: Case Study -- SkinClarity Club Pilot
+### Item 3: Case -- SkinClarity Club (onze eerste klant)
 
 - **Type:** Post or document
-- **Title:** 38 uur per week bespaard: 3 maanden AI pilot resultaten
-- **Description:** Hoe we 6 AI skills inzetten voor een live klant. Content Creator, Social Media Manager, en Reporting draaien volledig geautomatiseerd.
+- **Title:** SkinClarity Club: onze eerste klant -- wat Clyde er doet [alleen de cijfers die op de case-pagina staan]
+- **Description:** Hoe Clyde voor een live klant strategie, content en planning doet; het bureau keurt alles goed.
 
 ---
 
@@ -105,18 +105,18 @@ Learn more: futuremarketingai.nl/founding-member
 FutureMarketingAI
 _Maart 2025 -- heden_
 
-Ik bouw de AI Marketing Medewerker voor marketingbureaus. Geen extra tool -- een digitale collega met 6 inplugbare skills die het operationele werk overneemt zodat bureaus kunnen opschalen zonder personeel aan te nemen.
+Ik bouw Clyde, een AI-collega voor marketingbureaus. Geen extra tool -- een collega die per klantmerk strategie, content, planning en het weekrapport doet, zodat bureaus kunnen opschalen zonder personeel aan te nemen.
 
 Ons AI-as-a-Service (AaaS) model levert:
 
-- Content Creator: Geresearchte, merkgebonden content in minuten
-- Voice Agent: Geautomatiseerde klantgesprekken en kwalificatie
-- Lead Qualifier: Leads scoren en routeren zonder handmatig werk
-- Social Media Manager: Planning, scheduling en publicatie op alle platformen
-- Ad Creator: Advertentiecreatives genereren en optimaliseren
-- Reporting: Geautomatiseerde klantrapportages met actionable insights
+- Content: merkgebonden content per klant, na jouw akkoord
+- Planning: wat je goedkeurt plant Clyde in op de dag en het uur uit de kalender
+- Van post naar aanvraag: trefwoord geeft op Instagram een DM met link (geen leadscore)
+- Rapportage: een weekrapport per klant uit de echte cijfers
+- Niet inbegrepen: advertenties, AI-video en voice-over; Voice Agent en Reel Builder staan op binnenkort
+- Alles gaat pas live na jouw akkoord
 
-Nu actief met founding members -- 10 plekken voor bureaus die als eerste willen schalen met AI.
+Nu 3 plekken voor de introductieprijs, voor bureaus die als eerste met Clyde willen werken.
 
 ### English
 
@@ -124,18 +124,18 @@ Nu actief met founding members -- 10 plekken voor bureaus die als eerste willen 
 FutureMarketingAI
 _March 2025 -- present_
 
-I build the AI Marketing Employee for marketing agencies. Not another tool -- a digital colleague with 6 pluggable skills that handles operational work so agencies can scale without hiring.
+I build Clyde, an AI colleague for marketing agencies. Not another tool -- a colleague that handles strategy, content, scheduling and the weekly report per client brand, so agencies can scale without hiring.
 
 Our AI-as-a-Service (AaaS) model delivers:
 
-- Content Creator: Researched, brand-aligned content in minutes
-- Voice Agent: Automated client conversations and qualification
-- Lead Qualifier: Score and route leads without manual work
-- Social Media Manager: Planning, scheduling, and publishing across platforms
-- Ad Creator: Generate and optimize ad creatives
-- Reporting: Automated client reports with actionable insights
+- Content: brand-aligned content per client, after your approval
+- Scheduling: what you approve, Clyde schedules at the day and hour from the calendar
+- Post to enquiry: a keyword on Instagram triggers a DM with a link (no lead score)
+- Reporting: a weekly report per client from the real numbers
+- Not included: ads, AI video and voice-over; Voice Agent and Reel Builder are coming soon
+- Everything goes live only after your approval
 
-Currently onboarding founding members -- 10 spots for agencies that want to scale with AI first.
+Currently 3 spots at the introductory price, for agencies that want to work with Clyde first.
 
 ---
 
