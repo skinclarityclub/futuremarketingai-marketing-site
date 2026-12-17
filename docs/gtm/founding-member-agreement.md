@@ -16,7 +16,9 @@ source: Phase 05 GTM Research
 > 2. Opzeggen: de prijspagina zegt per maand, vóór de volgende periode (nl.json:1179); de openbare voorwaarden zeggen 30 dagen schriftelijke opzegtermijn voor beide partijen (nl.json:1736). De site zelf is hier niet eenduidig; art. 5 volgt nu de prijspagina.
 > 3. Aansprakelijkheid: de openbare voorwaarden begrenzen op de betaalde vergoedingen van de voorgaande twaalf maanden (nl.json:1728); art. 7.2 hanteert één maand.
 > 4. Export en verwijdering: de prijspagina rekent de 30 dagen vanaf opzegging (nl.json:1183), de servicevoorwaarden vanaf beëindiging (nl.json:1736); art. 8.3 volgt de prijspagina en laat de verwijdertermijn open.
-> 5. Facturering (eerste werkdag, 14 dagen, SEPA), de wijze van opzeggen en de toepassing en het tarief van btw (art. 4.4) zijn niet op de site vastgelegd; de site noemt alleen prijzen exclusief btw.
+> 5. Wezenlijk tekortschieten (art. 5.3): dit concept eist een ingebrekestelling met 14 dagen hersteltermijn; de openbare voorwaarden geven FutureMarketingAI het recht om bij wezenlijke schending, inclusief meer dan 30 dagen wanbetaling, onmiddellijk te beëindigen (nl.json:1736).
+> 6. Gegevens die wettelijk bewaard moeten worden (facturen, zeven jaar volgens het privacybeleid, nl.json:1774) vallen niet onder de verwijderbelofte van art. 8.3.
+> 7. Facturering (eerste werkdag, 14 dagen, SEPA), de wijze van opzeggen en de toepassing en het tarief van btw (art. 4.4) zijn niet op de site vastgelegd; de site noemt alleen prijzen exclusief btw.
 > **Note:** This is a draft. Have it legally reviewed before use.
 
 ---
@@ -73,7 +75,7 @@ Niet inbegrepen: advertenties, AI-video en voice-over. Voice Agent en Reel Build
 ### 3.2 Onboarding van vier weken
 
 - Zonder kosten (EUR 0).
-- FutureMarketingAI zet de start van vier weken met het Bureau op; Clyde leest per klant het merk en zet pijlers en templates op.
+- FutureMarketingAI zet de start van vier weken met het Bureau op, persoonlijk door de oprichter; Clyde leest per klant het merk en zet pijlers en templates op.
 - Het Bureau besteedt ongeveer tien uur in de eerste maand (twee uur in week 1 en 2, vier uur in week 3, plus de kickoff in week 4) en daarna ongeveer twee uur per week.
 - De merkstem wordt per merk in maximaal drie rondes afgestemd.
 
@@ -108,11 +110,11 @@ Het introductietarief staat 12 betaalde maanden vast. Daarna betaalt het Bureau 
 
 ### 4.4 BTW
 
-Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende wetgeving. [Open punt 5: toepassing en tarief]
+Alle genoemde prijzen zijn exclusief BTW. BTW wordt berekend conform de geldende wetgeving. [Open punt 7: toepassing en tarief]
 
 ### 4.5 Credits
 
-Het Bureau krijgt 1.500 credits per actief klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten, EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). Er komt nooit een automatische overschrijding op de factuur.
+Het Bureau krijgt 1.500 credits per actief klantmerk per maand in een pot. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan voert Clyde tot de volgende maand geen acties uit die credits kosten, tenzij het Bureau credits bijkoopt (vaste pakketten, EUR 0,08 per credit zonder staffel; bijgekochte credits blijven 12 maanden geldig). In de 12 vaste maanden kan een tarief alleen omlaag. Er komt nooit een automatische overschrijding op de factuur.
 
 ---
 
@@ -187,7 +189,7 @@ Bij beeindiging van de Overeenkomst:
 
 - FutureMarketingAI stuurt het Bureau een export van alle data binnen 30 (dertig) dagen na opzegging
 - Het Bureau ontvangt de data in een gangbaar, machine-leesbaar formaat
-- Daarna verwijdert FutureMarketingAI de werkruimtes en alle data van het Bureau [termijn: Daley beslist]
+- Daarna verwijdert FutureMarketingAI de werkruimtes en de data van het Bureau, met uitzondering van gegevens die wettelijk bewaard moeten worden (zoals facturen) [termijn: Daley beslist]
 
 ### 8.4 AVG Compliance
 
