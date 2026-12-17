@@ -1636,7 +1636,7 @@
   "skills-reporting": {
     "meta": {
       "title": "Automated marketing reporting for agencies | Clyde",
-      "description": "Clyde builds a weekly and a monthly report per client from the real figures, explained in plain language. Your client reads it in their portal."
+      "description": "Clyde builds a weekly report per client from the real figures, explained in plain language. Your client reads it in their portal."
     },
     "demo": "Example agency and example brands from the demo environment of the app.",
     "hero": {
