@@ -1,4 +1,4 @@
-// Copy guard: no client-facing monthly report and no WhatsApp PDF for the weekly report.
+// Copy guard: no client-facing monthly report (also not in the price copy and the bot/LLM texts) and no WhatsApp PDF for the weekly report.
 // Why: per client only the weekly report exists, shown in the app; it is not sent as a PDF over WhatsApp.
 // Run: node --test tests/copy/rapport-claims.test.mjs
 import { test } from 'node:test'
@@ -31,5 +31,38 @@ for (const locale of ['nl', 'en']) {
     for (const [key, text] of Object.entries(s6)) {
       assert.doesNotMatch(text, /pdf|whatsapp/i, `${locale} s6.${key}: ${text}`)
     }
+  })
+}
+
+// Price copy: the monthly report (100 credits) is not delivered to any client, so it is not priced either.
+// The SEO page keeps its monthly report on purpose: that one is real (skills-seo-geo.*).
+const strings = (o, out = []) => {
+  for (const v of Object.values(o)) {
+    if (typeof v === 'string') out.push(v)
+    else if (v && typeof v === 'object') strings(v, out)
+  }
+  return out
+}
+
+for (const locale of ['nl', 'en', 'es']) {
+  test(`${locale}: price page does not price a monthly report and shows the corrected example month`, () => {
+    const m = load(locale)
+    for (const text of strings(m.pricing)) {
+      assert.doesNotMatch(text, /maandrapport|monthly report|informe mensual/i, `${locale} pricing: ${text}`)
+      assert.doesNotMatch(text, /1[.,]350\b/, `${locale} pricing still has the old 1,350: ${text}`)
+    }
+    assert.match(m.pricing.month.guideline, locale === 'en' ? /1,250/ : /1\.250/, `${locale} guideline should say about 1,250`)
+  })
+}
+
+for (const file of [
+  'src/lib/chatbot/knowledge/support-kb.ts',
+  'src/lib/chatbot/knowledge/concierge-kb.ts',
+  'public/llms.txt',
+  'public/llms-full.txt',
+]) {
+  test(`${file}: no monthly report in the price answers`, () => {
+    const text = readFileSync(new URL(`../../${file}`, import.meta.url), 'utf8')
+    assert.doesNotMatch(text, /maandrapport|monthly report|informe mensual/i)
   })
 }

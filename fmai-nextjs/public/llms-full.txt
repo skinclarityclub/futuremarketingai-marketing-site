@@ -151,8 +151,6 @@ Capabilities:
 - Social, web, sales and ads together
 - Custom report generation
 
-Credit cost: 100 credits per monthly report.
-
 ### SEO / GEO Analyst (Live)
 
 The SEO/GEO Analyst runs automatic SEO audits, follows your positions via Search Console, monitors Core Web Vitals and tracks how often your brand is cited by AI search engines (ChatGPT, Perplexity and Google AI Overviews). Fixes in order of priority. The SEO report arrives on WhatsApp every Friday.
@@ -216,10 +214,10 @@ A guideline for planning, not an output entitlement; the agency may spend its cr
 
 - About 20 unique pieces: 12 static posts, 4 carousels and 4 shorts made from the brand's own footage (template renders, no AI video)
 - About 40 placements: Instagram 12, Facebook 12, LinkedIn 8, TikTok 4, YouTube Shorts 4; X and Threads where they fit the brand
-- Plus a blog, a research memo, an SEO/GEO check, a monthly report and questions to Clyde
+- Plus a blog, a research memo, an SEO/GEO check and questions to Clyde
 - Shorts are planned for a brand once the first short has been rendered and approved; until then carousels take those slots
 
-Credit costs: static post 20, carousel 30, short 60, platform variant of an existing piece 2, new image 10, blog 20, research memo 50, SEO/GEO check 200, monthly report 100, a Clyde turn 1 to 17 depending on the model. During the 12 fixed months a rate can only go down.
+Credit costs: static post 20, carousel 30, short 60, platform variant of an existing piece 2, new image 10, blog 20, research memo 50, SEO/GEO check 200, a Clyde turn 1 to 17 depending on the model. During the 12 fixed months a rate can only go down.
 
 ### Not included
 
@@ -403,7 +401,7 @@ Q: Hoe werkt de goedkeuringsflow?
 A: Per taak kies je hoe zelfstandig Clyde werkt: meekijken, voorstellen, doen en melden, of helemaal zelf. Content keuren jij of je klant goed in het dashboard of in de web-app op je beginscherm. In WhatsApp meldt Clyde zich wanneer er iets op goedkeuring wacht. Afwijzen met commentaar komt in het geheugen van die klant, en Clyde gebruikt het bij het volgende verzoek.
 
 Q: Wat leveren 1.500 credits per klantmerk op?
-A: Genoeg voor een gebalanceerde maand per merk, bijvoorbeeld ~20 unieke stukken (12 posts, 4 carrousels, 4 shorts uit eigen beeldmateriaal) en ~40 plaatsingen op Instagram, Facebook, LinkedIn, TikTok en YouTube Shorts. X en Threads waar ze bij het merk passen. Plus een blog, een onderzoeksmemo, een SEO/GEO-check, een maandrapport en Clyde. Je bureau keurt zelf goed; begeleiding kan op aanvraag. Niet inbegrepen: AI-video, voice-over en advertenties. Credits bijkopen kan: 500 voor 40 EUR, 2.000 voor 160 EUR, 5.000 voor 400 EUR.
+A: Genoeg voor een gebalanceerde maand per merk, bijvoorbeeld ~20 unieke stukken (12 posts, 4 carrousels, 4 shorts uit eigen beeldmateriaal) en ~40 plaatsingen op Instagram, Facebook, LinkedIn, TikTok en YouTube Shorts. X en Threads waar ze bij het merk passen. Plus een blog, een onderzoeksmemo, een SEO/GEO-check en Clyde. Je bureau keurt zelf goed; begeleiding kan op aanvraag. Niet inbegrepen: AI-video, voice-over en advertenties. Credits bijkopen kan: 500 voor 40 EUR, 2.000 voor 160 EUR, 5.000 voor 400 EUR.
 
 Q: Kan ik FutureMarketingAI eerst uitproberen?
 A: Er is geen gratis trial. Wel is er een eerlijk strategiegesprek van 30 minuten voordat je betaalt. Als de match er niet is, zeggen we dat direct. Het aanvraagproces is vrijblijvend.

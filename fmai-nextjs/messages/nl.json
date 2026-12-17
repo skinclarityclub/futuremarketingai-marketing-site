@@ -1148,7 +1148,7 @@
     "credits": {
       "eyebrow": "Credits",
       "title": "Wat is een credit?",
-      "body1": "Een credit is de rekeneenheid voor wat Clyde doet. Een statische post kost 20 credits, een carrousel 30, een short 60 en een variant voor een ander kanaal 2. Een blog kost 20, een onderzoeksmemo 50, een maandrapport 100 en een SEO/GEO-check 200. Een vraag aan Clyde kost 1 tot 17 credits, afhankelijk van het model.",
+      "body1": "Een credit is de rekeneenheid voor wat Clyde doet. Een statische post kost 20 credits, een carrousel 30, een short 60 en een variant voor een ander kanaal 2. Een blog kost 20, een onderzoeksmemo 50 en een SEO/GEO-check 200. Een vraag aan Clyde kost 1 tot 17 credits, afhankelijk van het model.",
       "body2": "Je krijgt {creditsPerBrand} credits per klantmerk per maand, in één pot voor je hele bureau: bij {included} klantmerken {credits} credits. Inbegrepen credits vervallen aan het eind van de maand. Zijn ze op, dan doet Clyde tot de volgende maand geen acties meer die credits kosten, tenzij je bijkoopt. Er komt nooit een automatische overschrijding op je factuur, en in je {lock} vaste maanden kan een tarief alleen omlaag.",
       "packsTitle": "Een maand meer nodig? Koop credits bij.",
       "packCredits": "{credits} credits",
@@ -1253,12 +1253,12 @@
         }
       },
       "extras": {
-        "n1": "Plus per maand: 4 nieuwe beelden, een blog, een onderzoeksmemo, een SEO/GEO-check, een maandrapport en ongeveer 100 vragen aan Clyde.",
+        "n1": "Plus per maand: 4 nieuwe beelden, een blog, een onderzoeksmemo, een SEO/GEO-check en ongeveer 100 vragen aan Clyde.",
         "n2": "X en Threads waar ze bij het merk passen: elk tot 3× per week, als variant. Je kiest dat per merk bij de onboarding.",
         "n3": "Je bureau keurt elk stuk zelf goed en houdt het contact met de klant. Wil je hulp bij het nakijken, dan kan begeleiding op aanvraag."
       },
       "notIncluded": "Niet inbegrepen: AI-video, voice-over, advertenties en het beheer daarvan, DM-volume en betaalde media.",
-      "guideline": "Dit is een richtlijn, geen vaste lijst: je bureau mag de credits anders inzetten, over je merken heen. De maand hierboven gebruikt ongeveer 1.350 van de {creditsPerBrand} credits; de rest is ruimte voor correcties."
+      "guideline": "Dit is een richtlijn, geen vaste lijst: je bureau mag de credits anders inzetten, over je merken heen. De maand hierboven gebruikt ongeveer 1.250 van de {creditsPerBrand} credits; de rest is ruimte voor correcties."
     }
   },
   "alternatives": {

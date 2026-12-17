@@ -38,9 +38,9 @@ New agencies have one offer: Clyde at the introductory price. Regular plans foll
 **What 1,500 credits typically cover per brand per month** (a guideline for planning, not an output entitlement; the agency may spend credits differently):
 - About 20 unique pieces: 12 static posts, 4 carousels and 4 shorts made from the brand's own footage (no AI video)
 - About 40 placements on Instagram, Facebook, LinkedIn, TikTok and YouTube Shorts; X and Threads where they fit the brand
-- Plus a blog, a research memo, an SEO/GEO check, a monthly report and questions to Clyde
+- Plus a blog, a research memo, an SEO/GEO check and questions to Clyde
 
-**Credit costs:** static post 20, carousel 30, short 60, platform variant of an existing piece 2, new image 10, blog 20, research memo 50, SEO/GEO check 200, monthly report 100, a Clyde turn 1 to 17 depending on the model. During the 12 fixed months a rate can only go down, never up.
+**Credit costs:** static post 20, carousel 30, short 60, platform variant of an existing piece 2, new image 10, blog 20, research memo 50, SEO/GEO check 200, a Clyde turn 1 to 17 depending on the model. During the 12 fixed months a rate can only go down, never up.
 
 **Extra credits:** 500 credits EUR 40, 2,000 credits EUR 160, 5,000 credits EUR 400. There is never an automatic overage.
 
