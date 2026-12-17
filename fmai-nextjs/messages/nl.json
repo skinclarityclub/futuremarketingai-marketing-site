@@ -940,7 +940,7 @@
     },
     "hero": {
       "eyebrow": "Over FutureMarketingAI",
-      "badge": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
+      "badge": "Introductieprijs · {total} plekken · t/m 31\u00a0dec\u00a02026",
       "title": "Over FutureMarketingAI",
       "tagline": "Clyde, de AI-collega van je bureau. Gebouwd door Daley van Diest, die elke partner zelf begeleidt."
     },
@@ -1688,7 +1688,7 @@
       "button": "Vraag een gesprek aan"
     },
     "finalCta": {
-      "eyebrow": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
+      "eyebrow": "Introductieprijs · {total} plekken · t/m 31\u00a0dec\u00a02026",
       "title": "Liever direct naar de aanmelding?",
       "description": "Geen vragen, maar wel klaar voor een gesprek over partnership? Sla het bericht over en ga direct naar de aanmelding.",
       "button": "Vraag een gesprek aan"
@@ -4486,7 +4486,7 @@
       "body": "We hebben je een bevestigingsmail gestuurd. Klik op de link in die mail en je volledige actieplan komt direct binnen."
     },
     "finalCta": {
-      "eyebrow": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
+      "eyebrow": "Introductieprijs · {total} plekken · t/m 31\u00a0dec\u00a02026",
       "title": "Liever direct praten?",
       "description": "Vraag een gesprek van 30 minuten met Daley aan. Heb je alleen een vraag over de scan? <contact>Neem contact op</contact>.",
       "button": "Vraag een gesprek aan"
@@ -4594,7 +4594,7 @@
     "promptHero": {
       "intro": "Vraag Clyde bijvoorbeeld:"
     },
-    "scarcityBadge": "Introductieprijs · maximaal {total} plekken · tot en met 31 december 2026",
+    "scarcityBadge": "Introductieprijs · {total} plekken · t/m 31\u00a0dec\u00a02026",
     "kennisbank": {
       "title": "Verder lezen in de kennisbank",
       "intro": "Gidsen die dieper ingaan op het werk achter deze vaardigheid, met bronnen erbij."
