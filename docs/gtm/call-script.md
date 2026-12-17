@@ -140,7 +140,7 @@ Gebruik hun eigen woorden terug:
 
 ### Vaardigheid 3: Reporting (als relevant)
 
-> Elke klant krijgt automatisch een weekrapport, in de app. In jullie huisstijl, met de metrics die er toe doen.
+> Per klant maakt Clyde automatisch een weekrapport in de app, uit de echte cijfers, met de metrics die er toe doen.
 >
 > [Laat screen share zien]
 >
