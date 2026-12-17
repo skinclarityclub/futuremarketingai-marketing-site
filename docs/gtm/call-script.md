@@ -32,7 +32,7 @@ source: Phase 05 GTM Research
 
 > Hoi [naam], bedankt dat je de tijd neemt. Fijn dat we even kunnen spreken.
 >
-> Ik stel voor dat we het zo aanpakken: eerst wil ik graag horen hoe jullie werken en waar jullie tegenaan lopen. Dan laat ik zien wat de AI Marketing Medewerker doet, en dan kijken we samen of het past. Klinkt dat goed?
+> Ik stel voor dat we het zo aanpakken: eerst wil ik graag horen hoe jullie werken en waar jullie tegenaan lopen. Dan laat ik zien wat Clyde doet, en dan kijken we samen of het past. Klinkt dat goed?
 
 ### Notes (EN)
 
@@ -69,9 +69,9 @@ Noteer welke pijnpunten ze noemen. Dit bepaalt welke vaardigheden je in de demo 
 | "Te weinig content" / "content kost te veel tijd" | Content Creator         |
 | "Social media bijhouden is een ramp"              | Social Media Manager    |
 | "Reporting kost ons halve dagen"                  | Reporting               |
-| "Leads kwalificeren gaat niet snel genoeg"        | Lead Qualifier          |
-| "We willen meer kanalen maar geen mensen"         | Ad Creator              |
-| "Klanten bellen op elk moment"                    | Voice Agent             |
+| "Leads kwalificeren gaat niet snel genoeg"        | Van post naar aanvraag  |
+| "We willen meer kanalen maar geen mensen"         | Social Media Manager    |
+| "Klanten bellen op elk moment"                    | Niet aanbieden: Voice Agent staat op binnenkort |
 
 ### Notes (EN)
 
@@ -100,7 +100,7 @@ Noteer welke pijnpunten ze noemen. Dit bepaalt welke vaardigheden je in de demo 
 
 Gebruik hun eigen woorden terug:
 
-> Je zei net dat [hun exacte woorden]. Dat hoor ik bij veel bureaus. Het gekke is: de meeste bureaus gebruiken wel AI-tools, maar halen er misschien 5% van de waarde uit. Het verschil is dat tools je helpen werken -- een AI medewerker werkt voor je.
+> Je zei net dat [hun exacte woorden]. Dat hoor ik bij veel bureaus. Het gekke is: de meeste bureaus gebruiken wel AI-tools. Het verschil is dat een tool je helpt werken, terwijl Clyde het werk per klant doet en jij goedkeurt.
 
 ### Notes (EN)
 
@@ -116,25 +116,25 @@ Gebruik hun eigen woorden terug:
 
 ### Introductie (NL)
 
-> Laat me je laten zien hoe de AI Marketing Medewerker dit oplost. Ik ga me focussen op de vaardigheden die voor jullie het meest relevant zijn.
+> Laat me je laten zien hoe Clyde dit oplost. Ik ga me focussen op de vaardigheden die voor jullie het meest relevant zijn.
 
 ### Vaardigheid 1: Content Creator (als relevant)
 
-> Dit is hoe de AI content maakt in jullie brand voice. Je geeft een briefing, en de AI produceert content die klinkt alsof jullie team het heeft geschreven.
+> Dit is hoe Clyde per klant content schrijft in de merkstem van die klant. Alles komt als concept bij jou binnen en niets gaat live zonder jouw akkoord.
 >
 > [Laat screen share zien]
 >
-> Het verschil met ChatGPT: de AI kent jullie merk, jullie tone-of-voice, en jullie klantdata. Dit is geen generieke output.
+> Het verschil met ChatGPT: Clyde bewaart per klant de merkstem, de strategie en de agenda in een eigen geheugen. Dit is geen generieke output.
 
 **Pauze:** "Is dit herkenbaar? Zou dit jullie helpen?"
 
 ### Vaardigheid 2: Social Media Manager (als relevant)
 
-> Posts worden automatisch gepland en geplaatst op alle kanalen van jullie klanten. Geen handmatig inplannen meer.
+> Wat jij goedkeurt, plant Clyde in op het juiste moment, op de kanalen van de klant. Niets gaat live zonder jouw akkoord.
 >
 > [Laat screen share zien]
 >
-> De AI past de boodschap aan per kanaal -- LinkedIn krijgt een andere versie dan Instagram.
+> Clyde maakt per kanaal een variant -- LinkedIn krijgt een andere versie dan Instagram.
 
 **Pauze:** "Hoeveel tijd zouden jullie hiermee besparen per week?"
 
@@ -144,15 +144,15 @@ Gebruik hun eigen woorden terug:
 >
 > [Laat screen share zien]
 >
-> Geen spreadsheets meer openen, geen data bij elkaar zoeken. De AI doet het en stuurt het door.
+> Clyde zet de week van elke klant op een rij, en je klant leest het in zijn portaal. Geen data meer bij elkaar zoeken.
 
-**Pauze:** "Jullie noemden dat reporting [X uur per week] kost. Dit brengt dat terug naar minuten."
+**Pauze:** "Jullie noemden dat reporting [X uur per week] kost. Dit werk neemt Clyde over; hoeveel tijd dat scheelt, meten we samen in de onboarding."
 
 ### Andere vaardigheden (indien nodig)
 
-- **Lead Qualifier:** "Leads worden automatisch gescoord en gekwalificeerd voordat ze bij jullie team komen."
-- **Ad Creator:** "Advertenties worden gegenereerd en geoptimaliseerd op basis van jullie klantdata."
-- **Voice Agent:** "Inkomende vragen worden 24/7 beantwoord in de stijl van jullie merk."
+- **Van post naar aanvraag:** "Zet iemand een trefwoord onder een post of in een DM, dan stuurt Clyde meteen een DM met de link die erbij hoort. Het vervolg keur jij goed."
+- **Advertenties:** zitten niet in het aanbod. Vraagt iemand ernaar, bespreek het dan in het gesprek en beloof niets.
+- **Voice Agent:** staat op binnenkort. Niet als beschikbaar noemen.
 
 ### Notes (EN)
 
@@ -170,20 +170,21 @@ Gebruik hun eigen woorden terug:
 
 ### Script (NL)
 
-> [Naam], op basis van wat je me vertelde, denk ik dat de AI Marketing Medewerker jullie echt kan helpen met [specifiek pijnpunt]. Laat me je vertellen hoe we dit aanpakken.
+> [Naam], op basis van wat je me vertelde, denk ik dat Clyde jullie echt kan helpen met [specifiek pijnpunt]. Laat me je vertellen hoe we dit aanpakken.
 >
-> We openen nu 10 plekken voor oprichtersleden. Bureaus die als eerste instappen en mee helpen het product te vormen.
+> We hebben 3 plekken voor de introductieprijs. Bureaus die als eerste instappen en mee helpen het product te vormen.
 >
 > **Wat je krijgt:**
 >
-> - Alle 6 vaardigheden: content, social media, ads, leads, voice en reporting
-> - EUR 997 per maand, alle vaardigheden inbegrepen
-> - Normaal wordt dat EUR 1.997. Als founding member ligt jouw prijs levenslang vast
-> - Directe toegang tot mij via WhatsApp of Slack
-> - Maandelijkse strategie-call
-> - Prioriteit bij nieuwe features -- jullie feedback bepaalt wat we bouwen
+> - Het hele product voor elk klantmerk: strategie, content, goedkeuring, publicatie en rapportage. Advertenties, AI-video en voice-over zitten er niet in
+> - EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra klantmerk tot 15
+> - 1.500 credits per klantmerk per maand, in een pot voor je bureau
+> - EUR 0 onboarding: vier weken, ongeveer tien uur van jouw tijd in de eerste maand
+> - Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond EUR 2.400-2.500 per maand voor 5 klantmerken. Jouw prijs staat 12 betaalde maanden vast, daarna betaal je 30% minder dan de reguliere prijs, zolang je klant blijft
+> - Een directe WhatsApp-lijn met mij
+> - Jullie feedback bepaalt wat we daarna bouwen
 >
-> Om het in perspectief te zetten: je betaalt minder dan een derde van een junior marketeer. En deze medewerker werkt 24/7, wordt niet ziek, en schaalt mee.
+> Om het in perspectief te zetten: dat is ongeveer EUR 259 per klantmerk per maand, met strategie, content, goedkeuring, publicatie en rapportage.
 
 ### Stilte
 
@@ -192,8 +193,8 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 ### Notes (EN)
 
 - State the price once, clearly, then stop
-- The EUR 1,997 anchor makes EUR 997 feel like a deal
-- "Less than a third of a junior marketer" is the most powerful frame
+- Say the regular price as an expectation (about EUR 2,400-2,500 for 5 brands), never as a fixed price
+- The per-brand frame (about EUR 259) is the one the site uses; do not compare with a junior salary, we cannot prove that number
 - Do not apologize for the price or offer discounts
 - Wait for their reaction before continuing
 
@@ -203,33 +204,33 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 **Doel:** Bezwaren adresseren zonder druk. Refereer aan [[outreach-templates]] voor volledige bezwaar-antwoorden.
 
-### Bezwaar 1: "EUR 997/mo is veel"
+### Bezwaar 1: "EUR 1.297 per maand is veel"
 
-> Begrijpelijk. Maar vergelijk het even: een junior marketeer kost EUR 3.000-5.000 per maand, werkt 40 uur, heeft vakantie, wordt ziek. Dit is een derde daarvan, werkt 24/7, en de prijs stijgt nooit zolang je lid bent.
+> Begrijpelijk. Reken het even per klantmerk: dat is ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en rapportage. En je prijs staat 12 betaalde maanden vast.
 
 ### Bezwaar 2: "AI kwaliteit is niet goed genoeg"
 
-> Terecht dat je dat vraagt. Laat me het je laten zien met jullie eigen klantdata. We kunnen een pilot van 2 weken doen waarbij je de output zelf beoordeelt. Wat je ook gaat zien: de AI is getraind op jouw merk -- het is geen generiek ChatGPT.
+> Terecht dat je dat vraagt. Niets gaat live zonder jouw akkoord, dus je beoordeelt elk stuk zelf. In de onboarding leest Clyde per klant het merk en stemmen we de merkstem samen af tot hij klopt.
 
 ### Bezwaar 3: "Ik heb geen tijd om iets nieuws te leren"
 
-> Dat snap ik -- en dat is precies het probleem dat we oplossen. Founding members krijgen white-glove onboarding: wij configureren alles. Jij hoeft niks te leren. Na setup kost het je 15 minuten per maand voor een feedback call.
+> Dat snap ik -- en dat is precies het probleem dat we oplossen. Ik zet de start van vier weken met je op en er zijn geen kosten voor de onboarding. Het vraagt ongeveer tien uur van jouw tijd in de eerste maand; Clyde leest per klant het merk en zet pijlers en templates op.
 
 ### Bezwaar 4: "Wat als ik stop?"
 
-> De minimale looptijd is 6 maanden -- genoeg om echt waarde te ervaren. Daarna maandelijks opzegbaar met 30 dagen opzegtermijn. Al je data blijft van jou. Geen lock-in, geen verrassingen.
+> Je zegt per maand op, vóór de volgende periode, zonder boete. Wat Clyde over jouw klanten weet, is van jou: na opzegging krijg je binnen 30 dagen een export. Let op: stop of pauzeer je, dan vervalt de prijsbescherming.
 
 ### Bezwaar 5: "Ik wil eerst resultaten zien"
 
-> Helemaal fair. We werken nu met onze eerste klant en de resultaten zijn veelbelovend. Maar eerlijk: daarom zoeken we founding members. Jullie krijgen de laagste prijs ooit in ruil voor het feit dat jullie mee helpen vormen. Na 30 dagen evalueren we samen -- niet tevreden? Dan praten we.
+> Helemaal fair. SkinClarity Club is onze eerste klant; wat daarvan openbaar is, staat in de case op de site, en alleen dat noem je. Eerlijk: daarom zijn er maar 3 plekken voor de introductieprijs. Je zegt per maand op.
 
 ### Bezwaar 6: "Kan ik het intern bespreken?"
 
-> Natuurlijk. Wanneer kan ik je terugbellen? De plekken gaan snel, dus ik wil je niet laten missen. Zal ik alvast de details sturen zodat je collega het ook kan bekijken?
+> Natuurlijk. Wanneer kan ik je terugbellen? Er zijn 3 plekken voor de introductieprijs. Zal ik alvast de details sturen zodat je collega het ook kan bekijken?
 
 ### Bezwaar 7: "Ik wil een pilot"
 
-> Founding members krijgen 30 dagen om waarde te ervaren. Dat is in feite jullie pilot. Niet tevreden na 30 dagen? Dan praten we over hoe we het aanpassen of of het past.
+> Er is geen proefperiode: de introductieprijs is zelf de openingsdeal. We beginnen met een gesprek van 30 minuten. Past het, dan volgen vier weken onboarding, en je zegt per maand op.
 
 ### Notes (EN)
 
@@ -246,7 +247,7 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 ### Scenario A: Positief signaal
 
-> Fijn om te horen, [naam]. Zal ik de overeenkomst opsturen? Je kunt binnen de eerste 30 dagen evalueren of het past. Ik stuur hem vandaag nog en dan kunnen we volgende week starten met de onboarding.
+> Fijn om te horen, [naam]. Zal ik de overeenkomst opsturen? Ik stuur hem vandaag nog; past het, dan starten we met de onboarding van vier weken.
 
 Referentie: Stuur [[founding-member-agreement]] via email.
 
