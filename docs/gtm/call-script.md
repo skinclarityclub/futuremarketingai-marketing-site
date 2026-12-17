@@ -251,7 +251,7 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 
 > Fijn om te horen, [naam]. Zal ik je de overeenkomst laten toekomen zodra die klaar is? Dat gebeurt pas na een juridische review. Past het, dan starten we met de onboarding van vier weken.
 
-Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de site, met open juridische punten). Niet versturen pas nadat Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is.
+Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de site, met open juridische punten). Versturen mag pas als Daley de definitieve tekst zelf heeft gelezen en de juridische review klaar is; eerder niet.
 
 ### Scenario B: Twijfelend
 
@@ -263,7 +263,7 @@ Referentie: [[founding-member-agreement]] is een concept (bijgewerkt naar de sit
 
 ### Notes (EN)
 
-- Always end with a clear next step (agreement only after Daley's reading and the legal review, schedule follow-up, or close out gracefully)
+- Always end with a clear next step (the agreement only once Daley has read the final text and the legal review is done; or schedule follow-up; or close out gracefully)
 - Never end a call without knowing what happens next
 - If positive: send the agreement only after Daley has read the final text and the legal review is done
 - If hesitant: set a specific callback date (not "sometime next week")
