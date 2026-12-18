@@ -44,9 +44,10 @@ export const LINKEDIN_DALEY_URL = 'https://www.linkedin.com/in/daley-van-diest' 
 export const KVK_URL: string | null = null
 
 // YouTube + Instagram — null unless Daley already maintains an active channel/profile.
+// Instagram @future.marketingai is public and posts regularly (fma_social_accounts key fmai-ig-main, checked 2026-12-18).
 // Empty profiles hurt E-E-A-T (same logic as Twitter per DECISIONS Q5).
 export const YOUTUBE_URL: string | null = null
-export const INSTAGRAM_URL: string | null = null
+export const INSTAGRAM_URL: string | null = 'https://www.instagram.com/future.marketingai/'
 
 // Topical authority (knowsAbout) — expand from 4 to 10 per research doc sec 2
 export const ORG_KNOWS_ABOUT = [
