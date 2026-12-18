@@ -377,7 +377,7 @@ Type: FAQPage
 URL: https://future-marketing.ai
 
 Q: Wat kost FutureMarketingAI?
-A: Clyde kost met de introductieprijs 1.297 EUR per maand excl. btw, met 5 klantmerken inbegrepen. Elk extra klantmerk kost 199 EUR per maand, tot 15 merken. Je krijgt 1.500 credits per klantmerk per maand, in één pot voor je bureau. De onboarding kost 0 EUR en de prijs staat 12 betaalde maanden vast. Er zijn 3 plekken tegen de introductieprijs. Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond de 2.400-2.500 EUR per maand voor 5 klantmerken. Na de 12 vaste maanden betaal je 30% minder dan de reguliere prijs, zolang je klant blijft.
+A: Clyde kost met de introductieprijs 1.297 EUR per maand excl. btw, met 5 klantmerken inbegrepen. Elk extra klantmerk kost 199 EUR per maand, tot 15 merken. Je krijgt 1.500 credits per klantmerk per maand, in één pot voor je bureau. De onboarding kost 0 EUR en de prijs staat 12 betaalde maanden vast. Er zijn 3 plekken tegen de introductieprijs. Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond de 2.400-2.500 EUR per maand voor 5 klantmerken. Na de 12 vaste maanden betaal je 30% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.
 
 Q: Kan ik stoppen wanneer ik wil?
 A: Ja. Clyde is maandelijks opzegbaar, vóór de volgende periode. Het is geen eenmalige betaling maar een maandelijks abonnement, met een prijs die 12 betaalde maanden vaststaat.
