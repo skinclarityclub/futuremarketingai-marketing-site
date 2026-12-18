@@ -270,7 +270,7 @@
         "founding": {
           "period": "Q1 2026",
           "title": "Primeras plazas abiertas",
-          "body": "Anunciadas las primeras 10 plazas. SKC es nuestro primer cliente. Precio por workspace definido.",
+          "body": "Anunciadas las primeras 3 plazas. SKC es nuestro primer cliente. Precio por workspace definido.",
           "current": true
         },
         "scale": {
@@ -388,7 +388,7 @@
       "definition": "Un espacio de trabajo es una marca cliente.",
       "whyTitle": "¿Por qué solo {spots} plazas?",
       "why": "Daley prepara personalmente cada arranque, durante cuatro semanas, y así escucha de primera mano lo que necesitan las primeras agencias. Eso decide lo que se construye después. Funciona con {spots} agencias, no con cien.",
-      "after": "Cuando las {spots} plazas estén ocupadas, termina el precio de introducción. Como una de las primeras {spots} agencias mantienes €{price} al mes por {included} marcas cliente durante {lock} meses pagados. Después pagas un {loyalty}% menos que el precio regular mientras sigas siendo cliente.",
+      "after": "Cuando las {spots} plazas estén ocupadas, termina el precio de introducción. Como una de las primeras {spots} agencias mantienes €{price} al mes por {included} marcas cliente durante {lock} meses pagados. Después pagas un {loyalty}% menos que el precio regular mientras la suscripción continúe sin interrupción.",
       "cta": "Solicita una llamada"
     },
     "included": {
@@ -444,7 +444,7 @@
         "credits": "{credits} créditos al mes en la bolsa de tu agencia.",
         "minimum": "El precio base cubre hasta {included} marcas cliente."
       },
-      "regular": "Los planes regulares llegan después de las tres primeras agencias, a partir de tres meses medidos. Esperamos unos €{regularMin}-{regularMax} al mes por {regularBrands} marcas cliente. Con el precio de introducción pagas €{price}, fijo durante {lock} meses pagados, y después un {loyalty}% menos que el precio regular mientras sigas siendo cliente."
+      "regular": "Los planes regulares llegan después de las tres primeras agencias, a partir de tres meses medidos. Esperamos unos €{regularMin}-{regularMax} al mes por {regularBrands} marcas cliente. Con el precio de introducción pagas €{price}, fijo durante {lock} meses pagados, y después un {loyalty}% menos que el precio regular mientras la suscripción continúe sin interrupción."
     },
     "credits": {
       "eyebrow": "Créditos",
@@ -489,7 +489,7 @@
         },
         "q8": {
           "question": "¿Qué pasa cuando las {spots} plazas estén llenas?",
-          "answer": "Entonces termina el precio de introducción. Después llegan los planes regulares, a partir de tres meses medidos. Esperamos unos €{regularMin}-{regularMax} al mes por {regularBrands} marcas cliente. Si tienes el precio de introducción, mantienes €{price} por {included} marcas cliente durante {lock} meses pagados, y después un {loyalty}% de descuento sobre el precio regular mientras sigas siendo cliente."
+          "answer": "Entonces termina el precio de introducción. Después llegan los planes regulares, a partir de tres meses medidos. Esperamos unos €{regularMin}-{regularMax} al mes por {regularBrands} marcas cliente. Si tienes el precio de introducción, mantienes €{price} por {included} marcas cliente durante {lock} meses pagados, y después un {loyalty}% de descuento sobre el precio regular mientras la suscripción continúe sin interrupción."
         },
         "q9": {
           "question": "¿Puedo crecer por encima de {included} marcas cliente?",
@@ -1897,7 +1897,7 @@
   "apply": {
     "meta": {
       "title": "Solicita una llamada con Daley | FutureMarketingAI",
-      "description": "Solicita una conversación sobre FutureMarketingAI. Alianza con Clyde para agencias de marketing. Máx. 10 agencias nuevas al año."
+      "description": "Solicita una conversación sobre FutureMarketingAI. Alianza con Clyde para agencias de marketing. Tres plazas con el precio de introducción."
     },
     "hero": {
       "eyebrow": "Solicitud",

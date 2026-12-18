@@ -969,7 +969,7 @@
         "founding": {
           "period": "Q1 2026",
           "title": "First spots open",
-          "body": "The first 10 spots announced. SKC is our first client. Pricing per workspace worked out.",
+          "body": "The first 3 spots announced. SKC is our first client. Pricing per workspace worked out.",
           "current": true
         },
         "scale": {
@@ -1087,7 +1087,7 @@
       "definition": "A workspace is one client brand.",
       "whyTitle": "Why only {spots} spots?",
       "why": "Daley personally sets up every start, for four weeks, and so hears first-hand what the first agencies need. That decides what gets built next. It works with {spots} agencies, not with a hundred.",
-      "after": "Once the {spots} spots are taken, the introductory price ends. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as you stay a client.",
+      "after": "Once the {spots} spots are taken, the introductory price ends. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
       "cta": "Request a call"
     },
     "included": {
@@ -1143,7 +1143,7 @@
         "credits": "{credits} credits per month in your agency's pool.",
         "minimum": "The base price covers up to {included} client brands."
       },
-      "regular": "Regular plans follow after the first three agencies, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. At the introductory price you pay €{price}, fixed for {lock} paid months, and after that {loyalty}% below the regular price for as long as you stay a client."
+      "regular": "Regular plans follow after the first three agencies, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. At the introductory price you pay €{price}, fixed for {lock} paid months, and after that {loyalty}% below the regular price for as long as the subscription runs without interruption."
     },
     "credits": {
       "eyebrow": "Credits",
@@ -1188,7 +1188,7 @@
         },
         "q8": {
           "question": "What happens when the {spots} spots are full?",
-          "answer": "Then the introductory price ends. Regular plans follow after that, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. If you have the introductory price, you keep €{price} for {included} client brands for {lock} paid months, and after that {loyalty}% off the regular price for as long as you stay a client."
+          "answer": "Then the introductory price ends. Regular plans follow after that, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. If you have the introductory price, you keep €{price} for {included} client brands for {lock} paid months, and after that {loyalty}% off the regular price for as long as the subscription runs without interruption."
         },
         "q9": {
           "question": "Can I grow beyond {included} client brands?",
