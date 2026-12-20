@@ -87,7 +87,7 @@ test.describe('Home hero 3 (/nl)', () => {
 test.describe('Home hero on /en is the same as /nl', () => {
   test('hero 3, one h1, the page title, speakable targets and no old hero', async ({ page }) => {
     await page.goto('/en')
-    await expect(page).toHaveTitle("FutureMarketingAI: Clyde, your agency's AI colleague")
+    await expect(page).toHaveTitle("AI for Marketing Agencies Managing 5–15 Brands | Clyde")
     await expect(page.locator('h1')).toHaveCount(1)
     await expect(page.locator('#hero[data-b]')).toHaveCount(1)
     await expect(page.locator('section[aria-label="Hero"]')).toHaveCount(0)
