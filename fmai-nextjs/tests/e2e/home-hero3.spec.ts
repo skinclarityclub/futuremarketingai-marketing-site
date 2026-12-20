@@ -8,7 +8,7 @@ import { test, expect } from '@playwright/test'
 test.describe('Home hero 3 (/nl)', () => {
   test('one h1, the page title, CTAs and speakable targets', async ({ page }) => {
     await page.goto('/nl')
-    await expect(page).toHaveTitle('Clyde, de AI-collega voor marketingbureaus')
+    await expect(page).toHaveTitle('AI voor marketingbureaus met 5 tot 15 klantmerken | Clyde')
     await expect(page.locator('h1')).toHaveCount(1)
     await expect(page.locator('#hero h1')).toHaveText('Meer klanten per teamlid.')
     await expect(page.locator('#hero .ctas a').first()).toHaveAttribute('href', '/nl/apply')
