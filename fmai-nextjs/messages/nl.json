@@ -678,7 +678,7 @@
       "price": "<b>€1.297</b> per maand, excl. btw",
       "sub": "Clyde kost €1.297 per maand excl. btw, met vijf klantmerken inbegrepen en €199 per extra klantmerk, tot 15. Per merk krijg je 1.500 credits per maand. Dat is de introductieprijs voor de eerste drie bureaus, tot en met 31 januari 2027: de onboarding kost €0 en de prijs staat 12 betaalde maanden vast.",
       "title": "€1.297 per maand voor vijf klantmerken.",
-      "regular": "De introductieprijs geldt tot en met 31 januari 2027, of tot de drie plekken bezet zijn."
+      "regular": "De introductieprijs geldt voor de eerste drie bureaus, bij een start tot en met 31 januari 2027."
     },
     "vragen": {
       "answers": {
@@ -1050,7 +1050,7 @@
       "eyebrow": "Capaciteit",
       "title": "Capaciteit en transparantie",
       "body": "Drie plekken. Dit is geen marketing-truc, het is de realiteit van high-touch onboarding. Ik zet elk nieuw bureau persoonlijk op in 4 weken, en daar zit een bovengrens aan hoeveel bureaus ik tegelijk kan verwelkomen.",
-      "reasoning": "Ik kies kwaliteit boven volume. Liever {total} bureaus waar Clyde echt meerwaarde levert dan 200 waar ik niet genoeg aandacht aan kan geven. De introductieprijs geldt tot en met 31 januari 2027, of tot de {total} plekken bezet zijn. Daarna volgen reguliere pakketten."
+      "reasoning": "Ik kies kwaliteit boven volume. Liever {total} bureaus waar Clyde echt meerwaarde levert dan 200 waar ik niet genoeg aandacht aan kan geven. De introductieprijs geldt voor de eerste {total} bureaus, bij een start tot en met 31 januari 2027. Daarna volgen reguliere pakketten."
     },
     "founder": {
       "eyebrow": "Founder",
@@ -1087,7 +1087,7 @@
       "definition": "Een werkruimte is één klantmerk.",
       "whyTitle": "Waarom maar {spots} plekken?",
       "why": "Daley zet elke start zelf op, vier weken lang, en hoort zo rechtstreeks wat de eerste bureaus nodig hebben. Dat bepaalt wat er daarna gebouwd wordt. Dat werkt met {spots} bureaus, niet met honderd.",
-      "after": "De introductieprijs geldt tot en met 31 januari 2027, of tot de {spots} plekken bezet zijn. Als een van de eerste {spots} bureaus houd je €{price} per maand voor {included} klantmerken {lock} betaalde maanden vast. Daarna betaal je {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.",
+      "after": "De introductieprijs geldt voor de eerste {spots} bureaus, bij een start tot en met 31 januari 2027. Als een van de eerste {spots} bureaus houd je €{price} per maand voor {included} klantmerken {lock} betaalde maanden vast. Daarna betaal je {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.",
       "cta": "Vraag een gesprek aan"
     },
     "included": {
@@ -4560,7 +4560,7 @@
   },
   "founding": {
     "counter": {
-      "badge": "Introductieprijs: {taken} van {total} plekken bezet",
+      "badge": "Voor de eerste drie bureaus, bij een start tot en met 31\u00a0januari 2027.",
       "cohortStart": "Eerste bureaus starten {date}"
     }
   },

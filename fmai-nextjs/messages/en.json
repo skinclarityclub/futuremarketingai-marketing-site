@@ -678,7 +678,7 @@
       "price": "<b>€1,297</b> per month, excl. VAT",
       "sub": "Clyde costs €1,297 per month excl. VAT, with five client brands included and €199 per extra client brand, up to 15. Per brand you get 1,500 credits per month. That is the introductory price for the first three agencies, through 31 January 2027: onboarding costs €0 and the price is fixed for 12 paid months.",
       "title": "€1,297 per month for five client brands.",
-      "regular": "The introductory price is valid up to and including 31 January 2027, or until the three spots are taken."
+      "regular": "The introductory price is for the first three agencies, with a start no later than 31 January 2027."
     },
     "vragen": {
       "answers": {
@@ -1050,7 +1050,7 @@
       "eyebrow": "Capacity",
       "title": "Capacity and transparency",
       "body": "Three spots. This is not a marketing trick, it is the reality of high-touch onboarding. Daley personally sets up every new client in 4 weeks, and there is an upper bound to how many agencies we can welcome at the same time.",
-      "reasoning": "We choose quality over volume. Better {total} agencies where Clyde truly adds value than 200 where we cannot give enough attention. The introductory price is valid up to and including 31 January 2027, or until the {total} spots are taken. Regular plans follow after that."
+      "reasoning": "We choose quality over volume. Better {total} agencies where Clyde truly adds value than 200 where we cannot give enough attention. The introductory price is for the first {total} agencies, with a start no later than 31 January 2027. Regular plans follow after that."
     },
     "founder": {
       "eyebrow": "Founder",
@@ -1087,7 +1087,7 @@
       "definition": "A workspace is one client brand.",
       "whyTitle": "Why only {spots} spots?",
       "why": "Daley personally sets up every start, for four weeks, and so hears first-hand what the first agencies need. That decides what gets built next. It works with {spots} agencies, not with a hundred.",
-      "after": "The introductory price is valid up to and including 31 January 2027, or until the {spots} spots are taken. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
+      "after": "The introductory price is for the first {spots} agencies, with a start no later than 31 January 2027. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
       "cta": "Request a call"
     },
     "included": {
@@ -4560,7 +4560,7 @@
   },
   "founding": {
     "counter": {
-      "badge": "Introductory price: {taken} of {total} spots taken",
+      "badge": "For the first three agencies, with a start no later than 31\u00a0January 2027.",
       "cohortStart": "First agencies start {date}"
     }
   },

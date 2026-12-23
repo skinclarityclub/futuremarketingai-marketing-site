@@ -1,16 +1,11 @@
 import { getLocale, getTranslations } from 'next-intl/server'
-import {
-  FOUNDING_SPOTS_TOTAL,
-  FOUNDING_SPOTS_TAKEN,
-  FOUNDING_COHORT_START,
-} from '@/lib/constants'
+import { FOUNDING_COHORT_START } from '@/lib/constants'
 
 /**
  * FoundingCounter
  *
- * WHY: shows the signed spots against the cohort size ("0 van 3 plekken bezet") and,
- * while it is still ahead, the cohort start. Only signed Founding A1.4 agencies count;
- * legacy, demo and internal orgs never do (plan A1.4 §8, Daley 9 Nov 2026).
+ * WHY: says who the introductory price is for and, while it is still ahead, the
+ * cohort start. It never says how many spots are taken or free (Daley 23 Dec 2026).
  *
  * Locale-aware date formatting via Intl.DateTimeFormat.
  *
@@ -66,10 +61,7 @@ export async function FoundingCounter({
       className={`inline-flex flex-col items-center gap-1 rounded-xl border px-4 py-3 text-center ${accentClasses} ${className}`.trim()}
     >
       <span className="text-sm font-semibold">
-        {t('badge', {
-          taken: FOUNDING_SPOTS_TAKEN,
-          total: FOUNDING_SPOTS_TOTAL,
-        })}
+        {t('badge')}
       </span>
       {cohortStartsInFuture && (
         <span className="text-xs text-text-muted">
