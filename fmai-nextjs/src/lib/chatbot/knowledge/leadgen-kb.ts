@@ -29,6 +29,7 @@ export const LEADGEN_TOPICS: TopicDefinition[] = [
 - Bureaus die meer klanten willen bedienen met het team dat ze hebben
 
 **Werkt NIET goed voor:**
+- Bureaus met een jaaromzet onder €300K: het budget past niet, en we willen je groei niet in de weg staan
 - Solo freelancers met 1 enkel merk: de investering weegt niet op tegen de schaal
 - Teams die elke post volledig zelf willen herschrijven (Clyde maakt, jij keurt goed; als je alles herschrijft is er geen winst)
 - Bedrijven met workflows die compleet afwijken van digitale marketing (bijvoorbeeld alleen offline events)

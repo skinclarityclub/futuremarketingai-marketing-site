@@ -63,7 +63,7 @@ const COPY: Record<CardLocale, CardCopy> = {
     bookingTitle: 'Plan een gesprek',
     bookingSubtitle: 'Samen kijken of het past',
     trustPersonal: 'Persoonlijk gesprek',
-    trustResponse: 'Reactie binnen 48 uur',
+    trustResponse: 'Reactie binnen 3 werkdagen',
     trustNoStrings: 'Geen verplichtingen',
   },
   en: {
@@ -84,7 +84,7 @@ const COPY: Record<CardLocale, CardCopy> = {
     bookingTitle: 'Book a call',
     bookingSubtitle: "Let's see if it's a fit",
     trustPersonal: 'Personal conversation',
-    trustResponse: 'Reply within 48 hours',
+    trustResponse: 'Reply within 3 business days',
     trustNoStrings: 'No obligations',
   },
   es: {
@@ -105,7 +105,7 @@ const COPY: Record<CardLocale, CardCopy> = {
     bookingTitle: 'Agenda una llamada',
     bookingSubtitle: 'Veamos si encaja',
     trustPersonal: 'Conversación personal',
-    trustResponse: 'Respuesta en 48 horas',
+    trustResponse: 'Respuesta en 3 días laborables',
     trustNoStrings: 'Sin compromisos',
   },
 }
