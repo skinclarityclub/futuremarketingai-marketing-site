@@ -851,7 +851,7 @@
           "label": "Week 3",
           "title": "Tuning the brand voice",
           "delivers": "<b>4 hours</b>: you review the first batch.",
-          "clyde": "Adjusts the voice until it fits, up to three rounds per brand.",
+          "clyde": "Adjusts the voice until it fits, with up to three sample texts at the start.",
           "done": "The brand voice is set and approvals are running."
         },
         "w4": {
@@ -867,7 +867,7 @@
     },
     "supply": {
       "title": "What you provide per client.",
-      "sub": "Four things per client brand. Clyde reads the rest himself from your client's site and channels.",
+      "sub": "Four things per client brand. Clyde gets the rest from your client's site. What he does not find there, you fill in yourself.",
       "items": {
         "site": {
           "title": "Your client's website",
@@ -1874,7 +1874,7 @@
         },
         "howLong": {
           "q": "How long until Clyde knows a client?",
-          "a": "The basis is in place after the brand scan in week 1. In week 3 you tune the brand voice together, up to three rounds per brand. The nuance comes in the first month, with your corrections."
+          "a": "The basis is in place after the brand scan in week 1. In week 3 you tune the brand voice together, with up to three sample texts. After that you can adjust it at any time. The nuance comes in the first month, with your corrections."
         },
         "kept": {
           "q": "How long does Clyde keep the memory?",
@@ -2500,8 +2500,8 @@
       }
     },
     "clyde": {
-      "title": "Su propio Clyde, que solo lee.",
-      "sub": "Tu cliente también recibe a Clyde, en su portal y en WhatsApp, para preguntas sobre su propio marketing. Ese Clyde lee y explica, pero no programa, no cambia y no publica nada.",
+      "title": "Su propio Clyde, que no programa ni publica nada.",
+      "sub": "Tu cliente también recibe a Clyde, en su portal y en WhatsApp, para preguntas sobre su propio marketing. Si usas white-label, solo en el portal. Ese Clyde explica, y no programa ni publica nada. Una solicitud para cambiar algo te llega a ti, y tú decides.",
       "note": "Esta tarjeta está en la página de estrategia de tu cliente, si esa página está activada para él. Además, le pregunta a Clyde desde la barra superior de su portal, o en el móvil desde Clyde en la barra de abajo. Lo que tú haces con Clyde, y lo que él te propone, lo lees en la página sobre trabajar con Clyde.",
       "scene": {
         "label": "Tarjeta recreada Pregunta a Clyde en el portal, con tres preguntas: ¿Cómo vamos con los objetivos? ¿Qué hacéis este mes? ¿Qué me queda por aprobar?",
@@ -2540,7 +2540,7 @@
           "client": "Añade sus propias imágenes"
         },
         "r4": {
-          "clyde": "Responde a las preguntas de tu cliente, solo lectura",
+          "clyde": "Responde a las preguntas de tu cliente, no programa ni publica nada",
           "you": "Decide qué pasa con una solicitud",
           "client": "Envía solicitudes con el formulario"
         }
@@ -2574,7 +2574,7 @@
         },
         "whatsapp": {
           "q": "¿Puede mi cliente aprobar o pedir algo por WhatsApp?",
-          "a": "No. Aprueba en su portal, también desde el móvil, y las solicitudes van por el formulario. En WhatsApp puede hacerle preguntas a Clyde sobre su propio marketing."
+          "a": "No. Aprueba en su portal, también desde el móvil, y las solicitudes van por el formulario. En WhatsApp puede hacerle preguntas a Clyde sobre su propio marketing, salvo con white-label."
         },
         "price": {
           "q": "¿Cuánto cuesta un portal por cliente?",
@@ -3321,7 +3321,7 @@
     },
     "client": {
       "title": "El Clyde de tu cliente.",
-      "sub": "Tu cliente recibe su propio Clyde, en su portal y en WhatsApp. Ese Clyde responde preguntas sobre su propio marketing y solo lee: no programa, no cambia y no publica nada.",
+      "sub": "Tu cliente recibe su propio Clyde, en su portal y (sin white-label) en WhatsApp. Ese Clyde responde preguntas sobre su propio marketing. No programa ni publica nada; una solicitud para cambiar algo te llega a ti.",
       "note": "Tu cliente le pregunta a Clyde desde la barra superior de su portal, o en el móvil desde Clyde en la barra de abajo. La tarjeta Pregunta a Clyde está en su página de estrategia, si esa página está activada para él. Lo demás que ve y aprueba está en la página sobre el portal de cliente.",
       "scene": {
         "label": "Tarjeta recreada Pregunta a Clyde en el portal del cliente, con tres preguntas: ¿Cómo vamos con los objetivos? ¿Qué hacéis este mes? ¿Qué me queda por aprobar?",
@@ -3401,7 +3401,7 @@
         },
         "client": {
           "title": "Cambiar algo a petición de tu cliente",
-          "text": "El Clyde de tu cliente solo lee."
+          "text": "El Clyde de tu cliente no programa ni publica nada."
         }
       },
       "links": {
@@ -3427,7 +3427,7 @@
         },
         "client": {
           "q": "¿Mi cliente también puede usar a Clyde?",
-          "a": "Sí, en su portal y en WhatsApp, para preguntas sobre su propio marketing. Ese Clyde solo lee. Lo demás que ve tu cliente está en <link>la página sobre el portal de cliente</link>."
+          "a": "Sí, en su portal y (sin white-label) en WhatsApp, para preguntas sobre su propio marketing. Ese Clyde no programa ni publica nada. Lo demás que ve tu cliente está en <link>la página sobre el portal de cliente</link>."
         },
         "app": {
           "q": "¿Clyde funciona también como web app en el móvil?",

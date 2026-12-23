@@ -34,7 +34,7 @@ The loop. Everything hangs on the goal of the client:
 
 Control. Per task the agency chooses how independently Clyde works: observe, propose, do and report, or fully on his own. Critical actions such as ad spend are always proposed first. What Clyde did shows in the log on the dashboard.
 
-People. Team members are assigned to clients and see what is ready, what waits for approval and what went live. The agency's client gets their own dashboard where everything is complete and where they approve, their own content library to add photos and video, requests to the agency from that dashboard, and their own Clyde in the dashboard and on WhatsApp.
+People. Team members are assigned to clients and see what is ready, what waits for approval and what went live. The agency's client gets their own dashboard where everything is complete and where they approve, their own content library to add photos and video, requests to the agency from that dashboard, and their own Clyde in the dashboard and, without white-label, on WhatsApp.
 
 Entrances. The dashboard for the complete picture. WhatsApp on the go: ask Clyde how things stand, he reports himself when something deviates or waits for you, and the SEO report arrives every Friday. Content is approved in the dashboard or in the web app. Clyde installs as a web app on the home screen of your phone, without an app store, for the agency and for its client.
 
@@ -262,7 +262,7 @@ Not in this case: revenue, reach or lead figures.
 
 ## Client portal
 
-Page: https://future-marketing.ai/nl/client-portal. The agency's client gets their own portal, in the agency's name with white-label on. There they approve, reject or ask for a change, see what goes live when per channel, read back the reports delivered to them, add their own images and send requests through one form (an extra post, a campaign or input for their strategy); every request becomes a ticket. Only a manager on the client's team approves; the others follow along. On a phone the portal has a fixed bar at the bottom. The client's own Clyde, in the portal and on WhatsApp, answers questions about their own marketing and only reads: he plans, changes and publishes nothing. The client cannot approve or request anything through WhatsApp. The page shows real screens of the demo client Dagspa Luwte (the calendar, the calendar on a phone and the request form); the portal with white-label, the approval window and the Ask Clyde card are rebuilt scenes.
+Page: https://future-marketing.ai/nl/client-portal. The agency's client gets their own portal, in the agency's name with white-label on. There they approve, reject or ask for a change, see what goes live when per channel, read back the reports delivered to them, add their own images and send requests through one form (an extra post, a campaign or input for their strategy); every request becomes a ticket. Only a manager on the client's team approves; the others follow along. On a phone the portal has a fixed bar at the bottom. The client's own Clyde, in the portal and (without white-label) on WhatsApp, answers questions about their own marketing. He plans and publishes nothing; a request to change something goes to the agency. The client cannot approve or request anything through WhatsApp. The page shows real screens of the demo client Dagspa Luwte (the calendar, the calendar on a phone and the request form); the portal with white-label, the approval window and the Ask Clyde card are rebuilt scenes.
 
 ## Memory per client
 
