@@ -12,6 +12,14 @@ test('limitState', () => {
   expect(limitState(40)).toEqual({ remaining: 0, warn: false, atLimit: true })
 })
 
+// The rule used to sit in a knowledge block that loads on English words: none of 7 wrong answers about spots had seen it.
+test('the rule about introductory spots is always in the instructions', () => {
+  const text = buildSystemMessages(clydePersona, { topics: [], knowledgeContent: '', estimatedTokens: 0 }, { language: 'es' })
+    .map((m) => m.content)
+    .join('\n')
+  expect(text).toContain('never say or suggest how many are taken, free or left')
+})
+
 test('classifyChatError', () => {
   const now = 1_000_000
   expect(classifyChatError(undefined, now)).toBeNull()
