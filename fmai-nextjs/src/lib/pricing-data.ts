@@ -34,13 +34,6 @@ export const FOUNDING: FoundingPricing = {
   loyaltyDiscountPct: 30,
 }
 
-/**
- * Expected regular price for five client brands, shown as an expectation, not a price
- * (D2, Daley 2026-11-09). The fase-A cost audit puts the 70% contribution floor at
- * EUR 2,398.98 for five brands; the A1 proposal had EUR 2,497.
- */
-export const REGULAR_EXPECTED = { min: 2400, max: 2500, brands: 5 } as const
-
 /** Credit top-ups: €0.08 per credit, no volume discount (plan §2). */
 export const CREDIT_PACKS = [
   { credits: 500, price: 40 },
