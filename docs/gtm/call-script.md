@@ -182,7 +182,7 @@ Gebruik hun eigen woorden terug:
 > - EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra klantmerk tot 15
 > - 1.500 credits per klantmerk per maand, in een pot voor je bureau. Zijn ze op, dan doet Clyde tot de volgende maand geen acties die credits kosten, tenzij je bijkoopt (EUR 0,08 per credit)
 > - EUR 0 onboarding: vier weken, ongeveer tien uur van jouw tijd in de eerste maand
-> - Reguliere pakketten volgen na de eerste drie bureaus; we verwachten rond EUR 2.400-2.500 per maand voor 5 klantmerken. Jouw prijs staat 12 betaalde maanden vast, daarna betaal je 30% minder dan de reguliere prijs, zolang je klant blijft
+> - Reguliere pakketten volgen na de introductieprijs; de reguliere prijs staat nog niet vast. Jouw prijs staat 12 betaalde maanden vast, daarna betaal je 30% minder dan de reguliere prijs, zolang je klant blijft
 > - Een directe WhatsApp-lijn met mij
 > - Jullie feedback bepaalt wat we daarna bouwen
 >
@@ -195,7 +195,7 @@ Na de pitch: **wacht.** Laat hen reageren. Vul de stilte niet op.
 ### Notes (EN)
 
 - State the price once, clearly, then stop
-- Say the regular price as an expectation (about EUR 2,400-2,500 for 5 brands), never as a fixed price
+- The regular price is not fixed yet: name no amount, and do not say it will be higher or lower
 - The per-brand frame (about EUR 259, only at 5 brands; below that the base price stays 1.297) is the one the site uses; do not compare with a junior salary, we cannot prove that number
 - Do not apologize for the price or offer discounts
 - Wait for their reaction before continuing
