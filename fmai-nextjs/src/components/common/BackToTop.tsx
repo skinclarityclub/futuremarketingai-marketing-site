@@ -29,6 +29,8 @@ import { useFabQuiet } from '@/hooks/useFabQuiet'
  *   up, so the FAB stack moves as one piece instead of colliding with the
  *   banner. The `*_BOTTOM` offsets below are derived from ClydePresence's bottom
  *   offsets -- keep them in sync if Clyde's resting/lifted positions change.
+ * - Not on phones: there both round buttons cover the ends of text lines, the system has its own way up and the
+ *   menu stays in view, so only Clyde remains.
  * - Honours prefers-reduced-motion: the global <MotionConfig reducedMotion>
  *   strips entrance/hover transforms, and the smooth scroll falls back to an
  *   instant jump here.
@@ -104,7 +106,7 @@ export function BackToTop() {
           transition={{ type: 'spring', stiffness: 300, damping: 25 }}
           whileHover={{ y: -2 }}
           whileTap={{ scale: 0.95 }}
-          className={`group fixed right-6 ${bottomClass} ${zClass} grid h-12 w-12 place-items-center rounded-full bg-bg-elevated/95 text-text-primary backdrop-blur-md outline-none shadow-[0_0_20px_rgba(0,212,170,0.25)] transition-[bottom,box-shadow] duration-300 hover:shadow-[0_0_30px_rgba(0,212,170,0.45)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-system`}
+          className={`group fixed right-6 ${bottomClass} ${zClass} hidden h-12 w-12 place-items-center md:grid rounded-full bg-bg-elevated/95 text-text-primary backdrop-blur-md outline-none shadow-[0_0_20px_rgba(0,212,170,0.25)] transition-[bottom,box-shadow] duration-300 hover:shadow-[0_0_30px_rgba(0,212,170,0.45)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-system`}
         >
           {/* Reading-progress ring: faint track + teal progress drawn clockwise
               from 12 o'clock (the -rotate-90 moves the path start to the top). */}
