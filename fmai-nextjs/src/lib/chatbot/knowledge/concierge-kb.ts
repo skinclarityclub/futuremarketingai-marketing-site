@@ -57,7 +57,7 @@ Entrances: the dashboard, WhatsApp and the web app on your home screen (no App S
 
 New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Growth, Professional and Enterprise are not for sale.
 
-**Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots)
+**Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots, until and including 31 January 2027)
 - EUR 199 per extra client brand per month, up to 15 brands (6 brands EUR 1,496, 10 EUR 2,292, 15 EUR 3,287)
 - 1,500 credits per client brand per month, in one pool for the whole agency
 - Enough for a balanced month per brand, for example about 20 unique pieces (12 posts, 4 carousels, 4 shorts from the brand's own footage) and about 40 placements on Instagram, Facebook, LinkedIn, TikTok and YouTube Shorts; X and Threads where they fit the brand. Plus a blog, a research memo, an SEO/GEO check and Clyde. A guideline, not an output entitlement

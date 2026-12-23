@@ -595,7 +595,7 @@
       "links": {
         "n1": "Bekijk de vier weken in detail"
       },
-      "note": "Drie plekken tegen de introductieprijs.",
+      "note": "Drie plekken tegen de introductieprijs, tot en met 31 januari 2027.",
       "rowLabels": {
         "n1": "Jij levert",
         "n10": "Jij levert",
@@ -676,9 +676,9 @@
         "n6": "bij 15 klantmerken"
       },
       "price": "<b>€1.297</b> per maand, excl. btw",
-      "sub": "Clyde kost €1.297 per maand excl. btw, met vijf klantmerken inbegrepen en €199 per extra klantmerk, tot 15. Per merk krijg je 1.500 credits per maand. Dat is de introductieprijs voor de eerste drie bureaus: de onboarding kost €0 en de prijs staat 12 betaalde maanden vast.",
+      "sub": "Clyde kost €1.297 per maand excl. btw, met vijf klantmerken inbegrepen en €199 per extra klantmerk, tot 15. Per merk krijg je 1.500 credits per maand. Dat is de introductieprijs voor de eerste drie bureaus, tot en met 31 januari 2027: de onboarding kost €0 en de prijs staat 12 betaalde maanden vast.",
       "title": "€1.297 per maand voor vijf klantmerken.",
-      "regular": "Reguliere pakketten volgen als de drie plekken bezet zijn."
+      "regular": "De introductieprijs geldt tot en met 31 januari 2027, of tot de drie plekken bezet zijn."
     },
     "vragen": {
       "answers": {
@@ -689,7 +689,7 @@
         "n5": "Ja. Je team en je klant keuren in de app goed, in een portaal met de naam, het logo en de kleuren van je bureau.",
         "n6": "Ja. Reageert iemand op Instagram met het trefwoord van je klant, dan stuurt Clyde automatisch een DM met de link. Per klant zie je hoeveel mensen het trefwoord gebruikten, de DM kregen en een aanvraag stuurden.",
         "n7": "Vier weken, en ongeveer tien uur van jouw tijd in de eerste maand. Daarna twee uur per week.",
-        "n8": "Clyde kost €1.297 per maand excl. btw voor vijf klantmerken, ongeveer €259 per klantmerk, met 1.500 credits per merk. Daarboven betaal je €199 per extra klantmerk, tot 15. Dat is de introductieprijs voor de eerste drie bureaus.",
+        "n8": "Clyde kost €1.297 per maand excl. btw voor vijf klantmerken, ongeveer €259 per klantmerk, met 1.500 credits per merk. Daarboven betaal je €199 per extra klantmerk, tot 15. Dat is de introductieprijs voor de eerste drie bureaus, tot en met 31 januari 2027.",
         "n9": "Je zit nergens aan vast. Wat Clyde over jouw klanten weet, is van jou. Na opzegging sturen we je binnen 30 dagen een export van je gegevens; daarna verwijderen we je werkruimtes."
       },
       "links": {
@@ -720,7 +720,7 @@
         "n1": "Of doe eerst de AI-scan van je bureau"
       },
       "sub": "Je spreekt mij, 30 minuten. Een gesprek zegt of het past.",
-      "title": "Drie plekken tegen de introductieprijs. Daarna is hij weg."
+      "title": "Drie plekken tegen de introductieprijs, tot en met 31\u00a0januari 2027. Daarna is hij weg."
     }
   },
   "chatbots": {
@@ -940,7 +940,7 @@
     },
     "hero": {
       "eyebrow": "Over FutureMarketingAI",
-      "badge": "Introductieprijs · maximaal {total} plekken",
+      "badge": "Introductieprijs · {total} plekken · t/m 31\u00a0jan\u00a02027",
       "title": "Over FutureMarketingAI",
       "tagline": "Clyde, de AI-collega van je bureau. Gebouwd door Daley van Diest, die elke partner zelf begeleidt."
     },
@@ -1007,7 +1007,7 @@
     "cta": {
       "eyebrow": "Volgende stap",
       "title": "Word een van de eerste drie bureaus",
-      "description": "We zetten de eerste drie bureaus op tegen de introductieprijs: €1.297 per maand excl. btw voor vijf klantmerken, 12 betaalde maanden vast. Help het product vormgeven.",
+      "description": "We zetten de eerste drie bureaus op tegen de introductieprijs: €1.297 per maand excl. btw voor vijf klantmerken, 12 betaalde maanden vast. De introductieprijs geldt tot en met 31 januari 2027. Help het product vormgeven.",
       "demo_button": "Vraag een gesprek aan"
     },
     "icp": {
@@ -1064,18 +1064,18 @@
   "pricing": {
     "meta": {
       "title": "Prijzen van Clyde: €1.297 per maand | FutureMarketingAI",
-      "description": "Wat kost Clyde? €1.297 per maand excl. btw voor 5 klantmerken, €199 per extra merk, 1.500 credits per merk, €0 onboarding. Introductieprijs voor drie bureaus."
+      "description": "Wat kost Clyde? €1.297 per maand excl. btw voor 5 klantmerken, €199 per extra merk, 1.500 credits per merk, €0 onboarding. Introductieprijs voor drie bureaus, tot en met 31 januari 2027."
     },
     "hero": {
       "eyebrow": "Prijzen",
       "title": "Wat kost Clyde?",
-      "lead": "Clyde kost €{price} per maand excl. btw, met {included} klantmerken inbegrepen en €{extra} per extra klantmerk, tot {max}. Per klantmerk krijg je {creditsPerBrand} credits per maand. Dat is de introductieprijs, voor de eerste {spots} bureaus.",
+      "lead": "Clyde kost €{price} per maand excl. btw, met {included} klantmerken inbegrepen en €{extra} per extra klantmerk, tot {max}. Per klantmerk krijg je {creditsPerBrand} credits per maand. Dat is de introductieprijs, voor de eerste {spots} bureaus, tot en met 31 januari 2027.",
       "checked": "Prijzen gecontroleerd op {date}."
     },
     "founding": {
       "eyebrow": "Introductieprijs",
       "title": "Het aanbod van nu: de introductieprijs",
-      "sub": "Voor de eerste {spots} bureaus: één vast bedrag per maand voor {included} klantmerken, met de credits voor een volle maand per merk.",
+      "sub": "Voor de eerste {spots} bureaus, tot en met 31 januari 2027: één vast bedrag per maand voor {included} klantmerken, met de credits voor een volle maand per merk.",
       "perMonth": "per maand, excl. btw",
       "list": {
         "n1": "{included} klantmerken inbegrepen, €{extra} per extra klantmerk, tot {max}",
@@ -1187,7 +1187,7 @@
           "answer": "Vier weken, en ongeveer tien uur van jouw tijd in de eerste maand. Daley doet de intake, Clyde leest per klant het merk en zet pijlers en templates op, en samen stemmen jullie de merkstem af tot hij klopt. Met de introductieprijs betaal je er €0 voor."
         },
         "q8": {
-          "question": "Wat gebeurt er als de {spots} plekken vol zijn?",
+          "question": "Wat gebeurt er als de {spots} plekken vol zijn of 31\u00a0januari 2027 voorbij is?",
           "answer": "Dan stopt de introductieprijs. Reguliere pakketten volgen daarna, op basis van drie gemeten maanden. We verwachten rond de €{regularMin}-{regularMax} per maand voor {regularBrands} klantmerken. Heb je de introductieprijs, dan houd je €{price} voor {included} klantmerken {lock} betaalde maanden vast, en daarna {loyalty}% korting op de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt."
         },
         "q9": {
@@ -1631,7 +1631,7 @@
     },
     "end": {
       "title": "Begin met een gesprek.",
-      "sub": "Een gesprek van 30 minuten zegt of Clyde past bij je klanten. Drie plekken tegen de introductieprijs.",
+      "sub": "Een gesprek van 30 minuten zegt of Clyde past bij je klanten. Drie plekken tegen de introductieprijs, tot en met 31 januari 2027.",
       "cta": "Vraag een gesprek aan",
       "link": "Bekijk de prijs"
     }
@@ -1688,7 +1688,7 @@
       "button": "Vraag een gesprek aan"
     },
     "finalCta": {
-      "eyebrow": "Introductieprijs · maximaal {total} plekken",
+      "eyebrow": "Introductieprijs · {total} plekken · t/m 31\u00a0jan\u00a02027",
       "title": "Liever direct naar de aanmelding?",
       "description": "Geen vragen, maar wel klaar voor een gesprek over partnership? Sla het bericht over en ga direct naar de aanmelding.",
       "button": "Vraag een gesprek aan"
@@ -2596,11 +2596,11 @@
   "apply": {
     "meta": {
       "title": "Vraag een gesprek aan bij Daley | FutureMarketingAI",
-      "description": "Aanmelden voor een gesprek over FutureMarketingAI. Partnership met Clyde voor marketingbureaus. Drie plekken tegen de introductieprijs."
+      "description": "Aanmelden voor een gesprek over FutureMarketingAI. Partnership met Clyde voor marketingbureaus. Drie plekken tegen de introductieprijs, tot en met 31 januari 2027."
     },
     "hero": {
       "eyebrow": "Aanvraag",
-      "counter": "Maximaal {total} plekken tegen de introductieprijs",
+      "counter": "Maximaal {total} plekken tegen de introductieprijs, tot en met 31\u00a0januari 2027",
       "title": "Vraag een gesprek aan",
       "subtitle": "Geen zelfbediening. Geen generieke aanmelding. Daley kijkt zelf naar elke aanvraag en je hoort binnen 3 werkdagen van ons. Ook als het geen match is."
     },
@@ -2652,7 +2652,7 @@
       },
       "tierLabel": "Welk aanbod past het best?",
       "tierOptions": {
-        "founding": "Introductieprijs (€1.297 per maand excl. btw voor 5 klantmerken, €199 per extra merk): 3 plekken",
+        "founding": "Introductieprijs (€1.297 per maand excl. btw voor 5 klantmerken, €199 per extra merk): 3 plekken, tot en met 31\u00a0januari 2027",
         "unsure": "Weet het nog niet zeker"
       },
       "workspacesLabel": "Hoeveel werkruimtes verwacht je nodig te hebben?",
@@ -4486,7 +4486,7 @@
       "body": "We hebben je een bevestigingsmail gestuurd. Klik op de link in die mail en je volledige actieplan komt direct binnen."
     },
     "finalCta": {
-      "eyebrow": "Introductieprijs · maximaal {total} plekken",
+      "eyebrow": "Introductieprijs · {total} plekken · t/m 31\u00a0jan\u00a02027",
       "title": "Liever direct praten?",
       "description": "Vraag een gesprek van 30 minuten met Daley aan. Heb je alleen een vraag over de scan? <contact>Neem contact op</contact>.",
       "button": "Vraag een gesprek aan"
@@ -4594,7 +4594,7 @@
     "promptHero": {
       "intro": "Vraag Clyde bijvoorbeeld:"
     },
-    "scarcityBadge": "Introductieprijs · maximaal {total} plekken",
+    "scarcityBadge": "Introductieprijs · {total} plekken · t/m 31\u00a0jan\u00a02027",
     "kennisbank": {
       "title": "Verder lezen in de kennisbank",
       "intro": "Gidsen die dieper ingaan op het werk achter deze vaardigheid, met bronnen erbij."

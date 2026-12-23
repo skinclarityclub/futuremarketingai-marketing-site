@@ -53,6 +53,7 @@ export function PricingJsonLd({ locale }: { locale: string }) {
         description: copy.founding(FOUNDING),
         price: String(FOUNDING.price),
         priceCurrency: 'EUR',
+        priceValidUntil: '2027-01-31',
         priceSpecification: [
           monthly(FOUNDING.price, `per month, ${FOUNDING.includedWorkspaces} client brands included`),
           monthly(FOUNDING.pricePerExtraWorkspace, 'per extra client brand per month'),
