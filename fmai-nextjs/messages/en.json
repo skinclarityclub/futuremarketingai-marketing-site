@@ -1087,7 +1087,7 @@
       "definition": "A workspace is one client brand.",
       "whyTitle": "Why only {spots} spots?",
       "why": "Daley personally sets up every start, for four weeks, and so hears first-hand what the first agencies need. That decides what gets built next. It works with {spots} agencies, not with a hundred.",
-      "after": "The introductory price is for the first {spots} agencies, with a start no later than 31 January 2027. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
+      "after": "As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
       "cta": "Request a call"
     },
     "included": {

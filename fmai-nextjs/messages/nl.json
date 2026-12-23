@@ -1087,7 +1087,7 @@
       "definition": "Een werkruimte is één klantmerk.",
       "whyTitle": "Waarom maar {spots} plekken?",
       "why": "Daley zet elke start zelf op, vier weken lang, en hoort zo rechtstreeks wat de eerste bureaus nodig hebben. Dat bepaalt wat er daarna gebouwd wordt. Dat werkt met {spots} bureaus, niet met honderd.",
-      "after": "De introductieprijs geldt voor de eerste {spots} bureaus, bij een start tot en met 31 januari 2027. Als een van de eerste {spots} bureaus houd je €{price} per maand voor {included} klantmerken {lock} betaalde maanden vast. Daarna betaal je {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.",
+      "after": "Als een van de eerste {spots} bureaus houd je €{price} per maand voor {included} klantmerken {lock} betaalde maanden vast. Daarna betaal je {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.",
       "cta": "Vraag een gesprek aan"
     },
     "included": {
