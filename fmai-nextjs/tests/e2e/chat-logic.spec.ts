@@ -68,3 +68,13 @@ test('demo prompt: fit step states no score and does not chain book_call, no sid
   expect(text).not.toMatch(/also call book_call/)
   expect(text).not.toMatch(/hot or warm/)
 })
+
+// With one Dutch example the buttons under 40 of 81 English test answers were Dutch (23 Dec 2026).
+test('Clyde has an example of the buttons in every language', () => {
+  const text = buildSystemMessages(clydePersona, { topics: [], knowledgeContent: '', estimatedTokens: 0 }, { language: 'en' })
+    .map((m) => m.content)
+    .join('\n')
+  for (const chips of ['Calculate my ROI | Show the case study | Book a call', 'Calcular mi ROI | Ver el caso de estudio | Reservar una llamada', 'Bereken mijn ROI | Laat de case study zien | Plan een gesprek']) {
+    expect(text).toContain(`CHIPS: ${chips}`)
+  }
+})
