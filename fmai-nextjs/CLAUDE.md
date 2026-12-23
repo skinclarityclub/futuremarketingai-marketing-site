@@ -77,8 +77,7 @@ De site heeft een local mirror in `src/lib/skills-data.ts` (gegenereerd/bijgehou
 Voor counters en UI-state die op meerdere pages terugkomt — centrale SSoT in `src/lib/constants.ts`:
 
 ```typescript
-FOUNDING_SPOTS_TAKEN     // momenteel 1 (SkinClarity Club)
-FOUNDING_SPOTS_TOTAL     // 10 founding plekken totaal
+FOUNDING_SPOTS_TOTAL     // 3 plekken tegen de introductieprijs; de site toont nooit hoeveel er bezet of vrij zijn (Daley 23-12-2026)
 MAX_PARTNERS_PER_YEAR    // 20 plekken/jaar schaarste cap
 ```
 
@@ -105,7 +104,7 @@ Import overal — niet hardcoden.
 
 - **12 skills** totaal (9 live + 3 coming_soon) — consistent overal
 - **4 service-niveaus** sinds 2026-04-28: Founding €997 levenslang fixed (10 plekken) + workspace-priced Growth €499/ws (2-4 merken), Professional €399/ws (5-14 merken), Enterprise €299/ws (15+ merken). Partner-tier verwijderd, legacy DB-rows redirecten naar Founding
-- **Counter**: `1/10 founding plekken bezet` — SSoT via constants
+- **Geen teller**: de site en Clyde zeggen niet hoeveel plekken bezet of vrij zijn (Daley 23-12-2026)
 - **Hero**: "Maak kennis met Clyde / Jouw AI Marketing Medewerker" — behoud bestaande framing
 - **CTAs**: allemaal `/apply` (application-gated), geen self-service signup
 - **Proof**: SKC case via Sindy als operator (founder SkinClarity Club), géén vermelding van Daley's co-eigendom
@@ -147,7 +146,7 @@ Why-focused waar mogelijk. Altijd frequent committen — één commit per page c
 
 Key-naming: `{namespace}.{section}.{field}` (bv. `home.hero.headline_main`). Structureer hiërarchisch zodat `jq` diff tussen locales mogelijk is.
 
-Bij variable-interpolatie: `{var}` notation, bijv. `"badge": "{taken} van {total} plekken bezet"`.
+Bij variable-interpolatie: `{var}` notation, bijv. `"whyTitle": "Waarom maar {spots} plekken?"`.
 
 ## Red Flags — Nooit aanraken zonder reden
 

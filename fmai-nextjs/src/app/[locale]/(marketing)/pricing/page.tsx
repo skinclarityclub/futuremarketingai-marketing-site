@@ -14,7 +14,7 @@ import { CTAButton } from '@/components/ui/CTAButton'
 import { WorkspaceSlider } from '@/components/pricing/WorkspaceSlider'
 import { FoundingCounter } from '@/components/founding/FoundingCounter'
 import { FaqAccordion } from '@/components/home/FaqAccordion'
-import { FOUNDING_SPOTS_TAKEN, FOUNDING_SPOTS_TOTAL } from '@/lib/constants'
+import { FOUNDING_SPOTS_TOTAL } from '@/lib/constants'
 import { CREDIT_PACKS, FOUNDING, PRICING_CHECKED_ON, formatEur, foundingPrice } from '@/lib/pricing-data'
 import { ArrowRight } from 'lucide-react'
 
@@ -86,7 +86,6 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
     lock: FOUNDING.priceLockMonths,
     loyalty: FOUNDING.loyaltyDiscountPct,
     spots: FOUNDING_SPOTS_TOTAL,
-    taken: FOUNDING_SPOTS_TAKEN,
     perBrand: eur(Math.round(FOUNDING.price / FOUNDING.includedWorkspaces)),
     price10: eur(foundingPrice(10)),
     price15: eur(foundingPrice(15)),

@@ -162,7 +162,7 @@ Marketing agencies who want to:
 - Have direct influence on product development
 - Start early: there are 3 spots, until and including 31 January 2027
 
-**Spots:** 3 spots at the introductory price, until and including 31 January 2027. The counter on the site counts signed spots only; do not state a number taken beyond what the site shows.
+**Spots:** 3 spots at the introductory price, until and including 31 January 2027. Do not say how many spots are taken or free.
 
 Existing clients keep their agreement exactly as signed. Never call the offer Founding or Founder.`,
  },

@@ -68,7 +68,7 @@ const FOUNDING_BADGE = {
 }
 
 /** Locked-note copy per locale (rendered on growth/pro/ent cards while
- * FOUNDING_SPOTS_TAKEN < FOUNDING_SPOTS_TOTAL). */
+ * founding spots were open). */
 const LOCKED_NOTE_PREFIX = {
   nl: 'Beschikbaar zodra alle 10 Founding-plekken vergeven zijn',
   en: 'Available once all 10 Founding spots are filled',

@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test'
 /**
  * Founding A1.4 pricing smoke on /nl/pricing (plan A1.4 §1, §3, §8):
  *   - H1 "Wat kost Clyde?" and the #founding block (target of the /founding-member 301)
- *   - €1.297 excl. btw, the counter counts signed spots only (0 van 3)
+ *   - €1.297 excl. btw, for the first three agencies; no count of taken spots
  *   - the worked example shows Founding at 5, 10 and 15 client brands
  *   - the balanced month per brand is on the page; the old tiers are not
  *   - the slider drives the Founding total (5 included, €199 per extra, max 15)
@@ -21,7 +21,8 @@ test('pricing page renders Founding A1.4', async ({ page }) => {
   await expect(founding).toBeVisible()
   await expect(founding).toContainText('€1.297')
   await expect(founding).toContainText('excl. btw')
-  await expect(founding).toContainText('0 van 3 plekken bezet')
+  await expect(founding).toContainText(/Voor de eerste drie bureaus, bij een start tot en met 31\sjanuari 2027\./)
+  await expect(founding).not.toContainText(/\d van 3 plekken/)
 
   // Worked example: 15 brands = 1297 + 10 x 199.
   const example = page.getByRole('region', { name: 'Wat je per klantmerk betaalt' })
