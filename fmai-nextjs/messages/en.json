@@ -595,7 +595,7 @@
       "links": {
         "n1": "See the four weeks in detail"
       },
-      "note": "Three spots at the introductory price.",
+      "note": "Three spots at the introductory price, through 31 January 2027.",
       "rowLabels": {
         "n1": "You provide",
         "n10": "You provide",
@@ -676,9 +676,9 @@
         "n6": "at 15 client brands"
       },
       "price": "<b>€1,297</b> per month, excl. VAT",
-      "sub": "Clyde costs €1,297 per month excl. VAT, with five client brands included and €199 per extra client brand, up to 15. Per brand you get 1,500 credits per month. That is the introductory price for the first three agencies: onboarding costs €0 and the price is fixed for 12 paid months.",
+      "sub": "Clyde costs €1,297 per month excl. VAT, with five client brands included and €199 per extra client brand, up to 15. Per brand you get 1,500 credits per month. That is the introductory price for the first three agencies, through 31 January 2027: onboarding costs €0 and the price is fixed for 12 paid months.",
       "title": "€1,297 per month for five client brands.",
-      "regular": "Regular plans follow once the three spots are taken."
+      "regular": "The introductory price is valid up to and including 31 January 2027, or until the three spots are taken."
     },
     "vragen": {
       "answers": {
@@ -689,7 +689,7 @@
         "n5": "Yes. Your team and your client approve in the app, in a portal with your agency's name, logo and colours.",
         "n6": "Yes. When someone comments on Instagram with your client's keyword, Clyde automatically sends a DM with the link. Per client you see how many people used the keyword, got the DM and sent a request.",
         "n7": "Four weeks, and about ten hours of your time in the first month. After that two hours a week.",
-        "n8": "Clyde costs €1,297 per month excl. VAT for five client brands, about €259 per client brand, with 1,500 credits per brand. Above that you pay €199 per extra client brand, up to 15. That is the introductory price for the first three agencies.",
+        "n8": "Clyde costs €1,297 per month excl. VAT for five client brands, about €259 per client brand, with 1,500 credits per brand. Above that you pay €199 per extra client brand, up to 15. That is the introductory price for the first three agencies, through 31 January 2027.",
         "n9": "You are not locked in. What Clyde knows about your clients is yours. After you cancel, we send you an export of your data within 30 days; after that we delete your workspaces."
       },
       "links": {
@@ -720,7 +720,7 @@
         "n1": "Or take the AI scan of your agency first"
       },
       "sub": "You talk to me, 30 minutes. One call tells you whether it fits.",
-      "title": "Three spots at the introductory price. Then it is gone."
+      "title": "Three spots at the introductory price, through 31 January 2027. Then it is gone."
     }
   },
   "chatbots": {
@@ -940,7 +940,7 @@
     },
     "hero": {
       "eyebrow": "About FutureMarketingAI",
-      "badge": "Introductory price · max {total} spots",
+      "badge": "Introductory price · {total} spots · through 31\u00a0Jan\u00a02027",
       "title": "About FutureMarketingAI",
       "tagline": "Clyde, your agency's AI colleague. Built by Daley van Diest, who onboards every partner himself."
     },
@@ -1007,7 +1007,7 @@
     "cta": {
       "eyebrow": "Next step",
       "title": "Be one of the first three agencies",
-      "description": "We are setting up the first three agencies at the introductory price: €1,297 per month excl. VAT for five client brands, fixed for 12 paid months. Help shape the product.",
+      "description": "We are setting up the first three agencies at the introductory price: €1,297 per month excl. VAT for five client brands, fixed for 12 paid months. The introductory price is valid up to and including 31 January 2027. Help shape the product.",
       "demo_button": "Request a call"
     },
     "icp": {
@@ -1064,18 +1064,18 @@
   "pricing": {
     "meta": {
       "title": "Clyde pricing: €1,297 per month | FutureMarketingAI",
-      "description": "What does Clyde cost? €1,297 per month excl. VAT for 5 client brands, €199 per extra brand, 1,500 credits per brand, €0 onboarding. Introductory price for three agencies."
+      "description": "What does Clyde cost? €1,297 per month excl. VAT for 5 client brands, €199 per extra brand, 1,500 credits per brand, €0 onboarding. Introductory price for three agencies, through 31 January 2027."
     },
     "hero": {
       "eyebrow": "Pricing",
       "title": "What does Clyde cost?",
-      "lead": "Clyde costs €{price} per month excl. VAT, with {included} client brands included and €{extra} per extra client brand, up to {max}. Each client brand brings {creditsPerBrand} credits per month. That is the introductory price, for the first {spots} agencies.",
+      "lead": "Clyde costs €{price} per month excl. VAT, with {included} client brands included and €{extra} per extra client brand, up to {max}. Each client brand brings {creditsPerBrand} credits per month. That is the introductory price, for the first {spots} agencies, through 31 January 2027.",
       "checked": "Prices checked on {date}."
     },
     "founding": {
       "eyebrow": "Introductory price",
       "title": "The offer today: the introductory price",
-      "sub": "For the first {spots} agencies: one fixed amount per month for {included} client brands, with the credits for a full month per brand.",
+      "sub": "For the first {spots} agencies, through 31 January 2027: one fixed amount per month for {included} client brands, with the credits for a full month per brand.",
       "perMonth": "per month, excl. VAT",
       "list": {
         "n1": "{included} client brands included, €{extra} per extra client brand, up to {max}",
@@ -1187,7 +1187,7 @@
           "answer": "Four weeks, and about ten hours of your time in the first month. Daley does the intake, Clyde reads each client brand and sets up pillars and templates, and together you tune the brand voice until it is right. At the introductory price you pay €0 for it."
         },
         "q8": {
-          "question": "What happens when the {spots} spots are full?",
+          "question": "What happens when the {spots} spots are full or 31 January 2027 has passed?",
           "answer": "Then the introductory price ends. Regular plans follow after that, based on three measured months. We expect around €{regularMin}-{regularMax} per month for {regularBrands} client brands. If you have the introductory price, you keep €{price} for {included} client brands for {lock} paid months, and after that {loyalty}% off the regular price for as long as the subscription runs without interruption."
         },
         "q9": {
@@ -1631,7 +1631,7 @@
     },
     "end": {
       "title": "Start with a conversation.",
-      "sub": "A 30-minute conversation tells you whether Clyde fits your clients. Three spots at the introductory price.",
+      "sub": "A 30-minute conversation tells you whether Clyde fits your clients. Three spots at the introductory price, through 31 January 2027.",
       "cta": "Request a call",
       "link": "See the price"
     }
@@ -1688,7 +1688,7 @@
       "button": "Request a call"
     },
     "finalCta": {
-      "eyebrow": "Introductory price · max {total} spots",
+      "eyebrow": "Introductory price · {total} spots · through 31\u00a0Jan\u00a02027",
       "title": "Skip the form and apply directly?",
       "description": "No questions, but ready for a partnership conversation? Skip this contact form and go straight to the application.",
       "button": "Request a call"
@@ -2596,11 +2596,11 @@
   "apply": {
     "meta": {
       "title": "Apply. Request a call with Daley | FutureMarketingAI",
-      "description": "Apply for a conversation about FutureMarketingAI. Partnership with Clyde for marketing agencies. Three spots at the introductory price."
+      "description": "Apply for a conversation about FutureMarketingAI. Partnership with Clyde for marketing agencies. Three spots at the introductory price, through 31 January 2027."
     },
     "hero": {
       "eyebrow": "Application",
-      "counter": "Max {total} spots at the introductory price",
+      "counter": "Max {total} spots at the introductory price, through 31 January 2027",
       "title": "Request a call",
       "subtitle": "No self-service. No generic sign-up. Daley looks at every application himself and you'll hear from us within 3 business days. Even if it isn't a match."
     },
@@ -2652,7 +2652,7 @@
       },
       "tierLabel": "Which offer fits best?",
       "tierOptions": {
-        "founding": "Introductory price (€1,297 per month excl. VAT for 5 client brands, €199 per extra brand): 3 spots",
+        "founding": "Introductory price (€1,297 per month excl. VAT for 5 client brands, €199 per extra brand): 3 spots, through 31 January 2027",
         "unsure": "Not sure yet"
       },
       "workspacesLabel": "How many workspaces do you expect to need?",
@@ -4486,7 +4486,7 @@
       "body": "We've sent you a confirmation email. Click the link in that email and your full action plan lands in your inbox."
     },
     "finalCta": {
-      "eyebrow": "Introductory price · max {total} spots",
+      "eyebrow": "Introductory price · {total} spots · through 31\u00a0Jan\u00a02027",
       "title": "Rather skip the scan?",
       "description": "Not everyone wants a scan first. Skip it and request a 30-minute call with Daley.",
       "button": "Request a call"
@@ -4594,7 +4594,7 @@
     "promptHero": {
       "intro": "Ask Clyde something like:"
     },
-    "scarcityBadge": "Introductory price · max {total} spots",
+    "scarcityBadge": "Introductory price · {total} spots · through 31\u00a0Jan\u00a02027",
     "kennisbank": {
       "title": "Further reading in the knowledge base",
       "intro": "Guides that go deeper into the work behind this skill, with their sources."
