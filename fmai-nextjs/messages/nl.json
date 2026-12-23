@@ -720,7 +720,7 @@
         "n1": "Of doe eerst de AI-scan van je bureau"
       },
       "sub": "Je spreekt mij, 30 minuten. Een gesprek zegt of het past.",
-      "title": "Drie plekken tegen de introductieprijs, tot en met 31 januari 2027. Daarna is hij weg."
+      "title": "Drie plekken tegen de introductieprijs, tot en met 31\u00a0januari 2027. Daarna is hij weg."
     }
   },
   "chatbots": {
@@ -1187,7 +1187,7 @@
           "answer": "Vier weken, en ongeveer tien uur van jouw tijd in de eerste maand. Daley doet de intake, Clyde leest per klant het merk en zet pijlers en templates op, en samen stemmen jullie de merkstem af tot hij klopt. Met de introductieprijs betaal je er €0 voor."
         },
         "q8": {
-          "question": "Wat gebeurt er als de {spots} plekken vol zijn of 31 januari 2027 voorbij is?",
+          "question": "Wat gebeurt er als de {spots} plekken vol zijn of 31\u00a0januari 2027 voorbij is?",
           "answer": "Dan stopt de introductieprijs. Reguliere pakketten volgen daarna, op basis van drie gemeten maanden. We verwachten rond de €{regularMin}-{regularMax} per maand voor {regularBrands} klantmerken. Heb je de introductieprijs, dan houd je €{price} voor {included} klantmerken {lock} betaalde maanden vast, en daarna {loyalty}% korting op de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt."
         },
         "q9": {
@@ -2600,7 +2600,7 @@
     },
     "hero": {
       "eyebrow": "Aanvraag",
-      "counter": "Maximaal {total} plekken tegen de introductieprijs, tot en met 31 januari 2027",
+      "counter": "Maximaal {total} plekken tegen de introductieprijs, tot en met 31\u00a0januari 2027",
       "title": "Vraag een gesprek aan",
       "subtitle": "Geen zelfbediening. Geen generieke aanmelding. Daley kijkt zelf naar elke aanvraag en je hoort binnen 3 werkdagen van ons. Ook als het geen match is."
     },
@@ -2652,7 +2652,7 @@
       },
       "tierLabel": "Welk aanbod past het best?",
       "tierOptions": {
-        "founding": "Introductieprijs (€1.297 per maand excl. btw voor 5 klantmerken, €199 per extra merk): 3 plekken, tot en met 31 januari 2027",
+        "founding": "Introductieprijs (€1.297 per maand excl. btw voor 5 klantmerken, €199 per extra merk): 3 plekken, tot en met 31\u00a0januari 2027",
         "unsure": "Weet het nog niet zeker"
       },
       "workspacesLabel": "Hoeveel werkruimtes verwacht je nodig te hebben?",
