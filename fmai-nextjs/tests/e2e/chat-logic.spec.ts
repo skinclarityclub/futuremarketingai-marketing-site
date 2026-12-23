@@ -91,7 +91,6 @@ test('Clyde, his cards, the llms files and the mail name the same terms as the s
     return found[0]
   }
   const apply = only(/binnen (\d+) werkdagen/g)
-  const notice = only(/(\d+) dagen schriftelijke opzegtermijn/g)
   const revenue = only(/jaaromzet onder (€\d+K)/g)
   const mailDays = only(/binnen (\d+ tot \d+) werkdagen/gi).replace('tot', 'to')
 
@@ -113,8 +112,10 @@ test('Clyde, his cards, the llms files and the mail name the same terms as the s
   }
   expect(clydePersona.staticPrefix).toContain(revenue)
   expect(knowledge).toContain(revenue)
-  // every place where Clyde says you cancel monthly also names the notice period of the terms
+  // cancelling follows the pricing page, so a line about it never names a notice period
+  expect(site).toContain('Je zegt per maand op, vóór de volgende periode')
+  expect(knowledge).toContain('cancel monthly, before the next period')
   const cancel = `${knowledge}\n${(['nl', 'en', 'es'] as const).flatMap((l) => getChatbotTiers(l).flatMap((x) => x.features)).join('\n')}`.split('\n').filter((line) => /cancel monthly|maandelijks opzegbaar|cancelación mensual/i.test(line))
   expect(cancel.length).toBeGreaterThanOrEqual(6)
-  for (const line of cancel) expect(line).toContain(` ${notice} `)
+  for (const line of cancel) expect(line).not.toMatch(/notice|opzegtermijn|preaviso|\d+ (?:days|dagen|días)/i)
 })
