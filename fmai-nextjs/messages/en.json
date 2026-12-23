@@ -1050,7 +1050,7 @@
       "eyebrow": "Capacity",
       "title": "Capacity and transparency",
       "body": "Three spots. This is not a marketing trick, it is the reality of high-touch onboarding. Daley personally sets up every new client in 4 weeks, and there is an upper bound to how many agencies we can welcome at the same time.",
-      "reasoning": "We choose quality over volume. Better {total} agencies where Clyde truly adds value than 200 where we cannot give enough attention. Once the {total} spots are taken, the introductory price ends. Regular plans follow after that."
+      "reasoning": "We choose quality over volume. Better {total} agencies where Clyde truly adds value than 200 where we cannot give enough attention. The introductory price is valid up to and including 31 January 2027, or until the {total} spots are taken. Regular plans follow after that."
     },
     "founder": {
       "eyebrow": "Founder",
@@ -1087,7 +1087,7 @@
       "definition": "A workspace is one client brand.",
       "whyTitle": "Why only {spots} spots?",
       "why": "Daley personally sets up every start, for four weeks, and so hears first-hand what the first agencies need. That decides what gets built next. It works with {spots} agencies, not with a hundred.",
-      "after": "Once the {spots} spots are taken, the introductory price ends. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
+      "after": "The introductory price is valid up to and including 31 January 2027, or until the {spots} spots are taken. As one of the first {spots} agencies you keep €{price} per month for {included} client brands for {lock} paid months. After that you pay {loyalty}% below the regular price for as long as the subscription runs without interruption.",
       "cta": "Request a call"
     },
     "included": {
@@ -1717,7 +1717,7 @@
           },
           "subscription_terms": {
             "title": "2. Subscription terms",
-            "content": "Services are offered on a monthly subscription basis. The current offer is Clyde at the introductory price: EUR 1,297 per month excluding VAT for up to 5 active client brands (workspaces), above that EUR 199 per extra client brand per month up to a maximum of 15, with 1,500 credits per active client brand per month in one pool for the agency. Onboarding costs EUR 0. The price is fixed for 12 paid months. After that an agency on the introductory price pays 30% below the regular price in force at that time, as long as the subscription runs without a break; until a regular price exists, the introductory price continues. Usage is measured in credits; included credits expire at the end of the month. Extra credits can be purchased in packs (500 for EUR 40, 2,000 for EUR 160, 5,000 for EUR 400, excluding VAT) and stay valid for 12 months. AI video, voice-over and ads are not included. Existing agreements keep the terms agreed in them. Billing takes place monthly in advance. You can cancel your subscription monthly with 30 days written notice, effective at the end of the current billing period."
+            "content": "Services are offered on a monthly subscription basis. The current offer is Clyde at the introductory price: EUR 1,297 per month excluding VAT for up to 5 active client brands (workspaces), above that EUR 199 per extra client brand per month up to a maximum of 15, with 1,500 credits per active client brand per month in one pool for the agency. Onboarding costs EUR 0. This offer applies to subscriptions taken out no later than 31 January 2027. The price is fixed for 12 paid months. After that an agency on the introductory price pays 30% below the regular price in force at that time, as long as the subscription runs without a break; until a regular price exists, the introductory price continues. Usage is measured in credits; included credits expire at the end of the month. Extra credits can be purchased in packs (500 for EUR 40, 2,000 for EUR 160, 5,000 for EUR 400, excluding VAT) and stay valid for 12 months. AI video, voice-over and ads are not included. Existing agreements keep the terms agreed in them. Billing takes place monthly in advance. You can cancel your subscription monthly with 30 days written notice, effective at the end of the current billing period."
           },
           "ai_output_disclaimer": {
             "title": "3. AI output disclaimer",

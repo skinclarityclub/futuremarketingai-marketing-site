@@ -1050,7 +1050,7 @@
       "eyebrow": "Capaciteit",
       "title": "Capaciteit en transparantie",
       "body": "Drie plekken. Dit is geen marketing-truc, het is de realiteit van high-touch onboarding. Ik zet elk nieuw bureau persoonlijk op in 4 weken, en daar zit een bovengrens aan hoeveel bureaus ik tegelijk kan verwelkomen.",
-      "reasoning": "Ik kies kwaliteit boven volume. Liever {total} bureaus waar Clyde echt meerwaarde levert dan 200 waar ik niet genoeg aandacht aan kan geven. Zijn de {total} plekken bezet, dan stopt de introductieprijs. Daarna volgen reguliere pakketten."
+      "reasoning": "Ik kies kwaliteit boven volume. Liever {total} bureaus waar Clyde echt meerwaarde levert dan 200 waar ik niet genoeg aandacht aan kan geven. De introductieprijs geldt tot en met 31 januari 2027, of tot de {total} plekken bezet zijn. Daarna volgen reguliere pakketten."
     },
     "founder": {
       "eyebrow": "Founder",
@@ -1087,7 +1087,7 @@
       "definition": "Een werkruimte is één klantmerk.",
       "whyTitle": "Waarom maar {spots} plekken?",
       "why": "Daley zet elke start zelf op, vier weken lang, en hoort zo rechtstreeks wat de eerste bureaus nodig hebben. Dat bepaalt wat er daarna gebouwd wordt. Dat werkt met {spots} bureaus, niet met honderd.",
-      "after": "Zijn de {spots} plekken bezet, dan stopt de introductieprijs. Als een van de eerste {spots} bureaus houd je €{price} per maand voor {included} klantmerken {lock} betaalde maanden vast. Daarna betaal je {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.",
+      "after": "De introductieprijs geldt tot en met 31 januari 2027, of tot de {spots} plekken bezet zijn. Als een van de eerste {spots} bureaus houd je €{price} per maand voor {included} klantmerken {lock} betaalde maanden vast. Daarna betaal je {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt.",
       "cta": "Vraag een gesprek aan"
     },
     "included": {
@@ -1717,7 +1717,7 @@
           },
           "subscription_terms": {
             "title": "2. Abonnementsvoorwaarden",
-            "content": "Diensten worden aangeboden op maandelijkse abonnementsbasis. Het huidige aanbod is Clyde tegen de introductieprijs: EUR 1.297 per maand exclusief btw voor maximaal 5 actieve klantmerken (werkruimtes), daarboven EUR 199 per extra klantmerk per maand tot maximaal 15, met 1.500 credits per actief klantmerk per maand in één pot voor het bureau. Onboarding kost EUR 0. De prijs staat 12 betaalde maanden vast. Daarna betaalt een bureau met de introductieprijs 30% minder dan de dan geldende reguliere prijs, zolang het abonnement zonder onderbreking doorloopt; zolang er geen reguliere prijs is, blijft de introductieprijs gelden. Gebruik wordt gemeten in credits; inbegrepen credits vervallen aan het einde van de maand. Extra credits kunnen in pakketten worden aangeschaft (500 voor EUR 40, 2.000 voor EUR 160, 5.000 voor EUR 400, exclusief btw) en blijven 12 maanden geldig. AI-video, voice-over en advertenties zijn niet inbegrepen. Voor bestaande overeenkomsten blijven de daarin afgesproken voorwaarden gelden. Facturering vindt maandelijks vooraf plaats. U kunt uw abonnement maandelijks opzeggen met 30 dagen schriftelijke opzegtermijn, ingaand aan het einde van de lopende factuurperiode."
+            "content": "Diensten worden aangeboden op maandelijkse abonnementsbasis. Het huidige aanbod is Clyde tegen de introductieprijs: EUR 1.297 per maand exclusief btw voor maximaal 5 actieve klantmerken (werkruimtes), daarboven EUR 199 per extra klantmerk per maand tot maximaal 15, met 1.500 credits per actief klantmerk per maand in één pot voor het bureau. Onboarding kost EUR 0. Dit aanbod geldt voor abonnementen die uiterlijk 31 januari 2027 zijn afgesloten. De prijs staat 12 betaalde maanden vast. Daarna betaalt een bureau met de introductieprijs 30% minder dan de dan geldende reguliere prijs, zolang het abonnement zonder onderbreking doorloopt; zolang er geen reguliere prijs is, blijft de introductieprijs gelden. Gebruik wordt gemeten in credits; inbegrepen credits vervallen aan het einde van de maand. Extra credits kunnen in pakketten worden aangeschaft (500 voor EUR 40, 2.000 voor EUR 160, 5.000 voor EUR 400, exclusief btw) en blijven 12 maanden geldig. AI-video, voice-over en advertenties zijn niet inbegrepen. Voor bestaande overeenkomsten blijven de daarin afgesproken voorwaarden gelden. Facturering vindt maandelijks vooraf plaats. U kunt uw abonnement maandelijks opzeggen met 30 dagen schriftelijke opzegtermijn, ingaand aan het einde van de lopende factuurperiode."
           },
           "ai_output_disclaimer": {
             "title": "3. AI Output Disclaimer",

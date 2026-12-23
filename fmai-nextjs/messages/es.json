@@ -351,7 +351,7 @@
       "eyebrow": "Capacidad",
       "title": "Capacidad y transparencia",
       "body": "Tres plazas. No es un truco de marketing, es la realidad de un onboarding cercano. Daley prepara personalmente a cada nuevo cliente en 4 semanas, y hay un límite a cuántas agencias podemos recibir a la vez.",
-      "reasoning": "Elegimos calidad antes que volumen. Mejor {total} agencias donde Clyde aporta valor de verdad que 200 a las que no podemos dar suficiente atención. Cuando las {total} plazas estén ocupadas, termina el precio de introducción. Después llegan los planes regulares."
+      "reasoning": "Elegimos calidad antes que volumen. Mejor {total} agencias donde Clyde aporta valor de verdad que 200 a las que no podemos dar suficiente atención. El precio de introducción es válido hasta el 31 de enero de 2027 inclusive, o hasta que las {total} plazas estén ocupadas. Después llegan los planes regulares."
     },
     "founder": {
       "eyebrow": "Founder",
@@ -388,7 +388,7 @@
       "definition": "Un espacio de trabajo es una marca cliente.",
       "whyTitle": "¿Por qué solo {spots} plazas?",
       "why": "Daley prepara personalmente cada arranque, durante cuatro semanas, y así escucha de primera mano lo que necesitan las primeras agencias. Eso decide lo que se construye después. Funciona con {spots} agencias, no con cien.",
-      "after": "Cuando las {spots} plazas estén ocupadas, termina el precio de introducción. Como una de las primeras {spots} agencias mantienes €{price} al mes por {included} marcas cliente durante {lock} meses pagados. Después pagas un {loyalty}% menos que el precio regular mientras la suscripción continúe sin interrupción.",
+      "after": "El precio de introducción es válido hasta el 31 de enero de 2027 inclusive, o hasta que las {spots} plazas estén ocupadas. Como una de las primeras {spots} agencias mantienes €{price} al mes por {included} marcas cliente durante {lock} meses pagados. Después pagas un {loyalty}% menos que el precio regular mientras la suscripción continúe sin interrupción.",
       "cta": "Solicita una llamada"
     },
     "included": {
@@ -1018,7 +1018,7 @@
           },
           "subscription_terms": {
             "title": "2. Condiciones de suscripción",
-            "content": "Los servicios se ofrecen mediante una suscripción mensual. La oferta actual es Clyde con el precio de introducción: EUR 1.297 al mes sin IVA por hasta 5 marcas cliente activas (espacios de trabajo); por encima, EUR 199 por cada marca extra al mes hasta un máximo de 15, con 1.500 créditos por marca activa al mes en una bolsa para la agencia. El onboarding cuesta EUR 0. El precio queda fijo durante 12 meses pagados. Después, una agencia con el precio de introducción paga un 30% menos que el precio regular vigente en ese momento, mientras la suscripción continúe sin interrupción; mientras no exista un precio regular, sigue vigente el precio de introducción. El uso se mide en créditos; los créditos incluidos caducan al final del mes. Se pueden comprar créditos extra en paquetes (500 por EUR 40, 2.000 por EUR 160, 5.000 por EUR 400, sin IVA), válidos durante 12 meses. El vídeo con IA, la locución y los anuncios no están incluidos. Los acuerdos existentes mantienen las condiciones pactadas en ellos. La facturación es mensual y por adelantado. Puedes cancelar tu suscripción cada mes con un preaviso por escrito de 30 días, con efecto al final del periodo de facturación en curso."
+            "content": "Los servicios se ofrecen mediante una suscripción mensual. La oferta actual es Clyde con el precio de introducción: EUR 1.297 al mes sin IVA por hasta 5 marcas cliente activas (espacios de trabajo); por encima, EUR 199 por cada marca extra al mes hasta un máximo de 15, con 1.500 créditos por marca activa al mes en una bolsa para la agencia. El onboarding cuesta EUR 0. Esta oferta se aplica a las suscripciones contratadas a más tardar el 31 de enero de 2027. El precio queda fijo durante 12 meses pagados. Después, una agencia con el precio de introducción paga un 30% menos que el precio regular vigente en ese momento, mientras la suscripción continúe sin interrupción; mientras no exista un precio regular, sigue vigente el precio de introducción. El uso se mide en créditos; los créditos incluidos caducan al final del mes. Se pueden comprar créditos extra en paquetes (500 por EUR 40, 2.000 por EUR 160, 5.000 por EUR 400, sin IVA), válidos durante 12 meses. El vídeo con IA, la locución y los anuncios no están incluidos. Los acuerdos existentes mantienen las condiciones pactadas en ellos. La facturación es mensual y por adelantado. Puedes cancelar tu suscripción cada mes con un preaviso por escrito de 30 días, con efecto al final del periodo de facturación en curso."
           },
           "ai_output_disclaimer": {
             "title": "3. Exención de responsabilidad sobre la salida de IA",
