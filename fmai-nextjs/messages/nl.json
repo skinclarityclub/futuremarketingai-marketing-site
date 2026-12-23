@@ -1143,7 +1143,7 @@
         "credits": "{credits} credits per maand in de pot van je bureau.",
         "minimum": "De basisprijs dekt tot {included} klantmerken."
       },
-      "regular": "Reguliere pakketten volgen na de eerste drie bureaus, op basis van drie gemeten maanden. We verwachten rond de €{regularMin}-{regularMax} per maand voor {regularBrands} klantmerken. Met de introductieprijs betaal je €{price}, {lock} betaalde maanden vast, en daarna {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt."
+      "regular": "Reguliere pakketten volgen na de introductieprijs, op basis van drie gemeten maanden. De reguliere prijs staat nog niet vast. Met de introductieprijs betaal je €{price}, {lock} betaalde maanden vast, en daarna {loyalty}% minder dan de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt."
     },
     "credits": {
       "eyebrow": "Credits",
@@ -1188,7 +1188,7 @@
         },
         "q8": {
           "question": "Wat gebeurt er als de {spots} plekken vol zijn of 31\u00a0januari 2027 voorbij is?",
-          "answer": "Dan stopt de introductieprijs. Reguliere pakketten volgen daarna, op basis van drie gemeten maanden. We verwachten rond de €{regularMin}-{regularMax} per maand voor {regularBrands} klantmerken. Heb je de introductieprijs, dan houd je €{price} voor {included} klantmerken {lock} betaalde maanden vast, en daarna {loyalty}% korting op de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt."
+          "answer": "Dan stopt de introductieprijs. Reguliere pakketten volgen daarna, op basis van drie gemeten maanden. De reguliere prijs staat nog niet vast. Heb je de introductieprijs, dan houd je €{price} voor {included} klantmerken {lock} betaalde maanden vast, en daarna {loyalty}% korting op de reguliere prijs, zolang het abonnement zonder onderbreking doorloopt."
         },
         "q9": {
           "question": "Kan ik doorgroeien boven de {included} klantmerken?",

@@ -24,7 +24,7 @@ export const SUPPORT_TOPICS: TopicDefinition[] = [
  ],
  content: `## FutureMarketingAI Pricing
 
-New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Until then the pricing page shows only the introductory price. Growth, Professional and Enterprise are not for sale.
+New agencies have one offer: Clyde at the introductory price. Regular plans follow after the introductory price, built on three measured months; their price has not been decided yet. Until then the pricing page shows only the introductory price. Growth, Professional and Enterprise are not for sale.
 
 **Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots, until and including 31 January 2027)
 - EUR 199 per extra client brand per month, up to 15 brands. 6 brands EUR 1,496, 10 brands EUR 2,292, 15 brands EUR 3,287
@@ -141,7 +141,7 @@ What matters to an agency owner is pipeline, margin, revenue per FTE and client 
  content: `## Introductory price
 
 **What Is It?**
-The offer for new agencies is Clyde at the introductory price: EUR 1,297 per month excl. VAT with 5 client brands included, EUR 199 per extra brand up to 15, and 1,500 credits per brand per month in one agency pool. There are 3 spots, until and including 31 January 2027. After the first three agencies, regular plans follow, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands.
+The offer for new agencies is Clyde at the introductory price: EUR 1,297 per month excl. VAT with 5 client brands included, EUR 199 per extra brand up to 15, and 1,500 credits per brand per month in one agency pool. There are 3 spots, until and including 31 January 2027. Regular plans follow after the introductory price, built on three measured months; their price has not been decided yet.
 
 **Benefits:**
 - Price fixed for 12 paid months, cancel monthly; after that 30% below the regular price while the subscription runs without a break

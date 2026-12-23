@@ -55,7 +55,7 @@ Entrances: the dashboard, WhatsApp and the web app on your home screen (no App S
  key: 'pricing',
  content: `## FutureMarketingAI Pricing
 
-New agencies have one offer: Clyde at the introductory price. Regular plans follow after the first three agencies, built on three measured months; we expect around EUR 2,400-2,500 per month for 5 client brands. Growth, Professional and Enterprise are not for sale.
+New agencies have one offer: Clyde at the introductory price. Regular plans follow after the introductory price, built on three measured months; their price has not been decided yet. Growth, Professional and Enterprise are not for sale.
 
 **Introductory price. EUR 1,297 per month excl. VAT, 5 client brands included** (3 spots, until and including 31 January 2027)
 - EUR 199 per extra client brand per month, up to 15 brands (6 brands EUR 1,496, 10 EUR 2,292, 15 EUR 3,287)

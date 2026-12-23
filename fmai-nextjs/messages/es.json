@@ -444,7 +444,7 @@
         "credits": "{credits} créditos al mes en la bolsa de tu agencia.",
         "minimum": "El precio base cubre hasta {included} marcas cliente."
       },
-      "regular": "Los planes regulares llegan después de las tres primeras agencias, a partir de tres meses medidos. Esperamos unos €{regularMin}-{regularMax} al mes por {regularBrands} marcas cliente. Con el precio de introducción pagas €{price}, fijo durante {lock} meses pagados, y después un {loyalty}% menos que el precio regular mientras la suscripción continúe sin interrupción."
+      "regular": "Los planes regulares llegan después del precio de introducción, a partir de tres meses medidos. El precio regular todavía no está fijado. Con el precio de introducción pagas €{price}, fijo durante {lock} meses pagados, y después un {loyalty}% menos que el precio regular mientras la suscripción continúe sin interrupción."
     },
     "credits": {
       "eyebrow": "Créditos",
@@ -489,7 +489,7 @@
         },
         "q8": {
           "question": "¿Qué pasa cuando las {spots} plazas estén llenas?",
-          "answer": "Entonces termina el precio de introducción. Después llegan los planes regulares, a partir de tres meses medidos. Esperamos unos €{regularMin}-{regularMax} al mes por {regularBrands} marcas cliente. Si tienes el precio de introducción, mantienes €{price} por {included} marcas cliente durante {lock} meses pagados, y después un {loyalty}% de descuento sobre el precio regular mientras la suscripción continúe sin interrupción."
+          "answer": "Entonces termina el precio de introducción. Después llegan los planes regulares, a partir de tres meses medidos. El precio regular todavía no está fijado. Si tienes el precio de introducción, mantienes €{price} por {included} marcas cliente durante {lock} meses pagados, y después un {loyalty}% de descuento sobre el precio regular mientras la suscripción continúe sin interrupción."
         },
         "q9": {
           "question": "¿Puedo crecer por encima de {included} marcas cliente?",
