@@ -621,7 +621,7 @@
         "n5": "Turns the brand DNA into five to seven content pillars and design templates per brand.",
         "n6": "Pillars and templates per brand.",
         "n7": "<b>4 hours</b>: you review the first batch.",
-        "n8": "Adjusts the voice until it fits, up to three rounds per brand.",
+        "n8": "Adjusts the voice until it fits, with up to three sample texts at the start.",
         "n9": "The brand voice is set and approvals are running."
       },
       "sub": "Starting with Clyde takes four weeks and about ten hours of your time in the first month: two, two and four hours, then two hours a week. Daley guides every start himself.",
@@ -1550,7 +1550,7 @@
           "label": "Week 3",
           "title": "Tuning the brand voice",
           "delivers": "<b>4 hours</b>: you review the first batch.",
-          "clyde": "Adjusts the voice until it fits, up to three rounds per brand.",
+          "clyde": "Adjusts the voice until it fits, with up to three sample texts at the start.",
           "done": "The brand voice is set and approvals are running."
         },
         "w4": {
@@ -1566,7 +1566,7 @@
     },
     "supply": {
       "title": "What you provide per client.",
-      "sub": "Four things per client brand. Clyde reads the rest himself from your client's site and channels.",
+      "sub": "Four things per client brand. Clyde gets the rest from your client's site. What he does not find there, you fill in yourself.",
       "items": {
         "site": {
           "title": "Your client's website",
@@ -2573,7 +2573,7 @@
         },
         "howLong": {
           "q": "How long until Clyde knows a client?",
-          "a": "The basis is in place after the brand scan in week 1. In week 3 you tune the brand voice together, up to three rounds per brand. The nuance comes in the first month, with your corrections."
+          "a": "The basis is in place after the brand scan in week 1. In week 3 you tune the brand voice together, with up to three sample texts. After that you can adjust it at any time. The nuance comes in the first month, with your corrections."
         },
         "kept": {
           "q": "How long does Clyde keep the memory?",
@@ -3199,8 +3199,8 @@
       }
     },
     "clyde": {
-      "title": "Their own Clyde, who only reads.",
-      "sub": "Your client gets Clyde too, in their portal and on WhatsApp, for questions about their own marketing. That Clyde reads and explains, but plans, changes and publishes nothing.",
+      "title": "Their own Clyde, who plans and publishes nothing.",
+      "sub": "Your client gets Clyde too, in their portal and on WhatsApp, for questions about their own marketing. If you use white-label, only in the portal. That Clyde explains, but plans and publishes nothing. A request to change something goes to you, and you decide.",
       "note": "This card sits on your client's strategy page, when that page is on for them. Otherwise they ask Clyde through the bar at the top of their portal, or on their phone through Clyde in the bar at the bottom. What you do with Clyde, and what he puts to you, is on the page about working with Clyde.",
       "scene": {
         "label": "Rebuilt card Ask Clyde in the portal, with three questions: Where are we with the goals? What are you doing this month? What do I still need to approve?",
@@ -3239,7 +3239,7 @@
           "client": "Adds their own images"
         },
         "r4": {
-          "clyde": "Answers your client's questions, read only",
+          "clyde": "Answers your client's questions, plans and publishes nothing",
           "you": "Decides what happens with a request",
           "client": "Sends requests through the form"
         }
@@ -3273,7 +3273,7 @@
         },
         "whatsapp": {
           "q": "Can my client approve or request something through WhatsApp?",
-          "a": "No. They approve in their portal, on their phone too, and requests go through the form. On WhatsApp they can ask Clyde questions about their own marketing."
+          "a": "No. They approve in their portal, on their phone too, and requests go through the form. On WhatsApp they can ask Clyde questions about their own marketing, except with white-label."
         },
         "price": {
           "q": "What does a portal per client cost?",
@@ -4020,7 +4020,7 @@
     },
     "client": {
       "title": "Your client's Clyde.",
-      "sub": "Your client gets their own Clyde, in their portal and on WhatsApp. That Clyde answers questions about their own marketing and only reads: he plans, changes and publishes nothing.",
+      "sub": "Your client gets their own Clyde, in their portal and (without white-label) on WhatsApp. That Clyde answers questions about their own marketing. He plans and publishes nothing; a request to change something goes to you.",
       "note": "Your client asks Clyde through the bar at the top of their portal, or on their phone through Clyde in the bar at the bottom. The card Ask Clyde sits on their strategy page, when that page is on for them. What else they see and approve is on the page about the client portal.",
       "scene": {
         "label": "Rebuilt card Ask Clyde in the client's portal, with three questions: Where are we with the goals? What are you doing this month? What do I still need to approve?",
@@ -4100,7 +4100,7 @@
         },
         "client": {
           "title": "Change something at your client's request",
-          "text": "Your client's Clyde only reads."
+          "text": "Your client's Clyde plans and publishes nothing."
         }
       },
       "links": {
@@ -4126,7 +4126,7 @@
         },
         "client": {
           "q": "Can my client use Clyde too?",
-          "a": "Yes, in their portal and on WhatsApp, for questions about their own marketing. That Clyde only reads. What else your client sees is on <link>the page about the client portal</link>."
+          "a": "Yes, in their portal and (without white-label) on WhatsApp, for questions about their own marketing. That Clyde plans and publishes nothing. What else your client sees is on <link>the page about the client portal</link>."
         },
         "app": {
           "q": "Does Clyde work as a mobile web app?",

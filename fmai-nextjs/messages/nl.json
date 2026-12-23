@@ -621,7 +621,7 @@
         "n5": "Maakt uit het merk-DNA vijf tot zeven contentpijlers en ontwerptemplates per merk.",
         "n6": "Pijlers en templates per merk.",
         "n7": "<b>4 uur</b>: je beoordeelt de eerste batch.",
-        "n8": "Past de stem aan tot hij klopt, maximaal drie rondes per merk.",
+        "n8": "Past de stem aan tot hij klopt, met maximaal drie voorbeeldteksten bij de start.",
         "n9": "De merkstem staat vast en de goedkeuring loopt."
       },
       "sub": "Starten met Clyde duurt vier weken en kost ongeveer tien uur van jouw tijd in de eerste maand: twee, twee en vier uur, daarna twee uur per week. Daley begeleidt elke start zelf.",
@@ -1550,7 +1550,7 @@
           "label": "Week 3",
           "title": "Merkstem afstemmen",
           "delivers": "<b>4 uur</b>: je beoordeelt de eerste batch.",
-          "clyde": "Past de stem aan tot hij klopt, maximaal drie rondes per merk.",
+          "clyde": "Past de stem aan tot hij klopt, met maximaal drie voorbeeldteksten bij de start.",
           "done": "De merkstem staat vast en de goedkeuring loopt."
         },
         "w4": {
@@ -1566,7 +1566,7 @@
     },
     "supply": {
       "title": "Wat je per klant aanlevert.",
-      "sub": "Vier dingen per klantmerk. De rest leest Clyde zelf van de site en de kanalen van je klant.",
+      "sub": "Vier dingen per klantmerk. De rest haalt Clyde van de site van je klant. Wat hij daar niet vindt, vul je zelf aan.",
       "items": {
         "site": {
           "title": "De website van je klant",
@@ -2573,7 +2573,7 @@
         },
         "howLong": {
           "q": "Hoe lang duurt het voordat Clyde een klant kent?",
-          "a": "De basis staat na de merkscan in week 1. In week 3 stemmen jullie de merkstem af, maximaal drie rondes per merk. De nuance komt in de eerste maand, met je correcties."
+          "a": "De basis staat na de merkscan in week 1. In week 3 stemmen jullie de merkstem af, met maximaal drie voorbeeldteksten. Daarna kun je hem altijd bijstellen. De nuance komt in de eerste maand, met je correcties."
         },
         "kept": {
           "q": "Hoe lang bewaart Clyde het geheugen?",
@@ -3199,8 +3199,8 @@
       }
     },
     "clyde": {
-      "title": "Zijn eigen Clyde, die alleen leest.",
-      "sub": "Ook je klant krijgt Clyde, in zijn portaal en op WhatsApp, voor vragen over zijn eigen marketing. Die Clyde leest en legt uit, maar plant, verandert en publiceert niets.",
+      "title": "Zijn eigen Clyde, die niets plant of publiceert.",
+      "sub": "Ook je klant krijgt Clyde, in zijn portaal en op WhatsApp, voor vragen over zijn eigen marketing. Werk je met white-label, dan alleen in het portaal. Die Clyde legt uit, en plant of publiceert niets. Een verzoek om iets te veranderen gaat naar jou, en jij beslist.",
       "note": "Deze kaart staat op de strategiepagina van je klant, als die pagina voor hem aanstaat. Verder vraagt hij Clyde iets via de balk bovenin zijn portaal, of op zijn telefoon via Clyde in de balk onderin. Wat jij met Clyde doet, en wat hij jou voorlegt, lees je op de pagina over werken met Clyde.",
       "scene": {
         "label": "Nagebouwde kaart Vraag Clyde in het portaal, met drie vragen: Waar staan we met de doelen? Wat doen jullie deze maand? Wat moet ik nog goedkeuren?",
@@ -3239,7 +3239,7 @@
           "client": "Voegt zelf beeld toe"
         },
         "r4": {
-          "clyde": "Beantwoordt vragen van je klant, alleen lezend",
+          "clyde": "Beantwoordt vragen van je klant, plant en publiceert niets",
           "you": "Beslist wat er met een aanvraag gebeurt",
           "client": "Stuurt aanvragen via het formulier"
         }
@@ -3273,7 +3273,7 @@
         },
         "whatsapp": {
           "q": "Kan mijn klant via WhatsApp goedkeuren of iets aanvragen?",
-          "a": "Nee. Goedkeuren doet hij in zijn portaal, ook op zijn telefoon, en aanvragen gaan via het formulier. Op WhatsApp kan hij Clyde vragen stellen over zijn eigen marketing."
+          "a": "Nee. Goedkeuren doet hij in zijn portaal, ook op zijn telefoon, en aanvragen gaan via het formulier. Op WhatsApp kan hij Clyde vragen stellen over zijn eigen marketing, behalve bij white-label."
         },
         "price": {
           "q": "Wat kost een portaal per klant?",
@@ -4020,7 +4020,7 @@
     },
     "client": {
       "title": "De Clyde van je klant.",
-      "sub": "Je klant krijgt zijn eigen Clyde, in zijn portaal en op WhatsApp. Die beantwoordt vragen over zijn eigen marketing en leest alleen: hij plant, verandert en publiceert niets.",
+      "sub": "Je klant krijgt zijn eigen Clyde, in zijn portaal en (zonder white-label) op WhatsApp. Die beantwoordt vragen over zijn eigen marketing. Hij plant en publiceert niets; een verzoek om iets te veranderen gaat naar jou.",
       "note": "Je klant vraagt Clyde iets via de balk bovenin zijn portaal, of op zijn telefoon via Clyde in de balk onderin. De kaart Vraag Clyde staat op zijn strategiepagina, als die voor hem aanstaat. Wat hij verder ziet en goedkeurt, staat op de pagina over het klantportaal.",
       "scene": {
         "label": "Nagebouwde kaart Vraag Clyde in het portaal van de klant, met drie vragen: Waar staan we met de doelen? Wat doen jullie deze maand? Wat moet ik nog goedkeuren?",
@@ -4100,7 +4100,7 @@
         },
         "client": {
           "title": "Iets veranderen op verzoek van je klant",
-          "text": "De Clyde van je klant leest alleen."
+          "text": "De Clyde van je klant plant en publiceert niets."
         }
       },
       "links": {
@@ -4126,7 +4126,7 @@
         },
         "client": {
           "q": "Kan mijn klant Clyde ook gebruiken?",
-          "a": "Ja, in zijn portaal en op WhatsApp, voor vragen over zijn eigen marketing. Die Clyde leest alleen. Wat je klant verder ziet, staat op <link>de pagina over het klantportaal</link>."
+          "a": "Ja, in zijn portaal en (zonder white-label) op WhatsApp, voor vragen over zijn eigen marketing. Die Clyde plant en publiceert niets. Wat je klant verder ziet, staat op <link>de pagina over het klantportaal</link>."
         },
         "app": {
           "q": "Werkt Clyde ook als mobiele web-app?",
