@@ -62,10 +62,10 @@ export function contactConfirmationTemplate(p: ContactPayload): string {
         : `Hoi ${safe(p.name)}`
   const body =
     p.locale === 'en'
-      ? 'Thanks for reaching out. I have received your message and will reply within 48 hours, personally.'
+      ? 'Thanks for reaching out. I have received your message and will reply within 1 to 2 business days, personally.'
       : p.locale === 'es'
-        ? 'Gracias por escribirme. He recibido tu mensaje y te respondere en 48 horas, personalmente.'
-        : 'Bedankt voor je bericht. Ik heb het ontvangen en reageer binnen 48 uur, persoonlijk.'
+        ? 'Gracias por escribirme. He recibido tu mensaje y te responderé en 1 a 2 días laborables, personalmente.'
+        : 'Bedankt voor je bericht. Ik heb het ontvangen en reageer binnen 1 tot 2 werkdagen, persoonlijk.'
   const signoff = p.locale === 'en' ? 'Best, Daley' : 'Groet, Daley'
   return `
 <!doctype html>

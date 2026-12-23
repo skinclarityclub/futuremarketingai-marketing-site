@@ -31,7 +31,7 @@ New agencies have one offer: Clyde at the introductory price. Regular plans foll
 - 1,500 credits per client brand per month, in one pool for the whole agency. Included credits expire at the end of the month; bought credits stay valid for 12 months
 - EUR 0 onboarding
 - The agency approves the work itself and keeps the client contact. Guidance is available on request; it has no public price
-- Price fixed for 12 paid months; cancel monthly, before the next period. After that agencies on the introductory price pay 30% below the regular price while the subscription runs without a break
+- Price fixed for 12 paid months; cancel monthly with 30 days written notice. After that agencies on the introductory price pay 30% below the regular price while the subscription runs without a break
 - Not included: AI video, voice-over, ads and ad management
 - No trial and no extra discount: the introductory price itself is the opening offer
 
@@ -144,7 +144,7 @@ What matters to an agency owner is pipeline, margin, revenue per FTE and client 
 The offer for new agencies is Clyde at the introductory price: EUR 1,297 per month excl. VAT with 5 client brands included, EUR 199 per extra brand up to 15, and 1,500 credits per brand per month in one agency pool. There are 3 spots, until and including 31 January 2027. Regular plans follow after the introductory price, built on three measured months; their price has not been decided yet.
 
 **Benefits:**
-- Price fixed for 12 paid months, cancel monthly; after that 30% below the regular price while the subscription runs without a break
+- Price fixed for 12 paid months, cancel monthly with 30 days written notice; after that 30% below the regular price while the subscription runs without a break
 - EUR 0 onboarding
 - Direct line to Daley on WhatsApp for questions and feature requests
 

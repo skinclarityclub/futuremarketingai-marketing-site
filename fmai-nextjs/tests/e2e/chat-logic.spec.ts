@@ -1,8 +1,11 @@
+import { readFileSync } from 'node:fs'
 import { test, expect } from '@playwright/test'
 import { limitState } from '../../src/lib/chatbot/message-limit'
 import { classifyChatError } from '../../src/lib/chatbot/chat-error'
 import { buildSystemMessages } from '../../src/lib/chatbot/prompt-builder'
 import { clydePersona } from '../../src/lib/chatbot/personas'
+import { getChatbotTiers } from '../../src/lib/chatbot/tool-data'
+import { contactConfirmationTemplate } from '../../src/lib/email/contact-templates'
 
 // Pure-logic spec (no browser, no API). Runs under any project; fast.
 test('limitState', () => {
@@ -77,4 +80,41 @@ test('Clyde has an example of the buttons in every language', () => {
   for (const chips of ['Calculate my ROI | Show the case study | Book a call', 'Calcular mi ROI | Ver el caso de estudio | Reservar una llamada', 'Bereken mijn ROI | Laat de case study zien | Plan een gesprek']) {
     expect(text).toContain(`CHIPS: ${chips}`)
   }
+})
+
+// The site text is the source. Clyde, his cards, the llms files and the confirmation mail said 48 hours while the site said 3 business days.
+test('Clyde, his cards, the llms files and the mail name the same terms as the site', () => {
+  const site = readFileSync('messages/nl.json', 'utf8')
+  const only = (pattern: RegExp) => {
+    const found = [...new Set([...site.matchAll(pattern)].map((m) => m[1]))]
+    expect(found, `the site names one term for ${pattern}`).toHaveLength(1)
+    return found[0]
+  }
+  const apply = only(/binnen (\d+) werkdagen/g)
+  const notice = only(/(\d+) dagen schriftelijke opzegtermijn/g)
+  const revenue = only(/jaaromzet onder (€\d+K)/g)
+  const mailDays = only(/binnen (\d+ tot \d+) werkdagen/gi).replace('tot', 'to')
+
+  const knowledge = clydePersona.topicDefinitions.map((t) => t.content).join('\n')
+  const mail = (['nl', 'en', 'es'] as const).map((locale) => contactConfirmationTemplate({ name: 'A', email: 'a@example.com', company: 'B', message: 'x', locale })).join('\n')
+  // each text with the terms it may name: an application and a message have a different one, so swapping them must fail too
+  const sources: Array<[string, string, string[]]> = [
+    ['knowledge', `${clydePersona.staticPrefix}\n${knowledge}`, [apply, mailDays]],
+    ['cards', readFileSync('src/components/chatbot/tool-results/cardI18n.ts', 'utf8'), [apply]],
+    ['llms.txt', readFileSync('public/llms.txt', 'utf8'), [apply]],
+    ['llms-full.txt', readFileSync('public/llms-full.txt', 'utf8'), [apply]],
+    ['mail', mail, [mailDays]],
+  ]
+  // sees a term as "within 3 business days" in three languages; "in 2 days" or a number in words is out of its reach
+  const term = /(?:within|binnen|en) (\d+(?: (?:to|tot|a) \d+)?) (hours?|uur|horas?|business days|werkdagen|días laborables)/gi
+  for (const [name, text, allowed] of sources) {
+    const terms = [...text.matchAll(term)].map((m) => (/hour|uur|hora/i.test(m[2]) ? m[0] : m[1].replace(/tot|a/, 'to')))
+    expect([...new Set(terms)].sort(), name).toEqual([...allowed].sort())
+  }
+  expect(clydePersona.staticPrefix).toContain(revenue)
+  expect(knowledge).toContain(revenue)
+  // every place where Clyde says you cancel monthly also names the notice period of the terms
+  const cancel = `${knowledge}\n${(['nl', 'en', 'es'] as const).flatMap((l) => getChatbotTiers(l).flatMap((x) => x.features)).join('\n')}`.split('\n').filter((line) => /cancel monthly|maandelijks opzegbaar|cancelación mensual/i.test(line))
+  expect(cancel.length).toBeGreaterThanOrEqual(6)
+  for (const line of cancel) expect(line).toContain(` ${notice} `)
 })

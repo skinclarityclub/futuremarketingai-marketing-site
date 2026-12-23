@@ -63,7 +63,7 @@ New agencies have one offer: Clyde at the introductory price. Regular plans foll
 - Enough for a balanced month per brand, for example about 20 unique pieces (12 posts, 4 carousels, 4 shorts from the brand's own footage) and about 40 placements on Instagram, Facebook, LinkedIn, TikTok and YouTube Shorts; X and Threads where they fit the brand. Plus a blog, a research memo, an SEO/GEO check and Clyde. A guideline, not an output entitlement
 - The agency approves the work itself and keeps the client contact. Guidance is available on request
 - EUR 0 onboarding
-- Price fixed for 12 paid months, cancel monthly; after that agencies on the introductory price pay 30% below the regular price while the subscription runs without a break
+- Price fixed for 12 paid months, cancel monthly with 30 days written notice; after that agencies on the introductory price pay 30% below the regular price while the subscription runs without a break
 - Not included: AI video, voice-over, ads
 - Extra credits: 500 credits EUR 40, 2,000 EUR 160, 5,000 EUR 400
 
@@ -99,7 +99,7 @@ Application-gated, no self-service signup.
 **1. Apply (5 min)**
 Submit the short application form at https://future-marketing.ai/nl/apply.
 
-**2. Founder Review (within 48 hours)**
+**2. Founder Review (within 3 business days)**
 Daley personally reviews every application. If accepted, he schedules a 30-minute Strategy Call.
 
 **3. Strategy Call (30 min)**
@@ -196,11 +196,11 @@ FutureMarketingAI builds Clyde, the AI colleague of your agency. Partnership mod
  content: `## Get in Touch with FutureMarketingAI
 
 **Apply for Partnership:**
-Start at https://future-marketing.ai/nl/apply. Application reviewed by Daley within 48 hours.
+Start at https://future-marketing.ai/nl/apply. Daley reads every application himself and replies within 3 business days.
 
 **Email:**
 hello@future-marketing.ai
-Response within 48 hours on business days.
+Response within 1 to 2 business days.
 
 **What to Expect:**
 - No sales pressure. We listen first

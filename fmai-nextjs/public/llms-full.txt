@@ -6,7 +6,7 @@
 
 FutureMarketingAI (FMai) is an AI marketing partnership founded by Daley. The product was repositioned in April 2026 from a services agency to a high-touch partnership platform. Based in the Netherlands, serving EU agencies.
 
-Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price, until and including 31 January 2027. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 48 hours. This is deliberate: quality of partnership is the product.
+Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price, until and including 31 January 2027. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 3 business days. This is deliberate: quality of partnership is the product.
 
 The first client is SkinClarity Club, a Dutch skincare business with 3 Instagram accounts. FutureMarketingAI is the agency for SkinClarity Club, and all of Clyde's live skills are switched on there.
 
@@ -282,7 +282,7 @@ Application-gated, no self-service signup.
 
 Step 1, Apply (5 min): submit the Apply form at https://future-marketing.ai/nl/apply. Name, email, agency and role are required; preferred offer, revenue band, number of clients, urgency and a short problem statement are optional.
 
-Step 2, Founder Review (within 48 hours): Daley personally reviews every application. If accepted, he schedules a 30-minute Strategy Call.
+Step 2, Founder Review (within 3 business days): Daley personally reviews every application. If accepted, he schedules a 30-minute Strategy Call.
 
 Step 3, Strategy Call (30 min): honest assessment of whether Clyde fits and which skills deliver the most impact. We assess your client portfolio and pick the right starting setup.
 
@@ -333,7 +333,7 @@ Hub: https://future-marketing.ai/nl/kennisbank -- GEO, AI marketing automation, 
 
 ## Apply
 
-Start at https://future-marketing.ai/nl/apply. Name, email, agency and role are required; the rest is optional. Review within 48 hours by Daley personally. If accepted, Daley schedules a 30-minute strategy call. Then a 4-week onboarding to connect accounts, brand voice and skills.
+Start at https://future-marketing.ai/nl/apply. Name, email, agency and role are required; the rest is optional. Review within 3 business days by Daley personally. If accepted, Daley schedules a 30-minute strategy call. Then a 4-week onboarding to connect accounts, brand voice and skills.
 
 ## Contact
 
@@ -356,7 +356,7 @@ TotalTime: PT4W
 Step 1 - Dien je aanvraag in (5 minuten)
 Ga naar https://future-marketing.ai/nl/apply en vul het aanvraagformulier in. Naam, e-mailadres, bureau en rol zijn verplicht. Extra context over je portfolio en doelen is welkom maar niet verplicht.
 
-Step 2 - Persoonlijke beoordeling door Daley (binnen 48 uur)
+Step 2 - Persoonlijke beoordeling door Daley (binnen 3 werkdagen)
 Daley beoordeelt elke aanvraag persoonlijk. Als er een goede match is, plant hij direct een Strategy Call in. Geen automatische afwijzingen, geen verkoopscript.
 
 Step 3 - Strategy Call (30 minuten)
