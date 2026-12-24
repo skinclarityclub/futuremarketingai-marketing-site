@@ -118,11 +118,18 @@ test('Clyde, his cards, the llms files and the mail name the same terms as the s
     'Extra credits, excl. VAT: 500 credits EUR 40, 2,000 credits EUR 160, 5,000 credits EUR 400. Packs can be added up: two packs of 500 credits is 1,000 credits for EUR 80. Those are the only pack sizes, there is no pack of 1,000. Every pack costs the same per credit, so never call a pack or a combination cheaper, better value or more efficient, and never work out what another pack would cost instead. The only reason to buy two packs of 500 is needing 1,000 credits',
     // live he said "12 paid months fixed, after that you can cancel per month"
     'Cancelling per month also holds during the 12 paid months: only the price is fixed, the agency is not tied',
+    // on 24 December he said credits never expire, that there are no clients yet, and that the fixed price survives a break
+    'Clients: two client brands work with Clyde, SkinClarity Club',
+    'Included credits expire at the end of the month. Bought extra credits stay valid for 12 months',
+    'If an agency stops, pauses or skips a month, its price protection lapses, also within the 12 paid months',
     'Je zegt per maand op, vóór de volgende periode, zonder boete. De precieze regels staan in de voorwaarden.',
     'You cancel per month, before the next period, without a fee. The exact rules are in the terms.',
   ]) expect(clydePersona.staticPrefix).toContain(fact)
   // cancelling follows the pricing page, so a line about it never names a notice period
   expect(site).toContain('Je zegt per maand op, vóór de volgende periode')
+  expect(site).toContain('Stop of pauzeer je, dan vervalt die bescherming')
+  expect(site).toContain('Inbegrepen credits vervallen aan het eind van de maand')
+  expect(site).toContain('Bijgekochte credits blijven 12 maanden geldig')
   expect(knowledge).toContain('cancel monthly, before the next period')
   const cancel = `${knowledge}\n${(['nl', 'en', 'es'] as const).flatMap((l) => getChatbotTiers(l).flatMap((x) => x.features)).join('\n')}`.split('\n').filter((line) => /cancel monthly|maandelijks opzegbaar|cancelación mensual/i.test(line))
   expect(cancel.length).toBeGreaterThanOrEqual(6)
