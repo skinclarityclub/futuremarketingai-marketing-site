@@ -115,7 +115,9 @@ test('Clyde, his cards, the llms files and the mail name the same terms as the s
   // these three were in the knowledge files only, which load on certain words, and he made up the rest
   for (const fact of [
     'FutureMarketingAI is in Tallinn, Estonia, and works remotely',
-    'Extra credits, excl. VAT: 500 credits EUR 40, 2,000 credits EUR 160, 5,000 credits EUR 400. Packs can be added up: two packs of 500 credits is 1,000 credits for EUR 80',
+    'Extra credits, excl. VAT: 500 credits EUR 40, 2,000 credits EUR 160, 5,000 credits EUR 400. Packs can be added up: two packs of 500 credits is 1,000 credits for EUR 80. Every pack costs the same per credit, so never call one cheaper',
+    // live he said "12 paid months fixed, after that you can cancel per month"
+    'Cancelling per month also holds during the 12 paid months: only the price is fixed, the agency is not tied',
     'Je zegt per maand op, vóór de volgende periode, zonder boete. De precieze regels staan in de voorwaarden.',
     'You cancel per month, before the next period, without a fee. The exact rules are in the terms.',
   ]) expect(clydePersona.staticPrefix).toContain(fact)
