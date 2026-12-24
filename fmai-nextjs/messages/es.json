@@ -978,7 +978,7 @@
       "email_label": "Email",
       "email_address": "hello@future-marketing.ai",
       "location_label": "Ubicación",
-      "location_text": "Países Bajos (remote-first)",
+      "location_text": "Tallinn, Estonia. Trabajamos a distancia.",
       "response_time_label": "Tiempo de respuesta",
       "response_time_text": "En 1 a 2 días laborables"
     },
@@ -1018,7 +1018,7 @@
           },
           "subscription_terms": {
             "title": "2. Condiciones de suscripción",
-            "content": "Los servicios se ofrecen mediante una suscripción mensual. La oferta actual es Clyde con el precio de introducción: EUR 1.297 al mes sin IVA por hasta 5 marcas cliente activas (espacios de trabajo); por encima, EUR 199 por cada marca extra al mes hasta un máximo de 15, con 1.500 créditos por marca activa al mes en una bolsa para la agencia. El onboarding cuesta EUR 0. Esta oferta se aplica a las suscripciones contratadas a más tardar el 31 de enero de 2027. El precio queda fijo durante 12 meses pagados. Después, una agencia con el precio de introducción paga un 30% menos que el precio regular vigente en ese momento, mientras la suscripción continúe sin interrupción; mientras no exista un precio regular, sigue vigente el precio de introducción. El uso se mide en créditos; los créditos incluidos caducan al final del mes. Se pueden comprar créditos extra en paquetes (500 por EUR 40, 2.000 por EUR 160, 5.000 por EUR 400, sin IVA), válidos durante 12 meses. El vídeo con IA, la locución y los anuncios no están incluidos. Los acuerdos existentes mantienen las condiciones pactadas en ellos. La facturación es mensual y por adelantado. Puedes cancelar tu suscripción cada mes con un preaviso por escrito de 30 días, con efecto al final del periodo de facturación en curso."
+            "content": "Los servicios se ofrecen mediante una suscripción mensual. La oferta actual es Clyde con el precio de introducción: EUR 1.297 al mes sin IVA por hasta 5 marcas cliente activas (espacios de trabajo); por encima, EUR 199 por cada marca extra al mes hasta un máximo de 15, con 1.500 créditos por marca activa al mes en una bolsa para la agencia. El onboarding cuesta EUR 0. Esta oferta se aplica a las suscripciones contratadas a más tardar el 31 de enero de 2027. El precio queda fijo durante 12 meses pagados. Después, una agencia con el precio de introducción paga un 30% menos que el precio regular vigente en ese momento, mientras la suscripción continúe sin interrupción; mientras no exista un precio regular, sigue vigente el precio de introducción. El uso se mide en créditos; los créditos incluidos caducan al final del mes. Se pueden comprar créditos extra en paquetes (500 por EUR 40, 2.000 por EUR 160, 5.000 por EUR 400, sin IVA), válidos durante 12 meses. El vídeo con IA, la locución y los anuncios no están incluidos. Los acuerdos existentes mantienen las condiciones pactadas en ellos. La facturación es mensual y por adelantado. Usted puede cancelar su suscripción por meses, por escrito y antes del siguiente periodo. La cancelación surte efecto al final del periodo de facturación en curso."
           },
           "ai_output_disclaimer": {
             "title": "3. Exención de responsabilidad sobre la salida de IA",
@@ -1034,7 +1034,7 @@
           },
           "termination": {
             "title": "6. Terminación",
-            "content": "Cualquiera de las partes podrá terminar la suscripción con un preaviso por escrito de 30 días. Tras la terminación, le enviamos una exportación de sus datos en un plazo de 30 días naturales. Después, todos los datos de la agencia, los datos del espacio de trabajo del cliente y el contenido asociado serán eliminados de forma permanente de nuestros sistemas y sub-encargados. FutureMarketingAI podrá terminar su cuenta de forma inmediata por incumplimiento material de estos términos, incluido un impago superior a 30 días."
+            "content": "Usted puede cancelar su suscripción por meses, por escrito y antes del siguiente periodo. La cancelación surte efecto al final del periodo de facturación en curso. Si somos nosotros quienes ponemos fin a la suscripción, lo hacemos por escrito y con un preaviso de 30 días. Tras la terminación, le enviamos una exportación de sus datos en un plazo de 30 días naturales. Después, todos los datos de la agencia, los datos del espacio de trabajo del cliente y el contenido asociado serán eliminados de forma permanente de nuestros sistemas y sub-encargados. FutureMarketingAI podrá terminar su cuenta de forma inmediata por incumplimiento material de estos términos, incluido un impago superior a 30 días."
           },
           "governing_law": {
             "title": "7. Ley aplicable y controversias",
@@ -1113,7 +1113,7 @@
         "content": "La información contenida en este sitio web se facilita con fines de información general. Cualquier confianza que usted deposite en dicha información es bajo su propio riesgo."
       }
     },
-    "last_updated": "Última actualización: 27 de noviembre de 2026"
+    "last_updated": "Última actualización: 24 de diciembre de 2026"
   },
   "trust": {
     "meta": {

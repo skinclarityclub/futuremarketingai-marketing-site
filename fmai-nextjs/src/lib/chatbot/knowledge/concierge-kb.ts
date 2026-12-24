@@ -65,7 +65,7 @@ New agencies have one offer: Clyde at the introductory price. Regular plans foll
 - EUR 0 onboarding
 - Price fixed for 12 paid months, cancel monthly; after that agencies on the introductory price pay 30% below the regular price while the subscription runs without a break
 - Not included: AI video, voice-over, ads
-- Extra credits: 500 credits EUR 40, 2,000 EUR 160, 5,000 EUR 400
+- Extra credits: 500 credits EUR 40, 2,000 EUR 160, 5,000 EUR 400. Packs can be added up: two packs of 500 credits is 1,000 credits for EUR 80.
 
 Existing clients keep their agreement exactly as signed. Never call the offer Founding or Founder.
 
@@ -164,7 +164,7 @@ FutureMarketingAI builds Clyde, the AI colleague of your agency. Partnership mod
 
 **Who We Are:**
 - Founder Daley, native Dutch speaker, technical builder
-- Based in the Netherlands, serving EU agencies
+- FutureMarketingAI OÜ is an Estonian company in Tallinn. We work remotely, for agencies in the Netherlands and the rest of the EU
 - Servers, database and queues are in the EU. The language model runs at Anthropic and OpenAI in the US; other providers (for example for images and search) are listed in the privacy statement. If you want the language model in the EU too, a setup with Mistral, a European language model, can be built on request.
 
 **Our Philosophy:**
@@ -185,6 +185,8 @@ FutureMarketingAI builds Clyde, the AI colleague of your agency. Partnership mod
  'agency',
  'founded',
  'netherlands',
+ 'estonia',
+ 'tallinn',
  'mission',
  'philosophy',
  'daley',

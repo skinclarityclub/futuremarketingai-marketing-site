@@ -42,7 +42,7 @@ New agencies have one offer: Clyde at the introductory price. Regular plans foll
 
 **Credit costs:** static post 20, carousel 30, short 60, platform variant of an existing piece 2, new image 10, blog 20, research memo 50, SEO/GEO check 200, a Clyde turn 1 to 17 depending on the model. During the 12 fixed months a rate can only go down, never up.
 
-**Extra credits:** 500 credits EUR 40, 2,000 credits EUR 160, 5,000 credits EUR 400. There is never an automatic overage.
+**Extra credits:** 500 credits EUR 40, 2,000 credits EUR 160, 5,000 credits EUR 400. Packs can be added up: two packs of 500 credits is 1,000 credits for EUR 80. There is never an automatic overage.
 
 Existing clients keep their agreement exactly as signed; the new offer does not change it. Never call the offer Founding or Founder.`,
  },
@@ -151,10 +151,6 @@ The offer for new agencies is Clyde at the introductory price: EUR 1,297 per mon
 **How the work runs:**
 - The agency approves the work itself and keeps the client contact. Guidance is available on request
 - Not included: AI video, voice-over, ads
-
-**Requirements:**
-- Monthly 30-minute feedback call
-- Permission to use anonymized results as a case study
 
 **Who Is It For?**
 Marketing agencies who want to:

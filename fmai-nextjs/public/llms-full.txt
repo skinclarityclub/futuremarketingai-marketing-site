@@ -4,7 +4,7 @@
 
 ## Company
 
-FutureMarketingAI (FMai) is an AI marketing partnership founded by Daley. The product was repositioned in April 2026 from a services agency to a high-touch partnership platform. Based in the Netherlands, serving EU agencies.
+FutureMarketingAI (FMai) is an AI marketing partnership founded by Daley. The product was repositioned in April 2026 from a services agency to a high-touch partnership platform. FutureMarketingAI OÜ is an Estonian company in Tallinn that works remotely, for agencies in the Netherlands and the rest of the EU.
 
 Unlike a self-serve SaaS, FMai has application-gated onboarding and 3 spots at the introductory price, until and including 31 January 2027. Every engagement starts with the Apply form at https://future-marketing.ai/nl/apply and is reviewed by Daley personally within 3 business days. This is deliberate: quality of partnership is the product.
 
@@ -15,7 +15,7 @@ Key facts:
 - Brand: FMai (FutureMarketingAI)
 - Canonical website: https://future-marketing.ai
 - Founder: Daley
-- Location: Netherlands (EU)
+- Location: Tallinn, Estonia (EU), working remotely
 - Languages: Dutch (source of truth), English
 - Company type: AI marketing partnership for agencies
 - Target market: marketing agencies in NL and the EU with 5 to 20 people managing 5 to 15 client brands
@@ -294,7 +294,7 @@ Step 6, Quarterly Strategy plus Annual Retrospective: quarterly check-ins on wha
 
 ## Founder
 
-Daley is the founder of FutureMarketingAI. Native Dutch speaker, based in the Netherlands. Technical builder who personally architects every system. Every partnership is reviewed by Daley directly. Contact: hello@future-marketing.ai. LinkedIn: https://www.linkedin.com/company/futuremarketingai.
+Daley is the founder of FutureMarketingAI. Native Dutch speaker. Technical builder who personally architects every system. Every partnership is reviewed by Daley directly. Contact: hello@future-marketing.ai. LinkedIn: https://www.linkedin.com/company/futuremarketingai.
 
 ## Data and control
 
