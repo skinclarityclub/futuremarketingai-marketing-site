@@ -1677,7 +1677,7 @@
       "email_label": "Email",
       "email_address": "hello@future-marketing.ai",
       "location_label": "Location",
-      "location_text": "Netherlands (remote-first)",
+      "location_text": "Tallinn, Estonia. We work remotely.",
       "response_time_label": "Response time",
       "response_time_text": "Within 1 to 2 business days"
     },
@@ -1717,7 +1717,7 @@
           },
           "subscription_terms": {
             "title": "2. Subscription terms",
-            "content": "Services are offered on a monthly subscription basis. The current offer is Clyde at the introductory price: EUR 1,297 per month excluding VAT for up to 5 active client brands (workspaces), above that EUR 199 per extra client brand per month up to a maximum of 15, with 1,500 credits per active client brand per month in one pool for the agency. Onboarding costs EUR 0. This offer applies to subscriptions taken out no later than 31 January 2027. The price is fixed for 12 paid months. After that an agency on the introductory price pays 30% below the regular price in force at that time, as long as the subscription runs without a break; until a regular price exists, the introductory price continues. Usage is measured in credits; included credits expire at the end of the month. Extra credits can be purchased in packs (500 for EUR 40, 2,000 for EUR 160, 5,000 for EUR 400, excluding VAT) and stay valid for 12 months. AI video, voice-over and ads are not included. Existing agreements keep the terms agreed in them. Billing takes place monthly in advance. You can cancel your subscription monthly with 30 days written notice, effective at the end of the current billing period."
+            "content": "Services are offered on a monthly subscription basis. The current offer is Clyde at the introductory price: EUR 1,297 per month excluding VAT for up to 5 active client brands (workspaces), above that EUR 199 per extra client brand per month up to a maximum of 15, with 1,500 credits per active client brand per month in one pool for the agency. Onboarding costs EUR 0. This offer applies to subscriptions taken out no later than 31 January 2027. The price is fixed for 12 paid months. After that an agency on the introductory price pays 30% below the regular price in force at that time, as long as the subscription runs without a break; until a regular price exists, the introductory price continues. Usage is measured in credits; included credits expire at the end of the month. Extra credits can be purchased in packs (500 for EUR 40, 2,000 for EUR 160, 5,000 for EUR 400, excluding VAT) and stay valid for 12 months. AI video, voice-over and ads are not included. Existing agreements keep the terms agreed in them. Billing takes place monthly in advance. You can cancel your subscription per month, in writing and before the next period. The cancellation takes effect at the end of the current billing period."
           },
           "ai_output_disclaimer": {
             "title": "3. AI output disclaimer",
@@ -1733,7 +1733,7 @@
           },
           "termination": {
             "title": "6. Termination",
-            "content": "Either party may terminate the subscription with 30 days written notice. Upon termination, we send you an export of your data within 30 calendar days. After that, all agency data, client workspace data and associated content will be permanently deleted from our systems and sub-processors. FutureMarketingAI may terminate your account immediately for material breach of these terms, including non-payment exceeding 30 days."
+            "content": "You can cancel your subscription per month, in writing and before the next period. The cancellation takes effect at the end of the current billing period. If we terminate the subscription, we do so in writing and with 30 days notice. Upon termination, we send you an export of your data within 30 calendar days. After that, all agency data, client workspace data and associated content will be permanently deleted from our systems and sub-processors. FutureMarketingAI may terminate your account immediately for material breach of these terms, including non-payment exceeding 30 days."
           },
           "governing_law": {
             "title": "7. Governing law and disputes",
@@ -1812,7 +1812,7 @@
         "content": "The information on this website is provided for general information purposes. Any reliance you place on this information is at your own risk."
       }
     },
-    "last_updated": "Last updated: November 27, 2026"
+    "last_updated": "Last updated: December 24, 2026"
   },
   "trust": {
     "meta": {
