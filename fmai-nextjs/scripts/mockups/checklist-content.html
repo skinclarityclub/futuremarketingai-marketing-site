@@ -110,8 +110,8 @@
   }
   .question {
     border-left: 3px solid #00d4aa;
-    padding: 3mm 0 3mm 5mm;
-    margin-bottom: 4mm;
+    padding: 1.8mm 0 1.8mm 5mm;
+    margin-bottom: 2.5mm;
     counter-increment: qno;
   }
   .question::before {
@@ -123,11 +123,10 @@
     display: flex;
     gap: 3mm;
     margin-top: 1mm;
-    margin-bottom: 1mm;
   }
   .scoring-row span {
-    width: 7mm;
-    height: 7mm;
+    width: 6mm;
+    height: 6mm;
     border: 1px solid #d1d5db;
     border-radius: 1mm;
     display: inline-flex;
@@ -194,21 +193,6 @@
     text-decoration: none;
     margin-top: 5mm;
   }
-  .placeholder-stamp {
-    position: fixed;
-    top: 50mm;
-    right: -10mm;
-    transform: rotate(35deg);
-    background: #f5a623;
-    color: #0a0d14;
-    padding: 2mm 14mm;
-    font-size: 10pt;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    opacity: 0.18;
-    pointer-events: none;
-    z-index: 99;
-  }
 </style>
 </head>
 <body>
@@ -216,7 +200,6 @@
 <!-- PAGE 1 — COVER + INTRO -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <div class="label">FutureMarketingAI · NL Bureau-editie</div>
   <h1>AI Readiness Checklist voor Nederlandse marketingbureaus</h1>
   <p class="lede">
@@ -257,7 +240,6 @@
 <!-- PAGE 2 — CATEGORIES 1 + 2 -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <h2>Categorie 1: Data-hygiëne</h2>
   <div class="questions">
     <div class="question">
@@ -315,7 +297,6 @@
 <!-- PAGE 3 — CATEGORIES 3 + 4 -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <h2>Categorie 3: Team AI-vaardigheid</h2>
   <div class="questions">
     <div class="question">
@@ -373,7 +354,6 @@
 <!-- PAGE 4 — SCORING -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <h1 style="font-size: 26pt; margin-bottom: 6mm;">Jouw score</h1>
   <p class="lede">
     Tel je punten per categorie. Maximum is 25 per categorie, totaal 100.
@@ -426,7 +406,6 @@
 <!-- PAGE 5 — TIER ACTION GUIDES (1/2) -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <h1 style="font-size: 26pt; margin-bottom: 8mm;">Je actieplan</h1>
 
   <div class="tier">
@@ -459,33 +438,29 @@
 <!-- PAGE 6 — TIER ACTION GUIDES (2/2) -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <div class="tier">
     <span class="tier-band tier-operator">61 — 100 OPERATOR</span>
     <h3>Vier acties voor de komende 90 dagen</h3>
     <ul class="actions">
       <li>Audit waar handwerk nog dominant is in jouw operatie. Welke 3 taken vragen meer dan 10 uur per week en zijn AI-geschikt?</li>
       <li>Definieer een outcome-fee model voor minstens twee klanten. Cijfer op kost-per-merk per maand, niet op uren.</li>
-      <li>Schrijf een interne AI-no-go-lijst. Wat doe je nooit, ook al kan het. Deel met klanten als E-E-A-T-signaal.</li>
+      <li>Schrijf een interne AI-no-go-lijst. Wat doe je nooit, ook al kan het. Deel hem met klanten.</li>
       <li>Kijk naar je commercieel model. Welk omzet-deel zit op werk dat in 2027 niet meer 100 EUR per uur waard is?</li>
     </ul>
   </div>
 
   <h2 style="margin-top: 14mm;">Wat we hier wel zeggen</h2>
   <p>
-    Dit document zit niet vol marketing-fluff. Wat hier staat is wat we dagelijks
-    bij Nederlandse bureaus zien werken. We zijn zelf een bureau, geen tooling-bedrijf:
-    de checklist is gebouwd vanuit operationele praktijk, niet vanuit een
-    productdemo.
+    Dit document zit niet vol marketing-fluff. De vragen komen uit ons eigen
+    werk met Clyde voor meerdere merken, niet uit een productdemo.
   </p>
 
   <h2>Wat we hier niet zeggen</h2>
   <p>
     We zeggen niet dat AI alles oplost. We zeggen niet dat een tool de tone-of-voice
     van je merken vanzelf kent. We zeggen niet dat je morgen je freelancers kan
-    laten gaan. Wat we wel zeggen: er valt minimaal vijf uur per week per merk
-    te besparen aan repetitief werk, en die tijd kan je verkopen of in strategie
-    stoppen.
+    laten gaan. Wat we wel zeggen: de tijd die nu in repetitief werk zit,
+    kan je ook verkopen of in strategie stoppen.
   </p>
 
   <div class="footer">
@@ -497,7 +472,6 @@
 <!-- PAGE 7 — CTA -->
 <div class="page">
   <div class="header-band"></div>
-  <div class="placeholder-stamp">PLACEHOLDER · v1 MOCKUP</div>
   <h1 style="font-size: 26pt;">Volgende stap</h1>
   <p class="lede">
     Heb je je score? Wil je een tweede paar ogen op je actieplan, of een
@@ -514,18 +488,10 @@
     <a href="https://future-marketing.ai/apply" class="button">future-marketing.ai/apply</a>
   </div>
 
-  <h2 style="margin-top: 14mm;">Founding Partner programma</h2>
-  <p>
-    Tien partners worden Founding Partner van FutureMarketingAI: één-tijds
-    EUR 997 voor levenslange Founding-tier toegang. Eén plek bezet, negen
-    open. Voorwaarden en details op
-    <span class="accent">future-marketing.ai/founding-member</span>.
-  </p>
-
-  <h2>Vragen?</h2>
+  <h2 style="margin-top: 14mm;">Vragen?</h2>
   <p>
     Mail naar <span class="accent">hello@future-marketing.ai</span> of plan
-    direct via de bovenstaande knop. We antwoorden binnen één werkdag.
+    direct via de bovenstaande knop. We antwoorden binnen 1 tot 2 werkdagen.
   </p>
 
   <div class="footer">
