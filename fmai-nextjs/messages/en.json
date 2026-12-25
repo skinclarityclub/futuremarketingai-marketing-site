@@ -1432,7 +1432,7 @@
           "eyebrow": "Social media",
           "name": "GoSocio",
           "what": "An AI tool for social media: create posts, images and video, schedule them and publish directly to six networks.",
-          "pickThem": "You only need social, want to publish to six networks today, or have a small budget.",
+          "pickThem": "You only need social, or have a small budget.",
           "pickClyde": "You want more than social, such as research, reporting, blogs and leads per client, and you let your client approve in their own environment."
         },
         "aidelly": {
@@ -2108,8 +2108,8 @@
           "answer": "On Instagram: in comments under posts and in DMs. Every lead lands in the same lead list as your other leads."
         },
         "q3": {
-          "question": "Which tiers include this?",
-          "answer": "On every tier, with a monthly limit on the number of DMs. The limit per tier is in the table on the pricing page."
+          "question": "Is the DM volume included in the introductory price?",
+          "answer": "No, DM volume is not included in the introductory price."
         },
         "q4": {
           "question": "How does this start?",
@@ -2235,7 +2235,7 @@
   "skills-ad-manager": {
     "meta": {
       "title": "Ad Manager. Create and track Meta ads | Clyde",
-      "description": "Create static and video ads for Meta, queue them for approval and track each ad on conversions, ROAS and ad fatigue. 10 credits static, 20 credits video."
+      "description": "Create static and video ads for Meta, queue them for approval and track each ad on conversions, ROAS and ad fatigue."
     },
     "hero": {
       "eyebrow": "Ad Manager",
@@ -3294,7 +3294,7 @@
   "skills-email-management": {
     "meta": {
       "title": "Email Management. Inbox classification | Clyde",
-      "description": "Clyde classifies your Gmail or Outlook inbox, applies labels, tells you every morning what came in and drafts replies per brand. 5 credits per action."
+      "description": "Clyde classifies your Gmail or Outlook inbox, applies labels, tells you every morning what came in and drafts replies per brand."
     },
     "hero": {
       "eyebrow": "Email Management",

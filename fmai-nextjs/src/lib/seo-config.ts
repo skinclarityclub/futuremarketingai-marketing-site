@@ -86,6 +86,8 @@ export function pageDate(locale: string, path: string) {
 }
 
 export const PAGE_DATES: Record<string, string> = {
+  // 2026-12-26: a wrong FAQ answer, two metas with credit rates and one GoSocio reason left /skills/lead-qualifier,
+  // /skills/email-management, /skills/ad-manager and /alternatives. Move these to the merge day if it slips.
   '/nl/assessment': '2026-12-14',
   '/nl/skills/strategy': '2026-12-14',
   '/nl/contact': '2026-12-14',
@@ -119,15 +121,15 @@ export const PAGE_DATES: Record<string, string> = {
   // Move these to the merge day if it slips.
   '/skills/social-media': '2026-11-09',
   '/skills/blog-factory': '2026-11-09',
-  '/skills/ad-manager': '2026-11-10',
+  '/skills/ad-manager': '2026-12-26',
   // 2026-11-08 golf 9a: the hub became Wat Clyde maakt, /skills/strategy is new, lead-qualifier lost its chat demo,
   // and the skill count left /, /pricing (matrix rows) and the terms. Move these to the merge day if it slips.
   '/skills/strategy': '2026-11-08',
-  '/skills/lead-qualifier': '2026-11-10',
-  '/skills/email-management': '2026-11-10',
+  '/skills/lead-qualifier': '2026-12-26',
+  '/skills/email-management': '2026-12-26',
   '/skills/clyde': '2026-11-08',
   '/pricing': '2026-11-10',
-  '/alternatives': '2026-11-10',
+  '/alternatives': '2026-12-26',
   '/about': '2026-11-10',
   '/contact': '2026-11-10',
   '/how-it-works': '2026-11-10',

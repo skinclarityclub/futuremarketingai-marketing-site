@@ -733,7 +733,7 @@
           "eyebrow": "Social media",
           "name": "GoSocio",
           "what": "An AI tool for social media: create posts, images and video, schedule them and publish directly to six networks.",
-          "pickThem": "You only need social, want to publish to six networks today, or have a small budget.",
+          "pickThem": "You only need social, or have a small budget.",
           "pickClyde": "You want more than social, such as research, reporting, blogs and leads per client, and you let your client approve in their own environment."
         },
         "aidelly": {
@@ -1409,8 +1409,8 @@
           "answer": "En Instagram: en comentarios bajo los posts y en DMs. Cada lead llega a la misma lista que tus otros leads."
         },
         "q3": {
-          "question": "Which tiers include this?",
-          "answer": "On every tier, with a monthly limit on the number of DMs. The limit per tier is in the table on the pricing page."
+          "question": "Is the DM volume included in the introductory price?",
+          "answer": "No, DM volume is not included in the introductory price."
         },
         "q4": {
           "question": "How does this start?",
@@ -1536,7 +1536,7 @@
   "skills-ad-manager": {
     "meta": {
       "title": "Ad Manager. Crear y seguir anuncios de Meta | Clyde",
-      "description": "Crea anuncios estáticos y de vídeo para Meta, los deja listos para tu aprobación y sigue cada anuncio por conversiones, ROAS y fatiga publicitaria. 10 créditos estático, 20 vídeo."
+      "description": "Crea anuncios estáticos y de vídeo para Meta, los deja listos para tu aprobación y sigue cada anuncio por conversiones, ROAS y fatiga publicitaria."
     },
     "hero": {
       "eyebrow": "Ad Manager",
@@ -2595,7 +2595,7 @@
   "skills-email-management": {
     "meta": {
       "title": "Email Management. Clasificar la bandeja de entrada | Clyde",
-      "description": "Clyde clasifica tu bandeja de Gmail u Outlook, pone etiquetas, te avisa cada mañana de lo que ha llegado y redacta borradores de respuesta por marca. 5 créditos por acción."
+      "description": "Clyde clasifica tu bandeja de Gmail u Outlook, pone etiquetas, te avisa cada mañana de lo que ha llegado y redacta borradores de respuesta por marca."
     },
     "hero": {
       "eyebrow": "Email Management",

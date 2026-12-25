@@ -1432,7 +1432,7 @@
           "eyebrow": "Social media",
           "name": "GoSocio",
           "what": "Een AI-tool voor social media: posts, beeld en video maken, inplannen en zelf publiceren op zes netwerken.",
-          "pickThem": "Je alleen social nodig hebt, nu al op zes netwerken wilt publiceren, of een klein budget hebt.",
+          "pickThem": "Je alleen social nodig hebt, of een klein budget hebt.",
           "pickClyde": "Je meer wilt dan social, zoals research, rapportage, blogs en leads per klant, en je klant zelf laat goedkeuren in zijn eigen omgeving."
         },
         "aidelly": {
@@ -2108,8 +2108,8 @@
           "answer": "Op Instagram: in reacties onder posts en in DM's. Elke lead komt in dezelfde leadlijst als je andere leads."
         },
         "q3": {
-          "question": "Op welke tiers is dit beschikbaar?",
-          "answer": "Op elke tier, met een maandlimiet op het aantal DM's. De limiet per tier staat in de tabel op de prijspagina."
+          "question": "Zit het DM-volume in de introductieprijs?",
+          "answer": "Nee, DM-volume is niet inbegrepen in de introductieprijs."
         },
         "q4": {
           "question": "Hoe start dit?",
@@ -2235,7 +2235,7 @@
   "skills-ad-manager": {
     "meta": {
       "title": "Ad Manager. Meta-ads maken en volgen | Clyde",
-      "description": "Statische en video-ads voor Meta maken, klaarzetten ter goedkeuring en per ad volgen op conversies, ROAS en ad-fatigue. 10 credits statisch, 20 video."
+      "description": "Statische en video-ads voor Meta maken, klaarzetten ter goedkeuring en per ad volgen op conversies, ROAS en ad-fatigue."
     },
     "hero": {
       "eyebrow": "Ad Manager",
@@ -3294,7 +3294,7 @@
   "skills-email-management": {
     "meta": {
       "title": "Email Management. Inbox classificeren | Clyde",
-      "description": "Clyde classificeert je Gmail- of Outlook-inbox, zet labels, meldt elke ochtend wat binnenkwam en schrijft conceptantwoorden per merk. 5 credits per actie."
+      "description": "Clyde classificeert je Gmail- of Outlook-inbox, zet labels, meldt elke ochtend wat binnenkwam en schrijft conceptantwoorden per merk."
     },
     "hero": {
       "eyebrow": "Email Management",
