@@ -1,5 +1,5 @@
 /**
- * Generates a placeholder NL Bureau AI Readiness Checklist PDF.
+ * Generates the NL Bureau AI Readiness Checklist PDF.
  *
  * Uses the existing Playwright Chromium runtime to render a self-contained HTML
  * document to PDF. Content is real (20 questions, 4 categories, 3-tier action
@@ -24,8 +24,8 @@ const page = await browser.newPage()
 await page.setContent(html, { waitUntil: 'networkidle' })
 await page.pdf({
   path: OUT,
-  format: 'A4',
-  margin: { top: '20mm', bottom: '20mm', left: '18mm', right: '18mm' },
+  // the pages are A4 with their own padding: a print margin on top pushes them over and leaves nearly empty pages
+  preferCSSPageSize: true,
   printBackground: true,
 })
 await browser.close()
