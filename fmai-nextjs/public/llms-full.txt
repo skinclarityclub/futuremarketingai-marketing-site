@@ -48,13 +48,13 @@ The hub is https://future-marketing.ai/nl/skills (What Clyde makes). There is no
 
 ### Social Media Manager (Live)
 
-The Social Media Manager runs the content process from idea to publication: captions in the brand voice, a content calendar per account, carousels in the house style and performance per post. Publishes to Instagram, Facebook, LinkedIn, X, Threads, TikTok and YouTube after approval.
+The Social Media Manager runs the content process from idea to publication: captions in the brand voice, a content calendar per account, carousels in the house style and performance per post on Instagram, Threads, YouTube and X. Publishes to Instagram, Facebook, LinkedIn, X, Threads, TikTok and YouTube after approval.
 
 Capabilities:
 - AI-generated captions in brand voice
 - Scheduling for Instagram, Facebook, LinkedIn, X, Threads, TikTok and YouTube
 - Content calendar with drag and drop
-- Engagement tracking per post
+- Engagement tracking per post on Instagram, Threads, YouTube and X
 - Carousels in the house style
 - Hashtag strategy per brand
 
