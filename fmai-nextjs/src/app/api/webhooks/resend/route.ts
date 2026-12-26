@@ -67,8 +67,9 @@ function extractRecipientEmails(to: unknown): string[] {
   return []
 }
 
-async function markRecipientsUnsubscribed(emails: string[], reason: string): Promise<void> {
-  if (emails.length === 0) return
+/** False when the write failed. */
+async function markRecipientsUnsubscribed(emails: string[], reason: string): Promise<boolean> {
+  if (emails.length === 0) return true
   const { error } = await supabaseAdmin
     .from('newsletter_consents')
     .update({ status: 'unsubscribed', unsubscribed_at: new Date().toISOString() })
@@ -81,6 +82,7 @@ async function markRecipientsUnsubscribed(emails: string[], reason: string): Pro
       error: error.message,
     })
   }
+  return !error
 }
 
 export async function POST(request: NextRequest) {
@@ -138,6 +140,17 @@ export async function POST(request: NextRequest) {
     if (UNSUBSCRIBE_EVENTS.has(type)) {
       const recipients = extractRecipientEmails(data.to)
       await markRecipientsUnsubscribed(recipients, type)
+    }
+  }
+
+  // A click on the unsubscribe link (https://resend.com/docs/webhooks/contacts/updated). The same event comes with
+  // `false` on other changes to a contact, such as our own confirmation, and then changes nothing here. No check on the
+  // list: a contact is unsubscribed for the whole account, so whichever list it was, our newsletter no longer arrives.
+  const contact = event.data ?? {}
+  if (type === 'contact.updated' && contact.unsubscribed === true) {
+    // Not stored is not received: Resend then sends the event again.
+    if (!(await markRecipientsUnsubscribed(extractRecipientEmails(contact.email), type))) {
+      return NextResponse.json({ error: 'Not stored' }, { status: 500 })
     }
   }
 
