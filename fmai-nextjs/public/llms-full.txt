@@ -38,7 +38,7 @@ People. Team members are assigned to clients and see what is ready, what waits f
 
 Entrances. The dashboard for the complete picture. WhatsApp on the go: ask Clyde how things stand, he reports himself when something deviates or waits for you, and the SEO report arrives every Friday. Content is approved in the dashboard or in the web app. Clyde installs as a web app on the home screen of your phone, without an app store, for the agency and for its client.
 
-From post to lead. When someone comments on Instagram with the keyword you chose, Clyde sends a DM with your text; other DMs get an answer from that brand's knowledge or go to the inbox. The DM contains a tracked link, so every click counts for the right client (bots and link scanners excluded). When the form on the client's site is connected, you see how many requests came in through such a link, and per Instagram account where people drop off.
+From post to lead. When someone comments on Instagram with the keyword you chose, Clyde sends a DM with your text. The DM contains a tracked link, so every click counts for the right client (bots and link scanners excluded). When the form on the client's site is connected, you see how many requests came in through such a link, and per Instagram account where people drop off. Every answer Clyde writes himself first sits as a draft in the inbox. You approve it or edit it. In a DM conversation, his first own answer says that he is AI.
 
 Memory per client. Clyde remembers the conversation, memories from conversations and feedback, and the strategy and research per client. Memories are consolidated daily. Memories about a client belong to that agency and that client.
 

@@ -1341,7 +1341,7 @@
       },
       "feature3": {
         "title": "Tú tienes el control",
-        "body": "Cada respuesta de Clyde queda primero como borrador en la bandeja. Tú la apruebas, la editas o dejas que responda solo. En su primer mensaje dice que es IA."
+        "body": "Cada respuesta que escribe Clyde queda primero como borrador en la bandeja. Tú la apruebas o la editas. En una conversación por DM, su primera respuesta propia dice que es IA."
       },
       "feature4": {
         "title": "Leads en una sola lista",
