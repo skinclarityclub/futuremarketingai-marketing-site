@@ -137,7 +137,8 @@ export async function POST(request: NextRequest) {
   if (existing) {
     const { error: updateError } = await supabaseAdmin
       .from('newsletter_consents')
-      .update({ token, locale, status: 'pending' })
+      // The new link gets the full 30 days before an unconfirmed sign-up is deleted.
+      .update({ token, locale, status: 'pending', created_at: new Date().toISOString() })
       .eq('id', existing.id)
     if (updateError) {
       console.error('[newsletter/resend-confirm] supabase update failed', updateError)
