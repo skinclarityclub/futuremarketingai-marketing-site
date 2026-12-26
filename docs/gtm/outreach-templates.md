@@ -11,6 +11,8 @@ source: Phase 05 GTM Research
 
 # 5-Touch LinkedIn Outreach Sequence
 
+> **Buiten het aanbod (17-12-2026):** de algemene cijfers en ervaringsclaims in dit document (bereik, respons, aantallen bureaus, werkervaring, algoritme-aannames) zijn niet gecontroleerd en horen niet bij het aanbod dat de site noemt. Zie `docs/gtm/AANBOD-OPVOLGLIJST-2026-12-17.md`. Controleer ze voor je iets publiceert.
+
 Complete outreach templates for the founding member campaign. All templates in Dutch (primary) and English (secondary). Use [placeholders] for personalization.
 
 ## Before You Start: The 3-Touch Rule
@@ -78,11 +80,11 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 ### Template (NL)
 
-> Hoi [naam], ik zag je post over [onderwerp] -- herkenbaar. Ik bouw een AI marketing medewerker specifiek voor bureaus zoals [bureau naam]. Leuk om te connecten!
+> Hoi [naam], ik zag je post over [onderwerp] -- herkenbaar. Ik bouw Clyde, een AI-collega voor marketingbureaus zoals [bureau naam]. Leuk om te connecten!
 
 ### Template (EN)
 
-> Hi [name], saw your post about [topic] -- resonated with me. Building an AI marketing employee specifically for agencies like [agency]. Would be great to connect.
+> Hi [name], saw your post about [topic] -- resonated with me. Building Clyde, an AI colleague for marketing agencies like [agency]. Would be great to connect.
 
 **Personalization checklist:**
 
@@ -133,44 +135,44 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 ## Touch 4: Soft Pitch (Day 10-14)
 
-**Action:** Reference the conversation so far. Introduce the founding member offer.
+**Action:** Reference the conversation so far. Introduce the introductory offer (3 spots; the live pricing page is leading, see call-script-AUDIT-2026-12-17).
 
 **Rules:**
 
 - Only send if they responded to Touch 3 (or showed interest)
 - If no response to Touch 3, skip to Touch 5
 - Reference something specific from your conversation
-- Mention the 10-spot scarcity and price
-- Offer a 15-minute demo call, no obligation
+- Mention the 3 spots and the price (EUR 1.297 per month excl. VAT for 5 client brands); only say spots are left if it is true (`FOUNDING_SPOTS_TAKEN`)
+- Offer a 30-minute call, no obligation
 - Attach demo video if available
 
 ### Template (NL)
 
 > [Naam], naar aanleiding van ons gesprek over [onderwerp] -- ik denk dat dit relevant voor jullie is.
 
-> Ik ben nu 10 founding member plekken aan het vullen voor bureaus die als eerste een AI marketing medewerker willen inzetten. Alle 6 vaardigheden inbegrepen (content, social media, ads, leads, voice, reporting) voor EUR 997/mo -- normaal EUR 1.997.
+> Ik heb 3 plekken voor de introductieprijs, voor bureaus die als eerste met Clyde willen werken. Clyde doet per klantmerk de strategie, content, planning en, bij klanten met de rapportagevaardigheid, het weekrapport; jij keurt alles goed voordat het live gaat. EUR 1.297 per maand excl. btw voor 5 klantmerken, EUR 199 per extra merk per maand, tot 15 klantmerken. De prijs staat 12 betaalde maanden vast, en je zegt per maand op.
 
-> Founding members krijgen directe lijn met mij, maandelijkse strategie-call, en de prijs ligt levenslang vast.
+> Je krijgt een directe WhatsApp-lijn met mij. Advertenties, AI-video en voice-over zitten er niet in.
 
-> Zou je een korte demo willen zien? 15 min, geen verplichtingen. [Link naar demo video of Calendly]
+> Zullen we 30 minuten bellen? Dan zie je wat Clyde voor je klanten doet. [Link naar demo video of Calendly]
 
 ### Template (EN)
 
 > [Name], following up on our conversation about [topic] -- I think this might be relevant for you.
 
-> I'm filling 10 founding member spots for agencies that want to be first to deploy an AI marketing employee. All 6 skills included (content, social media, ads, leads, voice, reporting) at EUR 997/mo -- normally EUR 1,997.
+> I have 3 spots at the introductory price for agencies that want to work with Clyde first. Clyde handles strategy, content, scheduling and, for clients with the reporting skill, the weekly report per client brand; you approve everything before it goes live. EUR 1,297 per month excl. VAT for 5 client brands, EUR 199 per extra brand per month, up to 15 client brands. The price is fixed for 12 paid months, and you cancel month by month.
 
-> Founding members get a direct line with me, monthly strategy call, and locked pricing for life.
+> You get a direct WhatsApp line with me. Ads, AI video and voice-over are not included.
 
-> Would you like a quick demo? 15 min, no obligations. [Link to demo video or Calendly]
+> Shall we talk for 30 minutes? You'll see what Clyde does for your clients. [Link to demo video or Calendly]
 
 **Personalization checklist:**
 
 - [ ] Referenced previous conversation point
-- [ ] Mentioned all 6 skills
-- [ ] Included EUR 997 price and EUR 1,997 comparison
-- [ ] Mentioned 10 spots (scarcity)
-- [ ] Offered 15-min call, no obligation
+- [ ] Named what is in (strategy, content, approval, weekly report where reporting is on) and what is not (ads, AI video, voice-over)
+- [ ] Included EUR 1.297 for 5 brands; the regular price only as an expectation (about EUR 2.400-2.500), never as a fixed price
+- [ ] Mentioned 3 spots (true while 0 of 3 are taken; check `FOUNDING_SPOTS_TAKEN`)
+- [ ] Offered 30-min call, no obligation
 - [ ] Included demo video link or booking link
 
 ---
@@ -188,15 +190,15 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 ### Template A: No Response (NL)
 
-> Hoi [naam], snap dat het druk is. Wilde even laten weten dat er nog [X] van de 10 founding member plekken beschikbaar zijn. Mocht het een kwestie van timing zijn -- ik houd een plek open tot [datum, 7 dagen uit].
+> Hoi [naam], snap dat het druk is. Wilde even laten weten dat er nog [X] van de 3 plekken voor de introductieprijs beschikbaar zijn. Ik kan een plek niet vasthouden, maar als je vragen hebt bel ik graag even terug.
 
-> Geen druk, maar wilde het je niet laten missen. Als het nu niet past, helemaal prima -- ik wens jullie bij [bureau naam] veel succes!
+> Geen druk. Als het nu niet past, helemaal prima -- ik wens jullie bij [bureau naam] veel succes!
 
 ### Template A: No Response (EN)
 
-> Hi [name], totally understand things get busy. Just wanted to let you know there are still [X] of 10 founding member spots available. If it's a matter of timing -- I can hold a spot until [date, 7 days out].
+> Hi [name], totally understand things get busy. Just wanted to let you know there are still [X] of the 3 spots at the introductory price available. I can't hold a spot, but happy to call back if you have questions.
 
-> No pressure at all, but didn't want you to miss it. If now isn't the right time, completely fine -- wishing you and [agency name] all the best!
+> No pressure. If now isn't the right time, completely fine -- wishing you and [agency name] all the best!
 
 ### Template B: Responded But Not Committed (NL)
 
@@ -204,7 +206,7 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 > [Bezwaar-specifiek antwoord -- zie objectie handling sectie hieronder]
 
-> Zullen we even 15 minuten bellen zodat ik het kan laten zien? Dan kun je zelf beoordelen. [Calendly link]
+> Zullen we even 30 minuten bellen zodat ik het kan laten zien? Dan kun je zelf beoordelen. [Calendly link]
 
 ### Template B: Responded But Not Committed (EN)
 
@@ -212,7 +214,7 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 > [Objection-specific response -- see objection handling section below]
 
-> Shall we jump on a 15-min call so I can show you? You can judge for yourself. [Calendly link]
+> Shall we jump on a 30-min call so I can show you? You can judge for yourself. [Calendly link]
 
 ### Template C: Said No (NL)
 
@@ -226,7 +228,7 @@ This lifts connection acceptance rates by ~32% and DM response rates significant
 
 - [ ] Adapted template based on response status (A, B, or C)
 - [ ] Used honest scarcity numbers
-- [ ] Set a specific date for deadline (not vague)
+- [ ] Do not set a deadline or hold a spot (the site has no reservation); only state the real number of spots left
 - [ ] Respected their decision if they declined
 - [ ] Named their agency
 
@@ -258,65 +260,65 @@ After each touch, update `target-agencies.csv` with the correct stage:
 
 The 5 most common objections with responses in Dutch and English. Use these in Touch 5 (Template B) or during demo calls.
 
-### 1. "EUR 997/mo is veel" (Price)
+### 1. "EUR 1.297 per maand is veel" (Price)
 
 **NL:**
 
-> Begrijpelijk. Ter vergelijking: een junior marketeer kost EUR 3.000-5.000 per maand, werkt 40 uur per week, heeft vakantie en wordt ziek. De AI Marketing Medewerker werkt 24/7 voor een derde van die kosten. En als founding member zit je levenslang op dit tarief -- het reguliere tarief wordt EUR 1.997/mo.
+> Begrijpelijk. Reken het per klantmerk: bij 5 klantmerken is het ongeveer EUR 259 per maand, met strategie, content, goedkeuring, publicatie en, bij klanten met de rapportagevaardigheid, rapportage. En je prijs staat 12 betaalde maanden vast. Daarna betaal je 30% onder de reguliere prijs, zolang je klant blijft.
 
 **EN:**
 
-> Understandable. For context: a junior marketer costs EUR 3,000-5,000 per month, works 40 hours a week, takes holidays, and calls in sick. The AI Marketing Employee works 24/7 for a third of that cost. And as a founding member, you lock in this rate for life -- the regular rate is EUR 1,997/mo.
+> Understandable. Per client brand it is about EUR 259 a month at 5 brands, covering strategy, content, approval, publishing and, for clients with the reporting skill, reporting. And your price is fixed for 12 paid months, then 30% below the regular price while you stay.
 
-**Key angle:** Compare to hiring cost, not to tool cost. This is an employee replacement, not a SaaS subscription.
+**Key angle:** Reken per klantmerk, bij 5 merken. Geen vergelijking met een salaris (niet te bewijzen) en geen levenslange prijs (de site zegt 12 betaalde maanden).
 
 ### 2. "AI kwaliteit is niet goed genoeg" (Quality)
 
 **NL:**
 
-> Terecht dat je dat vraagt. Laat me het je laten zien met jullie eigen klantdata. We kunnen een pilot van 2 weken doen waarbij je de output zelf beoordeelt. No strings attached. Wat je ook gaat zien: de AI is getraind op jouw merk, jouw tone-of-voice, en jouw klantdata -- het is geen generiek ChatGPT.
+> Terecht dat je dat vraagt. Niets gaat live zonder jouw akkoord, dus je beoordeelt elk stuk zelf. In de onboarding leest Clyde per klant het merk en stemmen we de merkstem samen af tot hij klopt, maximaal drie rondes per merk.
 
 **EN:**
 
-> Fair question. Let me show you with your own client data. We can do a 2-week pilot where you evaluate the output yourself. No strings attached. What you'll also see: the AI is trained on your brand, your tone of voice, and your client data -- this isn't generic ChatGPT.
+> Fair question. Nothing goes live without your approval, so you judge every piece yourself. In onboarding Clyde reads each client's brand and we tune the brand voice together until it fits, up to three rounds per brand.
 
-**Key angle:** Offer to prove it with their data. Shift from abstract quality concern to concrete demonstration.
+**Key angle:** Laat zien dat het bureau elk stuk zelf goedkeurt. Geen pilot en geen "getraind" beloven; de site kent geen proefperiode.
 
 ### 3. "Ik heb geen tijd" (Time)
 
 **NL:**
 
-> Dat snap ik -- en dat is precies het probleem dat we oplossen. Founding members krijgen white-glove onboarding: wij configureren alles. Jij hoeft niks te leren of in te richten. Na setup kost het je 15 minuten per maand voor een feedback call. De rest draait automatisch.
+> Dat snap ik. Ik zet de start van vier weken met je op, zonder kosten. Het vraagt ongeveer tien uur van jouw tijd in de eerste maand, en daarna ongeveer twee uur per week. Clyde leest per klant het merk en zet pijlers en templates op.
 
 **EN:**
 
-> I get that -- and that's exactly the problem we solve. Founding members get white-glove onboarding: we configure everything. You don't need to learn or set up anything. After setup, it takes 15 minutes per month for a feedback call. The rest runs automatically.
+> I get that. I set up the four-week start with you, at no cost. It takes about ten hours of your time in the first month and about two hours a week after that. Clyde reads each client's brand and sets up pillars and templates.
 
-**Key angle:** They don't have time BECAUSE they need this. White-glove setup removes the onboarding burden.
+**Key angle:** Wees eerlijk over de tijd (ongeveer tien uur in maand 1, daarna twee uur per week); "15 minuten per maand" staat niet op de site.
 
 ### 4. "Wat als ik stop?" (Commitment)
 
 **NL:**
 
-> De minimale looptijd is 6 maanden -- genoeg om echt waarde te ervaren. Daarna is het maandelijks opzegbaar met 30 dagen opzegtermijn. Al je data blijft van jou en wordt binnen 30 dagen geexporteerd als je stopt. Geen lock-in, geen verrassingen.
+> Je zegt per maand op, vóór de volgende periode, zonder boete. Na opzegging krijg je binnen 30 dagen een export van wat Clyde over jouw klanten weet. Let op: stop of pauzeer je, dan vervalt de prijsbescherming.
 
 **EN:**
 
-> The minimum commitment is 6 months -- enough to truly experience the value. After that, it's month-to-month with 30 days notice. All your data stays yours and gets exported within 30 days if you leave. No lock-in, no surprises.
+> You cancel month by month, before the next period, without a penalty. After cancelling you get an export within 30 days. Note: if you stop or pause, the price protection lapses.
 
-**Key angle:** 6 months is fair to prove value. After that, full flexibility. Data ownership is non-negotiable.
+**Key angle:** Geen minimale looptijd. Data blijft van het bureau en wordt binnen 30 dagen geexporteerd.
 
 ### 5. "Ik wil eerst resultaten zien" (Proof)
 
 **NL:**
 
-> Helemaal fair. We werken nu met onze eerste klant (e-commerce merk) en de resultaten zijn veelbelovend. Maar eerlijk: daarom zoeken we founding members. Jullie krijgen de laagste prijs ooit in ruil voor het feit dat jullie mee helpen het product te vormen. Na 30 dagen kijken we samen of het waarde oplevert -- zo niet, dan praten we.
+> Helemaal fair. SkinClarity Club is onze eerste klant; wat daarvan openbaar is staat in de case op de site. Ik zet elk bureau zelf op in vier weken en daar zit een grens aan, daarom zijn er maar 3 plekken voor de introductieprijs. Je zegt per maand op.
 
 **EN:**
 
-> Completely fair. We're working with our first client (e-commerce brand) now and results are promising. But honestly: that's exactly why we're looking for founding members. You get the lowest price ever in exchange for helping shape the product. After 30 days, we evaluate together whether it's delivering value -- if not, we talk.
+> Completely fair. SkinClarity Club is our first client; what is public is in the case on our site. I set up every agency myself in four weeks and that has a limit, which is why there are only 3 spots at the introductory price. You cancel month by month.
 
-**Key angle:** Acknowledge early stage honestly. Founding member status IS the proof opportunity. Frame it as mutual investment.
+**Key angle:** Noem alleen wat de case-pagina openbaar zegt; geen "resultaten veelbelovend" en geen evaluatie na 30 dagen (niet op de site).
 
 ---
 
@@ -327,6 +329,6 @@ The 5 most common objections with responses in Dutch and English. Use these in T
 3. **Use urgency honestly.** Only state remaining spots if the number is accurate. Dutch buyers detect fake scarcity instantly.
 4. **Match their language.** If their LinkedIn is in Dutch, write in Dutch. If English, write in English.
 5. **Track everything.** Update `target-agencies.csv` after every touch. Record objections and notes.
-6. **DMs are for booking calls, not closing.** Complex B2B sales at EUR 997/mo require a conversation. Push to a 15-minute video call.
+6. **DMs are for booking calls, not closing.** Complex B2B sales at EUR 1.297/mo require a conversation. Push to a 30-minute video call.
 7. **Respect a "no."** One graceful close-out message (Template C), then move on. Reputation matters in a small market like NL.
 8. **Volume over perfection.** Send 10-15 quality outreach sequences per day. Consistency beats optimization.

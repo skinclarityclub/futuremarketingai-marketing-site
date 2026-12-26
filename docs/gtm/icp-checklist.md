@@ -53,7 +53,7 @@ Use this checklist to score every prospective agency before adding them to the o
 | 1     | Serves 2-4 clients             |
 | 0     | Single-client or in-house team |
 
-**Why:** Multi-client agencies need to scale processes across accounts. The AI Marketing Employee multiplies capacity per client.
+**Why:** Multi-client agencies need to scale processes across accounts. Clyde, the AI colleague for agencies, takes preparatory work off the team per client.
 
 ### 5. Digital Maturity
 
@@ -63,7 +63,7 @@ Use this checklist to score every prospective agency before adding them to the o
 | 1     | Uses 1-2 tools                                                                   |
 | 0     | No visible tooling adoption                                                      |
 
-**Why:** Digitally mature agencies understand tool value and have data infrastructure the AI Employee can plug into. Low-maturity agencies need education first.
+**Why:** Digitally mature agencies understand tool value and have data infrastructure Clyde can plug into. Low-maturity agencies need education first.
 
 ### 6. Geography
 
@@ -87,7 +87,7 @@ Use this checklist to score every prospective agency before adding them to the o
 
 Any of the following signals disqualify an agency regardless of score:
 
-- **Creative/branding-only agency** -- No performance or repeatable process focus. AI Employee does not fit their workflow.
+- **Creative/branding-only agency** -- No performance or repeatable process focus. Clyde does not fit their workflow.
 - **One-person freelancer** -- No scaling need, no team to multiply, budget too constrained.
 - **Already has in-house AI team** -- They build their own tools. Not a buyer, potentially a competitor.
 - **Enterprise (50+ employees)** -- Different buying process (procurement, legal review, 6-month sales cycles). Not suited for founding member model.
