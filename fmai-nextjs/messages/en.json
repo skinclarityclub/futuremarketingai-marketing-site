@@ -280,7 +280,7 @@
       "lines": {
         "n1": "Clyde proposes, you decide.",
         "n2": "With the stop moment on, you can still pause a post after your approval, up to four hours before it goes live.",
-        "n3": "If it really has to go quiet, one button pauses everything for a client."
+        "n3": "If it really has to go quiet, one button stops the scheduled posts, DMs and Clyde's messages for a client."
       },
       "sceneDescription": "Under Coming up in For you sits the reel of Dagspa Luwte, which goes live on Wednesday 11 November at 19:00. Pause sends it back to review, and until 18:35 you can still let it go. The Crisis pause card stops everything for Luwte with Pause everything.",
       "screens": {
@@ -321,7 +321,7 @@
         "n14": "Changes",
         "n15": "Weekly report",
         "n16": "I receive the weekly report",
-        "n2": "Clients see your name, logo and colours instead of those of FutureMarketingAI.",
+        "n2": "In the portal, clients see your name, logo and colours.",
         "n3": "White-label on",
         "n4": "Dagspa Luwte",
         "n5": "Dashboard",
@@ -1039,7 +1039,7 @@
       },
       "openStandards": {
         "title": "Common formats",
-        "body": "Connections via standard OAuth; lists such as leads and keyword rankings export as CSV. No proprietary format that locks in your content or client data."
+        "body": "Lists such as leads and keyword rankings export as CSV. No proprietary format that locks in your content or client data."
       },
       "noLockIn": {
         "title": "No lock-in",
@@ -1432,7 +1432,7 @@
           "eyebrow": "Social media",
           "name": "GoSocio",
           "what": "An AI tool for social media: create posts, images and video, schedule them and publish directly to six networks.",
-          "pickThem": "You only need social, want to publish to six networks today, or have a small budget.",
+          "pickThem": "You only need social, or have a small budget.",
           "pickClyde": "You want more than social, such as research, reporting, blogs and leads per client, and you let your client approve in their own environment."
         },
         "aidelly": {
@@ -1574,7 +1574,7 @@
         },
         "channels": {
           "title": "The channels",
-          "text": "You connect them per client in Client settings, by logging in on the platform itself."
+          "text": "You connect them per client in Client settings. We help you with that during onboarding."
         },
         "strategy": {
           "title": "A strategy session",
@@ -1617,7 +1617,7 @@
         },
         "it": {
           "q": "Do I need a developer or IT?",
-          "a": "No. Clyde is an app you log in to, and you connect your clients' channels by logging in on the platform itself."
+          "a": "No. Clyde is an app you log in to, and you connect your clients' channels in Client settings."
         },
         "guide": {
           "q": "Who guides the start?",
@@ -2051,7 +2051,7 @@
       "title": "How it works",
       "step1": {
         "title": "Connect the account",
-        "body": "You connect your client's Instagram account in the app. Clyde works with the brand voice, products and links you set for that client."
+        "body": "We connect your client's Instagram account together with you. Clyde works with the brand voice, products and links you set for that client."
       },
       "step2": {
         "title": "Keywords and links",
@@ -2108,8 +2108,8 @@
           "answer": "On Instagram: in comments under posts and in DMs. Every lead lands in the same lead list as your other leads."
         },
         "q3": {
-          "question": "Which tiers include this?",
-          "answer": "On every tier, with a monthly limit on the number of DMs. The limit per tier is in the table on the pricing page."
+          "question": "Is this included in the price?",
+          "answer": "The skill is. DM volume is not included, and there is no fixed rate per DM yet. Ask about it in the call with Daley."
         },
         "q4": {
           "question": "How does this start?",
@@ -2235,7 +2235,7 @@
   "skills-ad-manager": {
     "meta": {
       "title": "Ad Manager. Create and track Meta ads | Clyde",
-      "description": "Create static and video ads for Meta, queue them for approval and track each ad on conversions, ROAS and ad fatigue. 10 credits static, 20 credits video."
+      "description": "Create static and video ads for Meta, queue them for approval and track each ad on conversions, ROAS and ad fatigue."
     },
     "hero": {
       "eyebrow": "Ad Manager",
@@ -3251,7 +3251,7 @@
       "label": "Three sentences for your client",
       "lines": {
         "l1": "\"We work with Clyde, an AI colleague who prepares and schedules your content.\"",
-        "l2": "\"Nothing goes live before we have checked it and you have approved it in your portal.\"",
+        "l2": "\"Nothing goes live without approval from you or from us. In your portal you can approve, reject or ask for a change yourself.\"",
         "l3": "\"Clyde remembers your brand voice and your feedback, separate from our other clients.\""
       },
       "links": {
@@ -3294,7 +3294,7 @@
   "skills-email-management": {
     "meta": {
       "title": "Email Management. Inbox classification | Clyde",
-      "description": "Clyde classifies your Gmail or Outlook inbox, applies labels, tells you every morning what came in and drafts replies per brand. 5 credits per action."
+      "description": "Clyde classifies your Gmail or Outlook inbox, applies labels, tells you every morning what came in and drafts replies per brand."
     },
     "hero": {
       "eyebrow": "Email Management",
@@ -3748,7 +3748,7 @@
     },
     "review": {
       "title": "Approve or reject, with everything alongside.",
-      "sub": "Open an article and you see the text, the report from the check and how it will appear in Google: the title, the description and the keyword. If it is right, you approve it. If it is not, you reject it with a reason, and Clyde makes a new version.",
+      "sub": "Open an article and you see the text, the report from the check and how it will appear in Google: the title, the description and the keyword. If it is right, you approve it. If it is not, you reject it with a reason and it does not go live.",
       "shot": {
         "bar": "Blog Factory · Review",
         "scrollLabel": "The review window of an article, scrollable",
@@ -4083,7 +4083,7 @@
     },
     "stop": {
       "title": "The stop moment.",
-      "sub": "Turn on the stop moment for a client, and you can still pause a post after you approve it, until four hours before it goes live. If it really has to go quiet, one button pauses everything for a client.",
+      "sub": "Turn on the stop moment for a client, and you can still pause a post after you approve it, until four hours before it goes live. If it really has to go quiet, one button stops the scheduled posts, DMs and Clyde's messages for a client.",
       "listTitle": "What Clyde does not do without you.",
       "items": {
         "publish": {

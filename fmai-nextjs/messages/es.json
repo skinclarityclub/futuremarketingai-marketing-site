@@ -340,7 +340,7 @@
       },
       "openStandards": {
         "title": "Formatos comunes",
-        "body": "Conexiones mediante OAuth estándar; listas como leads y posiciones de palabras clave se exportan en CSV. Sin formato propio que retenga tu contenido o los datos de tus clientes."
+        "body": "Listas como leads y posiciones de palabras clave se exportan en CSV. Sin formato propio que retenga tu contenido o los datos de tus clientes."
       },
       "noLockIn": {
         "title": "Sin lock-in",
@@ -733,7 +733,7 @@
           "eyebrow": "Social media",
           "name": "GoSocio",
           "what": "An AI tool for social media: create posts, images and video, schedule them and publish directly to six networks.",
-          "pickThem": "You only need social, want to publish to six networks today, or have a small budget.",
+          "pickThem": "You only need social, or have a small budget.",
           "pickClyde": "You want more than social, such as research, reporting, blogs and leads per client, and you let your client approve in their own environment."
         },
         "aidelly": {
@@ -875,7 +875,7 @@
         },
         "channels": {
           "title": "The channels",
-          "text": "You connect them per client in Client settings, by logging in on the platform itself."
+          "text": "You connect them per client in Client settings. We help you with that during onboarding."
         },
         "strategy": {
           "title": "A strategy session",
@@ -918,7 +918,7 @@
         },
         "it": {
           "q": "Do I need a developer or IT?",
-          "a": "No. Clyde is an app you log in to, and you connect your clients' channels by logging in on the platform itself."
+          "a": "No. Clyde is an app you log in to, and you connect your clients' channels in Client settings."
         },
         "guide": {
           "q": "Who guides the start?",
@@ -1352,7 +1352,7 @@
       "title": "Cómo funciona",
       "step1": {
         "title": "Conectar la cuenta",
-        "body": "Conectas la cuenta de Instagram de tu cliente en la app. Clyde trabaja con la voz de marca, los productos y los enlaces que definiste para ese cliente."
+        "body": "Conectamos contigo la cuenta de Instagram de tu cliente. Clyde trabaja con la voz de marca, los productos y los enlaces que definiste para ese cliente."
       },
       "step2": {
         "title": "Palabras clave y enlaces",
@@ -1409,8 +1409,8 @@
           "answer": "En Instagram: en comentarios bajo los posts y en DMs. Cada lead llega a la misma lista que tus otros leads."
         },
         "q3": {
-          "question": "Which tiers include this?",
-          "answer": "On every tier, with a monthly limit on the number of DMs. The limit per tier is in the table on the pricing page."
+          "question": "Is this included in the price?",
+          "answer": "The skill is. DM volume is not included, and there is no fixed rate per DM yet. Ask about it in the call with Daley."
         },
         "q4": {
           "question": "How does this start?",
@@ -1536,7 +1536,7 @@
   "skills-ad-manager": {
     "meta": {
       "title": "Ad Manager. Crear y seguir anuncios de Meta | Clyde",
-      "description": "Crea anuncios estáticos y de vídeo para Meta, los deja listos para tu aprobación y sigue cada anuncio por conversiones, ROAS y fatiga publicitaria. 10 créditos estático, 20 vídeo."
+      "description": "Crea anuncios estáticos y de vídeo para Meta, los deja listos para tu aprobación y sigue cada anuncio por conversiones, ROAS y fatiga publicitaria."
     },
     "hero": {
       "eyebrow": "Ad Manager",
@@ -2552,7 +2552,7 @@
       "label": "Tres frases para tu cliente",
       "lines": {
         "l1": "\"Trabajamos con Clyde, un compañero de IA que prepara y programa tu contenido.\"",
-        "l2": "\"Nada se publica antes de que nosotros lo revisemos y tú lo apruebes en tu portal.\"",
+        "l2": "\"Nada se publica sin tu aprobación o la nuestra. En tu portal puedes aprobar, rechazar o pedir un cambio.\"",
         "l3": "\"Clyde recuerda la voz de tu marca y tus comentarios, separados de nuestros otros clientes.\""
       },
       "links": {
@@ -2595,7 +2595,7 @@
   "skills-email-management": {
     "meta": {
       "title": "Email Management. Clasificar la bandeja de entrada | Clyde",
-      "description": "Clyde clasifica tu bandeja de Gmail u Outlook, pone etiquetas, te avisa cada mañana de lo que ha llegado y redacta borradores de respuesta por marca. 5 créditos por acción."
+      "description": "Clyde clasifica tu bandeja de Gmail u Outlook, pone etiquetas, te avisa cada mañana de lo que ha llegado y redacta borradores de respuesta por marca."
     },
     "hero": {
       "eyebrow": "Email Management",
@@ -3049,7 +3049,7 @@
     },
     "review": {
       "title": "Approve or reject, with everything alongside.",
-      "sub": "Open an article and you see the text, the report from the check and how it will appear in Google: the title, the description and the keyword. If it is right, you approve it. If it is not, you reject it with a reason, and Clyde makes a new version.",
+      "sub": "Open an article and you see the text, the report from the check and how it will appear in Google: the title, the description and the keyword. If it is right, you approve it. If it is not, you reject it with a reason and it does not go live.",
       "shot": {
         "bar": "Blog Factory · Review",
         "scrollLabel": "The review window of an article, scrollable",
@@ -3384,7 +3384,7 @@
     },
     "stop": {
       "title": "El momento de parada.",
-      "sub": "Si activas el momento de parada para un cliente, aún puedes pausar una publicación después de aprobarla, hasta cuatro horas antes de que salga. Si de verdad tiene que parar todo, un botón pausa todo para un cliente.",
+      "sub": "Si activas el momento de parada para un cliente, aún puedes pausar una publicación después de aprobarla, hasta cuatro horas antes de que salga. Si de verdad tiene que parar todo, un botón detiene las publicaciones programadas, los DM y los mensajes de Clyde de un cliente.",
       "listTitle": "Lo que Clyde no hace sin ti.",
       "items": {
         "publish": {

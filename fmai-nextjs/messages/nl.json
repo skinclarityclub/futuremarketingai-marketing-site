@@ -280,7 +280,7 @@
       "lines": {
         "n1": "Clyde stelt voor, jij beslist.",
         "n2": "Met het stopmoment aan pauzeer je een post na je akkoord nog tot vier uur voor hij live gaat.",
-        "n3": "Moet het echt stil, dan zet je met één knop alles voor een klant op pauze."
+        "n3": "Moet het echt stil, dan zet je met één knop de geplande posts, DM's en berichten van Clyde voor een klant stil."
       },
       "sceneDescription": "In Voor jou staat onder Komt eraan de reel van Dagspa Luwte, die op woensdag 11 november om 19:00 live gaat. Met Pauzeer gaat hij terug naar review, en tot 18:35 kun je hem toch laten gaan. De kaart Crisispauze zet met Alles pauzeren alles voor Luwte stil.",
       "screens": {
@@ -321,7 +321,7 @@
         "n14": "Wijzigingen",
         "n15": "Weekrapport",
         "n16": "Ik ontvang het weekrapport",
-        "n2": "Klanten zien jullie naam, logo en kleuren in plaats van die van FutureMarketingAI.",
+        "n2": "In het portaal zien klanten jullie naam, logo en kleuren.",
         "n3": "White-label aan",
         "n4": "Dagspa Luwte",
         "n5": "Dashboard",
@@ -1039,7 +1039,7 @@
       },
       "openStandards": {
         "title": "Gewone formaten",
-        "body": "Koppelingen via standaard OAuth; lijsten zoals leads en zoekwoordposities exporteer je als CSV. Geen eigen formaat dat je content of klantdata vasthoudt."
+        "body": "Lijsten zoals leads en zoekwoordposities exporteer je als CSV. Geen eigen formaat dat je content of klantdata vasthoudt."
       },
       "noLockIn": {
         "title": "Geen lock-in",
@@ -1432,7 +1432,7 @@
           "eyebrow": "Social media",
           "name": "GoSocio",
           "what": "Een AI-tool voor social media: posts, beeld en video maken, inplannen en zelf publiceren op zes netwerken.",
-          "pickThem": "Je alleen social nodig hebt, nu al op zes netwerken wilt publiceren, of een klein budget hebt.",
+          "pickThem": "Je alleen social nodig hebt, of een klein budget hebt.",
           "pickClyde": "Je meer wilt dan social, zoals research, rapportage, blogs en leads per klant, en je klant zelf laat goedkeuren in zijn eigen omgeving."
         },
         "aidelly": {
@@ -1574,7 +1574,7 @@
         },
         "channels": {
           "title": "De kanalen",
-          "text": "Je koppelt ze per klant in Klantinstellingen, met een inlog bij het platform zelf."
+          "text": "Je koppelt ze per klant in Klantinstellingen. Tijdens de onboarding helpen we je daarbij."
         },
         "strategy": {
           "title": "Een strategiesessie",
@@ -1617,7 +1617,7 @@
         },
         "it": {
           "q": "Heb ik een ontwikkelaar of IT nodig?",
-          "a": "Nee. Clyde is een app waarin je inlogt, en de kanalen van je klanten koppel je met een inlog bij het platform zelf."
+          "a": "Nee. Clyde is een app waarin je inlogt, en de kanalen van je klanten koppel je in Klantinstellingen."
         },
         "guide": {
           "q": "Wie begeleidt de start?",
@@ -2051,7 +2051,7 @@
       "title": "Hoe het werkt",
       "step1": {
         "title": "Account koppelen",
-        "body": "Je koppelt het Instagram-account van je klant in de app. Clyde werkt met de merkstem, producten en links die je voor die klant hebt vastgelegd."
+        "body": "Het Instagram-account van je klant koppelen we samen met je. Clyde werkt met de merkstem, producten en links die je voor die klant hebt vastgelegd."
       },
       "step2": {
         "title": "Trefwoorden en links",
@@ -2108,8 +2108,8 @@
           "answer": "Op Instagram: in reacties onder posts en in DM's. Elke lead komt in dezelfde leadlijst als je andere leads."
         },
         "q3": {
-          "question": "Op welke tiers is dit beschikbaar?",
-          "answer": "Op elke tier, met een maandlimiet op het aantal DM's. De limiet per tier staat in de tabel op de prijspagina."
+          "question": "Zit dit in de prijs?",
+          "answer": "De vaardigheid wel. DM-volume is niet inbegrepen, en een tarief per DM staat nog niet vast. Vraag ernaar in het gesprek met Daley."
         },
         "q4": {
           "question": "Hoe start dit?",
@@ -2235,7 +2235,7 @@
   "skills-ad-manager": {
     "meta": {
       "title": "Ad Manager. Meta-ads maken en volgen | Clyde",
-      "description": "Statische en video-ads voor Meta maken, klaarzetten ter goedkeuring en per ad volgen op conversies, ROAS en ad-fatigue. 10 credits statisch, 20 video."
+      "description": "Statische en video-ads voor Meta maken, klaarzetten ter goedkeuring en per ad volgen op conversies, ROAS en ad-fatigue."
     },
     "hero": {
       "eyebrow": "Ad Manager",
@@ -3251,7 +3251,7 @@
       "label": "Drie zinnen voor je klant",
       "lines": {
         "l1": "\"Wij werken met Clyde, een AI-collega die je content voorbereidt en inplant.\"",
-        "l2": "\"Niets gaat live voordat wij het hebben gecontroleerd en jij het in je portaal hebt goedgekeurd.\"",
+        "l2": "\"Niets gaat live zonder akkoord van jou of van ons. Jij kunt in je portaal zelf goedkeuren, afwijzen of een aanpassing vragen.\"",
         "l3": "\"Clyde onthoudt je merkstem en je feedback, apart van onze andere klanten.\""
       },
       "links": {
@@ -3294,7 +3294,7 @@
   "skills-email-management": {
     "meta": {
       "title": "Email Management. Inbox classificeren | Clyde",
-      "description": "Clyde classificeert je Gmail- of Outlook-inbox, zet labels, meldt elke ochtend wat binnenkwam en schrijft conceptantwoorden per merk. 5 credits per actie."
+      "description": "Clyde classificeert je Gmail- of Outlook-inbox, zet labels, meldt elke ochtend wat binnenkwam en schrijft conceptantwoorden per merk."
     },
     "hero": {
       "eyebrow": "Email Management",
@@ -3748,7 +3748,7 @@
     },
     "review": {
       "title": "Goedkeuren of afkeuren, met alles ernaast.",
-      "sub": "Open je een artikel, dan zie je de tekst, het rapport van de toets en hoe het in Google komt te staan: de titel, de beschrijving en het zoekwoord. Klopt het, dan keur je het goed. Klopt het niet, dan keur je het af met een reden, en Clyde maakt een nieuwe versie.",
+      "sub": "Open je een artikel, dan zie je de tekst, het rapport van de toets en hoe het in Google komt te staan: de titel, de beschrijving en het zoekwoord. Klopt het, dan keur je het goed. Klopt het niet, dan keur je het af met een reden en gaat het niet live.",
       "shot": {
         "bar": "Blog Factory · Review",
         "scrollLabel": "Het reviewvenster van een artikel, scrollbaar",
@@ -4083,7 +4083,7 @@
     },
     "stop": {
       "title": "Het stopmoment.",
-      "sub": "Zet je voor een klant het stopmoment aan, dan pauzeer je een post na je akkoord nog tot vier uur voor hij live gaat. Moet het echt stil, dan zet je met één knop alles voor een klant op pauze.",
+      "sub": "Zet je voor een klant het stopmoment aan, dan pauzeer je een post na je akkoord nog tot vier uur voor hij live gaat. Moet het echt stil, dan zet je met één knop de geplande posts, DM's en berichten van Clyde voor een klant stil.",
       "listTitle": "Wat Clyde niet doet zonder jou.",
       "items": {
         "publish": {
